@@ -3,10 +3,14 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — POLAND (PL) — 3 configs
+# @jojo_config — POLAND (PL) — 7 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
+vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=31tawwo0.virtual-network.lol&type=tcp#PL 🇵🇱 | @jojo_config | F94B50
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@201.58.178.197:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=lesson4.schoolpizorbz.xyz&fp=chrome&security=reality&pbk=EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk&sid=0df067145606c0b0#PL 🇵🇱 | @jojo_config | A117F8
+vless://b58564f3-bcc4-4af9-8a47-7ad8039cba93@77.83.246.186:8443?encryption=none&fp=&host=www.wp.pl&mode=auto&path=/api/v6/media/cd1303c9/&pbk=YAxh7v14w1gRRXzZvTc-T3ESfrWLVOWgsCtEmKOL4x0&security=reality&sid=764410aa&sni=www.wp.pl&type=xhttp#PL 🇵🇱 | @jojo_config | A91823
 vless://ecc0e60a-f2cc-4266-8353-b228df89730a@150.241.87.52:443?security=reality&encryption=none&pbk=GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=pl.galacticworld.online#PL 🇵🇱 | @jojo_config | BC77DA
-vless://7d43670b-6b08-45b9-8a24-8f3971abc132@222.167.245.16:443?security=reality&encryption=none&pbk=j4Uc6ljg9by_VKYywo5h2N-eh3kpUbFL5Bsp8-AX4Qk&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=poland.biznes.lol#PL 🇵🇱 | @jojo_config | 76B2DF
-vmess://eyJ2IjoiMiIsInBzIjoiUEwg8J+HtfCfh7EgfCBAam9qb19jb25maWcgfCBDRjBFRjkiLCJhZGQiOiI1NC4zNy4xMzEuMTI2IiwicG9ydCI6ODAsImlkIjoiMWU1NWJlY2EtM2M2OS00ZmE3LWZiMWYtMTVjMWI3Njc0MzVmIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6Imdvb2dsZS53aGF0c2FwcC5zbmFwcC50b3JvYi5iYXNhbGFtLmhlc2FuaWQ4LmlyLiIsInBhdGgiOiIvIiwidGxzIjoibm9uZSIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiIsIm5hbWUiOiJQTCDwn4e18J+HsSB8IEBqb2pvX2NvbmZpZyB8IENGMEVGOSJ9
+vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?security=reality&encryption=none&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&fp=chrome&type=grpc&sni=it.nvidia.com&sid=8a0cce76#PL 🇵🇱 | @jojo_config | C79438
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson1.schoolpizorbz.xyz:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=lesson1.schoolpizorbz.xyz&pbk=AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s&sid=d14566fcec627162&fp=firefox#PL 🇵🇱 | @jojo_config | 32E091
+vless://86baf393-1d50-44f2-ad6e-0bf0089fd334@2.26.224.36:2101?security=tls&sni=ams1.vpsphone.site&alpn=h2,http/1.1&fp=chrome&type=xhttp&path=/y64dg77dnk7xzr5k&mode=packet-up&encryption=none#PL 🇵🇱 | @jojo_config | C5D464

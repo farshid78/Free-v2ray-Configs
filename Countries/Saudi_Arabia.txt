@@ -1,10 +1,10 @@
-#profile-title: @jojo_config — LIBYA (LY)
+#profile-title: @jojo_config — SAUDI ARABIA (SA)
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — LIBYA (LY) — 1 configs
+# @jojo_config — SAUDI ARABIA (SA) — 1 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://4201786b-d99b-4147-a5f0-20d47acddb81@196.199.122.2:443?&security=reality&flow=xtls-rprx-vision&pbk=ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE&sid=42426c882c5fcd41&fp=chrome&sni=7aa271t.es1.h1clayd.click&type=tcp&headerType=none&path=%2F#LY 🇱🇾 | @jojo_config | A716FB
+vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform128.golnamakcert.top:80?&type=ws&headerType=none&host=platform128.halalkhor.info&path=%2Fplatform128#SA 🇸🇦 | @jojo_config | FC1500

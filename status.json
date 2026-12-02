@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2026-12-02T09:35:53Z",
+ "updated_at": "2026-12-02T09:36:52Z",
  "bot": {
-  "online": true,
+  "online": false,
   "last_heartbeat": "2026-12-02T09:35:53Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 59,
   "pid": 2258,
   "host": "runnervm3lb7s",
-  "note": "run_minutes=12.0"
+  "note": "stopped"
  },
  "cycle": {
   "id": "runnervm3lb7s:2314",
@@ -56,9 +56,9 @@
   "invalid": 1,
   "new": 1330,
   "duplicate": 7415,
-  "sent": 160,
+  "sent": 184,
   "send_failed": 0,
-  "queued": 1170
+  "queued": 1146
  },
  "workflows": {
   "test": {

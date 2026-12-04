@@ -1,61 +1,61 @@
 {
  "schema": 1,
- "updated_at": "2026-12-04T07:47:55Z",
+ "updated_at": "2026-12-04T07:49:59Z",
  "bot": {
   "online": false,
   "last_heartbeat": "2026-12-04T07:47:52Z",
-  "heartbeat_age_s": 4,
+  "heartbeat_age_s": 127,
   "pid": 2490,
   "host": "runnervm5g69j",
   "note": "stopped"
  },
  "cycle": {
-  "id": "runnervm3lb7s:2300",
+  "id": "runnervm3lb7s:2301",
   "workflow": "aggregate",
-  "started_at": "2026-12-03T17:46:49Z",
-  "finished_at": "2026-12-03T17:55:06Z",
+  "started_at": "2026-12-04T07:41:06Z",
+  "finished_at": "2026-12-04T07:49:59Z",
   "ok": true,
-  "duration_s": 497.1,
+  "duration_s": 533.2,
   "error": "",
   "stages": {
    "collection": {
     "status": "ok",
-    "at": "2026-12-03T17:55:05Z",
+    "at": "2026-12-04T07:49:58Z",
     "detail": "",
     "duration_s": null
    },
    "cascade": {
     "status": "ok",
-    "at": "2026-12-03T17:55:05Z",
+    "at": "2026-12-04T07:49:58Z",
     "detail": "",
     "duration_s": null
    },
    "google": {
     "status": "ok",
-    "at": "2026-12-03T17:55:05Z",
+    "at": "2026-12-04T07:49:58Z",
     "detail": "",
     "duration_s": null
    },
    "validation": {
     "status": "ok",
-    "at": "2026-12-03T17:55:05Z",
+    "at": "2026-12-04T07:49:58Z",
     "detail": "",
     "duration_s": null
    },
    "publish": {
     "status": "ok",
-    "at": "2026-12-03T17:55:05Z",
+    "at": "2026-12-04T07:49:58Z",
     "detail": "",
     "duration_s": null
    }
   }
  },
  "counts": {
-  "collected": 17179,
-  "verified": 1048,
+  "collected": 17721,
+  "verified": 1032,
   "invalid": 1,
-  "new": 1048,
-  "duplicate": 7177,
+  "new": 1032,
+  "duplicate": 7557,
   "sent": 183,
   "send_failed": 0,
   "queued": 865
@@ -74,9 +74,9 @@
    "error": ""
   },
   "aggregate": {
-   "last_run_at": "2026-12-03T17:55:06Z",
+   "last_run_at": "2026-12-04T07:49:59Z",
    "last_ok": true,
-   "duration_s": 497.1,
+   "duration_s": 533.2,
    "error": ""
   }
  },
@@ -93,23 +93,6 @@
   "status": null
  },
  "history": [
-  {
-   "at": "2026-11-28T21:15:02Z",
-   "workflow": "aggregate",
-   "ok": true,
-   "duration_s": 457.5,
-   "error": "",
-   "counts": {
-    "collected": 17096,
-    "duplicate": 7280,
-    "invalid": 1,
-    "verified": 878,
-    "queued": 0,
-    "sent": 0,
-    "send_failed": 0,
-    "new": 878
-   }
-  },
   {
    "at": "2026-11-29T00:04:11Z",
    "workflow": "aggregate",
@@ -431,6 +414,23 @@
     "sent": 0,
     "send_failed": 0,
     "new": 1048
+   }
+  },
+  {
+   "at": "2026-12-04T07:49:59Z",
+   "workflow": "aggregate",
+   "ok": true,
+   "duration_s": 533.2,
+   "error": "",
+   "counts": {
+    "collected": 17721,
+    "duplicate": 7557,
+    "invalid": 1,
+    "verified": 1032,
+    "queued": 0,
+    "sent": 0,
+    "send_failed": 0,
+    "new": 1032
    }
   }
  ]

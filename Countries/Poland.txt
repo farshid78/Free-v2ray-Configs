@@ -3,10 +3,20 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — POLAND (PL) — 3 configs
+# @jojo_config — POLAND (PL) — 13 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://ecc0e60a-f2cc-4266-8353-b228df89730a@150.241.87.52:443?security=reality&encryption=none&pbk=GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=pl.galacticworld.online#PL 🇵🇱 | @jojo_config | BC77DA
-vless://7d43670b-6b08-45b9-8a24-8f3971abc132@222.167.245.16:443?security=reality&encryption=none&pbk=j4Uc6ljg9by_VKYywo5h2N-eh3kpUbFL5Bsp8-AX4Qk&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=poland.biznes.lol#PL 🇵🇱 | @jojo_config | 76B2DF
-vmess://eyJ2IjoiMiIsInBzIjoiUEwg8J+HtfCfh7EgfCBAam9qb19jb25maWcgfCBDRjBFRjkiLCJhZGQiOiI1NC4zNy4xMzEuMTI2IiwicG9ydCI6ODAsImlkIjoiMWU1NWJlY2EtM2M2OS00ZmE3LWZiMWYtMTVjMWI3Njc0MzVmIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6Imdvb2dsZS53aGF0c2FwcC5zbmFwcC50b3JvYi5iYXNhbGFtLmhlc2FuaWQ4LmlyLiIsInBhdGgiOiIvIiwidGxzIjoibm9uZSIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiIsIm5hbWUiOiJQTCDwn4e18J+HsSB8IEBqb2pvX2NvbmZpZyB8IENGMEVGOSJ9
+vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=31tawwo0.virtual-network.lol&type=tcp#PL 🇵🇱 | @jojo_config | F94B50
+vless://0067e012-5c5b-44e1-83b2-e718483837ce@177.3.252.240:8443?flow=xtls-rprx-vision&fp=safari&pbk=SL9omNDVpeF6vWnbTPI5mN6ATl1L1eiMIKYx9XF7IVI&security=reality&sid=a1ab5a56bccba12e&sni=hub.zadonat.net&type=tcp#PL 🇵🇱 | @jojo_config | 34F376
+vless://31d62843-5a20-4a27-8555-914f643f7773@87.239.135.46:443?flow=xtls-rprx-vision&fp=firefox&security=tls&sni=pl2.xt-game.top&type=tcp#PL 🇵🇱 | @jojo_config | 001742
+vless://31d62843-5a20-4a27-8555-914f643f7773@87.239.135.46:443?flow=xtls-rprx-vision&security=tls&sni=pl2.xt-game.top&alpn=h2,http/1.1&fp=firefox#PL 🇵🇱 | @jojo_config | 523B76
+vless://c9dcf142-10a2-4864-8359-71d4a211b512@191.217.253.12:443?security=reality&encryption=none&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=191.217.253.12&sid=db04ce8bdb8900f1#PL 🇵🇱 | @jojo_config | AFF05A
+vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?security=tls&encryption=none&insecure=0&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#PL 🇵🇱 | @jojo_config | 2495E8
+vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#PL 🇵🇱 | @jojo_config | 333B4B
+vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#PL 🇵🇱 | @jojo_config | E10012
+vless://aa3a0bcb-41e9-42cf-b083-b1fce7fc950f@144.31.171.1:443?security=tls&sni=pl2.omgcloud.ru&alpn=http/1.1&fp=chrome&type=grpc&serviceName=#PL 🇵🇱 | @jojo_config | 04BC4A
+vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?encryption=none&fp=chrome&security=tls&sni=pl2.omgcloud.ru&type=grpc#PL 🇵🇱 | @jojo_config | 67766D
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson7.schoolpizorbz.xyz:443?flow=xtls-rprx-vision&fp=firefox&pbk=GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE&security=reality&sid=2e3656d5425ca623&sni=lesson7.schoolpizorbz.xyz&type=tcp#PL 🇵🇱 | @jojo_config | 8534F4
+vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?security=reality&encryption=none&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&fp=chrome&type=grpc&sni=it.nvidia.com&sid=8a0cce76#PL 🇵🇱 | @jojo_config | C79438
+vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=tcp#PL 🇵🇱 | @jojo_config | 5EE46A

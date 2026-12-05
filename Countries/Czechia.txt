@@ -3,8 +3,10 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — CZECHIA (CZ) — 1 configs
+# @jojo_config — CZECHIA (CZ) — 3 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://b34a52cb-cd52-49a8-9362-b8e97c151d49@212.102.38.25:443?flow=xtls-rprx-vision&security=reality&encryption=none&sni=udemy.com&fp=ios&pbk=23cb4W9THzBKsrECsLh-A_FcKZfkAtUONoDze8-GnQE&sid=e90360ec7cc61b20&type=tcp&path=/#CZ 🇨🇿 | @jojo_config | 5AD3FE
+vless://953e3703-4ddc-49a7-a087-c96049d22340@5.39.202.66:443?security=reality&encryption=none&pbk=MJTR5hWXg_OJ472i09Dk8MLct_MbQfPqYwtP2k4viEA&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=storage.yandex.net&sid=3b7d0a91ce46f28a#CZ 🇨🇿 | @jojo_config | AF65DB
+vless://d6eb8a46-e6a4-4891-b22e-dfaa609c6afd@153.76.190.31:2083?path=%2Fvless-ws&security=tls&encryption=none&insecure=0&fp=ios&type=ws&allowInsecure=0&sni=speedtestmark.com#CZ 🇨🇿 | @jojo_config | 495E08
+vless://bbb7325b-e324-4bc5-a84c-d63bc1980891@194.58.60.215:443?security=reality&type=grpc&mode=gun&serviceName=livestreamcontent&sni=node43.lmdscdn.ru&fp=firefox&sid=3875a0b21c03c557&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA#CZ 🇨🇿 | @jojo_config | 223D56

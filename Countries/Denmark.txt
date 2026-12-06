@@ -1,10 +1,10 @@
-#profile-title: @jojo_config — CZECHIA (CZ)
+#profile-title: @jojo_config — DENMARK (DK)
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — CZECHIA (CZ) — 1 configs
+# @jojo_config — DENMARK (DK) — 1 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://b34a52cb-cd52-49a8-9362-b8e97c151d49@212.102.38.25:443?flow=xtls-rprx-vision&security=reality&encryption=none&sni=udemy.com&fp=ios&pbk=23cb4W9THzBKsrECsLh-A_FcKZfkAtUONoDze8-GnQE&sid=e90360ec7cc61b20&type=tcp&path=/#CZ 🇨🇿 | @jojo_config | 5AD3FE
+vless://6b9e1acd-643a-446a-be0b-a59f85d8e9dc@144.31.242.217:3443?security=reality&encryption=none&pbk=4fD2bZLgwAjMkggeLpddM3wdlCfx3eLJghtthLOr8Vg&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=dan.appict.vip&sid=419f18419de495ed#DK 🇩🇰 | @jojo_config | 3335FD

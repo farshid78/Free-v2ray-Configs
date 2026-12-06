@@ -3,21 +3,24 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — FINLAND (FI) — 14 configs
+# @jojo_config — FINLAND (FI) — 17 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://6c077993-952c-4318-9e93-89056a207a9b@141.227.170.220:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sid=6ba85179e30d4fc2&sni=apple.com&type=tcp#FI 🇫🇮 | @jojo_config | 184B76
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDOFpKN1I0cF9ISEozMmNzdDdpbFQtMFppMkYyMmhBYw==@static.28.210.29.2.clients.your-server.de:25565#FI 🇫🇮 | @jojo_config | 4A8F13
-vmess://eyJ2IjoiMiIsInBzIjoiRkkg8J+Hq/Cfh64gfCBAam9qb19jb25maWcgfCBDNTdFQUEiLCJhZGQiOiIxODUuMjEyLjE0OS43IiwicG9ydCI6IjUyMDgwIiwiaWQiOiJlYzNjOGI5Ny1mMzA4LTRmZWUtYWExNi05NWUyYzc1OTVhY2QiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwidGxzIjoiIiwiYWxwbiI6IiIsInBhdGgiOiIvM3giLCJob3N0IjoiZG93bi1jZG4uZGluZ3RhbGsuY29tIn0=
-vless://6ab79fec-ca02-447b-b7be-5945f6e6ea8f@144.31.90.235:443?security=reality&encryption=none&pbk=DfbGULX0lQ6_3ZrSW3NBHlh6Bz6ORxonjptCcNObC0w&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=blog-asia.livemusic.ac&sid=adff113498e0f7fc#FI 🇫🇮 | @jojo_config | E47664
-vless://2b696acb-1311-4ab7-b832-b376d29dca27@65.109.252.58:443?security=tls&type=tcp&sni=static.170.55.238.62.clients.your-server.de&fp=firefox&flow=xtls-rprx-vision#FI 🇫🇮 | @jojo_config | 1704A4
 vmess://eyJ2IjoiMiIsInBzIjoiRkkg8J+Hq/Cfh64gfCBAam9qb19jb25maWcgfCBDNjQxNjAiLCJhZGQiOiIxODUuMjEyLjE0OS43IiwicG9ydCI6IjIwNTMiLCJpZCI6ImFlYjNjMDE5LWFlODMtNDY3Ny1hZjk3LTg0NmJhYTc4N2FkNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Imh0dHAiLCJ0bHMiOiIiLCJhbHBuIjoiIiwicGF0aCI6Ii8zeCIsImhvc3QiOiJkb3duLWNkbi5kaW5ndGFsay5jb20ifQ==
-vless://88a558b1-9645-42f3-89e5-341570d8486d@157.180.98.124:49659?security=reality&type=tcp&allowInsecure=1&sni=apple.com&fp=chrome&flow=xtls-rprx-vision&sid=81959fce&pbk=bBVqro8tG6swTNoAkjwUzcu4Ew4N4VcyDHzADcGviCs#FI 🇫🇮 | @jojo_config | 8ECE6D
-vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?fp=unsafe&host=45.144.234.157&path=%2Fvless&security=none&sni=45.144.234.157&type=ws#FI 🇫🇮 | @jojo_config | 56A19A
-vless://a346c521-7a7f-452b-9356-a4893feb5982@193.233.199.30:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=fin3-r.bankai.party&fp=chrome&security=reality&pbk=FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0&sid=#FI 🇫🇮 | @jojo_config | 486CCD
 vmess://eyJ2IjoiMiIsInBzIjoiRkkg8J+Hq/Cfh64gfCBAam9qb19jb25maWcgfCAzQTk0QzciLCJhZGQiOiIxODUuMjEyLjE0OS43IiwicG9ydCI6IjUyMDgwIiwiaWQiOiJlYzNjOGI5Ny1mMzA4LTRmZWUtYWExNi05NWUyYzc1OTVhY2QiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwidGxzIjoiIiwiYWxwbiI6IiIsInBhdGgiOiIvM3gifQ==
-vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af#FI 🇫🇮 | @jojo_config | CA7059
-vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?host=45.144.234.157&path=%2Fvless&security=none&type=ws#FI 🇫🇮 | @jojo_config | 575D2D
-vless://4201786b-d99b-4147-a5f0-20d47acddb81@132.243.163.253:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE&security=reality&sid=42426c882c5fcd41&sni=7aa271t.es9.h1clayd.click&type=tcp#FI 🇫🇮 | @jojo_config | 090F5C
-vless://66c78912-4e2d-41dc-8742-aaae2590804e@13.143.187.220:443?security=reality&encryption=none&pbk=eDzVz3bxkv3IoN3BUCa_aA-RicoeG7ACylYSnmS2Pgg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi-s1.kadrhub.tech#FI 🇫🇮 | @jojo_config | D73D76
+vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@31.77.138.5:8443?mode=auto&path=/5df89ea05d2a&security=reality&encryption=none&pbk=_vM-bkfP3LPoYxXcsg7xvvbmohVc_8lE4g1k2M1AzgA&fp=chrome&type=xhttp&sni=fi1.setlocation.top&sid=f0a8d9cb118ebeac#FI 🇫🇮 | @jojo_config | 1F8007
+vless://06fcc3c9-1853-4eaa-8ba4-de6b9a798939@109.122.195.183:25565?encryption=none&fp=&mode=auto&path=/&pbk=SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo&security=reality&sid=fdf99d671c6af0&sni=www.pinterest.com&type=xhttp#FI 🇫🇮 | @jojo_config | 496990
+vmess://eyJ2IjoiMiIsInBzIjoiRkkg8J+Hq/Cfh64gfCBAam9qb19jb25maWcgfCBDNTdFQUEiLCJhZGQiOiIxODUuMjEyLjE0OS43IiwicG9ydCI6IjUyMDgwIiwiaWQiOiJlYzNjOGI5Ny1mMzA4LTRmZWUtYWExNi05NWUyYzc1OTVhY2QiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwidGxzIjoiIiwiYWxwbiI6IiIsInBhdGgiOiIvM3giLCJob3N0IjoiZG93bi1jZG4uZGluZ3RhbGsuY29tIn0=
+vless://06fcc3c9-1853-4eaa-8ba4-de6b9a798939@109.122.195.183:25565?mode=auto&path=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=reality&encryption=none&pbk=SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo&type=xhttp&sni=www.pinterest.com&sid=fdf99d671c6af0#FI 🇫🇮 | @jojo_config | C8F2E5
+vless://aefad5ba-0f2f-4ff9-bbb6-33c3c954efce@193.233.199.233:8443?security=reality&encryption=none&pbk=G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=5f72ca3cb6ccd3f7#FI 🇫🇮 | @jojo_config | F14E23
+vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?encryption=none&type=ws&path=/vless#FI 🇫🇮 | @jojo_config | F7D0F4
+vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&sni=hy.cksurge.ir&type=tcp&encryption=none#FI 🇫🇮 | @jojo_config | 3D116C
+vless://c92f130b-7679-49eb-9473-8b6fea5dd0cf@217.60.147.54:443?type=grpc&security=tls&sni=217.60.147.54&fp=edge#FI 🇫🇮 | @jojo_config | 381F97
+vless://ba52cc43-700d-4040-9444-29214c98e6e0@213.176.92.168:14430?encryption=none&host=213.176.92.168&path=%2Fvless&security=none&type=ws#FI 🇫🇮 | @jojo_config | 7C2093
+vless://96c05d38-f509-4968-8970-4a11918983ec@177.202.65.183:8443?mode=gun&security=reality&encryption=none&pbk=ACtNYtT9w2oh_-shJyT9eG-X_DzCy0MN2JIG4EUAwCw&fp=chrome&type=grpc&serviceName=api&sni=chatgpt.com#FI 🇫🇮 | @jojo_config | 96577E
+vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?security=tls&sni=hy.cksurge.ir&type=tcp&encryption=none#FI 🇫🇮 | @jojo_config | 6B94CD
+vless://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:8443?mode=gun&security=reality&encryption=none&pbk=ACtNYtT9w2oh_-shJyT9eG-X_DzCy0MN2JIG4EUAwCw&fp=chrome&type=grpc&serviceName=api&sni=chatgpt.com#FI 🇫🇮 | @jojo_config | BAFFEE
+vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?type=ws&host=45.144.234.157&path=/vless#FI 🇫🇮 | @jojo_config | 575D2D
+vless://a7c34591-cc3c-49fb-a270-6f4ef8e12de3@fi3.nucu4ka.space:4443?encryption=none&flow=xtls-rprx-vision&pbk=s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg&security=reality&sid=b6e0c5d0f2d5f45d&sni=bobaibiba.site&type=tcp#FI 🇫🇮 | @jojo_config | BCD9AE
+vless://a7c34591-cc3c-49fb-a270-6f4ef8e12de3@144.31.119.115:4443?security=reality&encryption=none&pbk=s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=bobaibiba.site&sid=b6e0c5d0f2d5f45d#FI 🇫🇮 | @jojo_config | CE2A57

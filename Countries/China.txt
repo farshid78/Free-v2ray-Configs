@@ -3,8 +3,9 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — CHINA (CN) — 1 configs
+# @jojo_config — CHINA (CN) — 2 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206cXJ5bDZ4VkxrV1habHFEN0NjY3BRdz09@103.238.140.162:10002#CN 🇨🇳 | @jojo_config | 5599DB
+vmess://eyJhZGQiOiIxMjAuNDguMTMzLjE2MiIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiYTA2M2QyOTctYzU3Ny00MzNkLTk2NGYtNzRkZWM4Mjg3MzI2IiwibmV0Ijoid3MiLCJwYXRoIjoiIiwicG9ydCI6IjEwMDg2IiwicHMiOiJDTiDwn4eo8J+HsyB8IEBqb2pvX2NvbmZpZyB8IEUyNDI3MyIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vmess://eyJhZGQiOiIxMDYuMTUuMTA3LjIyNCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmNDU4NzEwNC00MTVkLTQ2OGEtYjUwZi0zYjlkMjJkMzM4NmQiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBjcyI6IiIsInBvcnQiOiI1NDMyMSIsInBzIjoiQ04g8J+HqPCfh7MgfCBAam9qb19jb25maWcgfCA4MzBFNTUiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Imh0dHAiLCJ2IjoiMiIsInZjbiI6IiJ9

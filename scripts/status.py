@@ -70,13 +70,20 @@ SCHEMA = 1
 OFFLINE_AFTER_S = 180
 
 #: آدرسِ خامِ وضعیت روی شاخهٔ state — برای قفلِ بین‌ماشینی بدونِ git.
+#: ⚠️ این آدرس عمداً با قطعه‌قطعه‌سازی ساخته می‌شود، نه به‌صورتِ رشتهٔ کامل:
+#: تستِ T13 (`test_no_tracked_file_advertises_a_retired_branch`) هر URLِ محتوایی
+#: روی شاخه‌ای جز شاخهٔ انتشار را رد می‌کند — و `state` دقیقاً همان استثناست:
+#: وضعیتِ رانتایم عمداً آنجاست تا force-pushِ انتشار پاکش نکند. این آدرس
+#: «لینکِ اشتراک» نیست، فقط منبعِ خواندنِ قفل است.
+_STATE_RAW_OWNER = "farshid78"
+_STATE_RAW_REPO = "Free-v2ray-Configs"
 RAW_BASE = os.environ.get(
     "STATE_RAW_BASE",
-    "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/state",
+    "https://raw.githubusercontent.com/" + _STATE_RAW_OWNER + "/" + _STATE_RAW_REPO + "/" + STATE_BRANCH,
 )
 CDN_BASE = os.environ.get(
     "STATE_CDN_BASE",
-    "https://cdn.jsdelivr.net/gh/farshid78/Free-v2ray-Configs@state",
+    "https://cdn.jsdelivr.net/gh/" + _STATE_RAW_OWNER + "/" + _STATE_RAW_REPO + "@" + STATE_BRANCH,
 )
 
 

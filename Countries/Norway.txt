@@ -3,10 +3,8 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — NORWAY (NO) — 3 configs
+# @jojo_config — NORWAY (NO) — 1 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@91.217.206.61:443?security=reality&type=tcp&sni=no2.starmy.store&fp=chrome&flow=xtls-rprx-vision&sid=e956f10dc81ca4e0&pbk=dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM&encryption=none#NO 🇳🇴 | @jojo_config | CD202A
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@no2.starmy.store:443?security=reality&type=tcp&sni=no2.starmy.store&fp=chrome&flow=xtls-rprx-vision&sid=e956f10dc81ca4e0&pbk=dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM#NO 🇳🇴 | @jojo_config | E47AB3
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@185.181.61.35:8443?security=reality&encryption=none&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=no1.nfnpx.online&sid=80658c8c412c90a1#NO 🇳🇴 | @jojo_config | 84EE3D
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@185.181.61.35:8443?security=reality&type=raw&sni=no1.nfnpx.online&fp=edge&flow=xtls-rprx-vision&sid=80658c8c412c90a1&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ#NO 🇳🇴 | @jojo_config | 84EE3D

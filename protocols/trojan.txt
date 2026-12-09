@@ -3,7 +3,7 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — trojan — 208 configs
+# @jojo_config — trojan — 204 configs
 trojan://8r<[9'l6hAO#Global 🌐 | @jojo_config | DF03FA
 trojan://0a86dc91-6585-4718-a9f9-1d79c50404fe@trj.thugiping.com:443?security=tls&sni=grmtrj.thugiping.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=/#DE 🇩🇪 | @jojo_config | AE1F47
 trojan://0a86dc91-6585-4718-a9f9-1d79c50404fe@trj.thugiping.com:443?security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=grmtrj.thugiping.com#DE 🇩🇪 | @jojo_config | AFF704
@@ -52,7 +52,7 @@ trojan://669d0ac7b5b64ebbb1abb75d5d540a5c@104.16.159.6:443?path=/6b777a91&securi
 trojan://6c862415-30d2-4813-8e49-42e99a0bd415@104.16.72.101:443?security=tls&sni=space.byu.id.yxls.eu.cc&insecure=0&allowInsecure=0&type=ws&host=space.byu.id.yxls.eu.cc&path=/us-gllc@soskeynets#US 🇺🇸 | @jojo_config | CE4646
 trojan://6ec301428255a78a1d826988d86cc87e@95.40.110.184:50887?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=www.nintendogames.net#HK 🇭🇰 | @jojo_config | B18C64
 trojan://6ec301428255a78a1d826988d86cc87e@95.40.43.135:50887?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=www.nintendogames.net#HK 🇭🇰 | @jojo_config | D3E5A8
-trojan://70756c73-0000-4000-8000-650000000000@199.181.197.99:443?sni=parsa-panel-u48we.wotic15356.workers.dev&type=ws&path=%2Fpulse&fp=chrome#US 🇺🇸 | @jojo_config | 375D49
+trojan://7791bb300c8e7840b29e95b062148425@154.23.160.126:8444?allowInsecure=1&sni=154.23.160.126&type=tcp#US 🇺🇸 | @jojo_config | 2CCA2A
 trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?alpn=h2,http/1.1&fp=chrome&sni=v.bitfabric.cam#SE 🇸🇪 | @jojo_config | 41FA62
 trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?security=tls&alpn=h2,http/1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=v2.bitfabric.cam#SE 🇸🇪 | @jojo_config | D87657
 trojan://883e3cc8-9613-4f2d-8c42-0dd3d429db55@104.25.95.49:443?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&insecure=0&host=ltf8.jueson.de5.net&type=ws&allowInsecure=0&sni=ltf8.jueson.de5.net#US 🇺🇸 | @jojo_config | DE919A
@@ -63,7 +63,6 @@ trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@77.239.98.161:443?security=tls&sni
 trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@136.176.67.243:8443?security=tls&alpn=http/1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=fr.pipewer.com#FR 🇫🇷 | @jojo_config | D3B18C
 trojan://9daff824-6a0c-45c3-8331-6429342fdc65@18.167.36.41:80?security=tls&sni=czs1000.com#HK 🇭🇰 | @jojo_config | B9BE32
 trojan://9Dt_xYoKx_1Bqs0NFwCh503WH37kA9Wy@153.52.153.2:2084?security=reality&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&fp=chrome&type=grpc&serviceName=grpc-health-check&sni=login.vk.com&sid=58c5b3ee013bdc8f#SE 🇸🇪 | @jojo_config | 06F8D5
-trojan://9ec9f3de-cb43-418e-9377-22e5e404c784@hkff.fzvip1.com:27110?allowInsecure=1&sni=www.biliimg.com&type=tcp#SG 🇸🇬 | @jojo_config | 14CB08
 trojan://@ZhilaVPN@91.107.174.133:14639?mode=auto&path=/&security=reality&pbk=E7nNU4kKyWD1oPuKzzXKsAhc8ZFWxBQuQf_xocrmdTk&fp=chrome&spx=/&type=xhttp&sni=play.google.com&sid=2f368a9b67#DE 🇩🇪 | @jojo_config | FD6E16
 trojan://a75243d0f5c2e31bd6c8c118b4f6442f81ad@176.122.173.224:443/?type=tcp&security=tls&sni=176.122.173.224&allowInsecure=1#US 🇺🇸 | @jojo_config | B2EE2C
 trojan://a75243d0f5c2e31bd6c8c118b4f6442f81ad@176.122.173.224:443?allowInsecure=1&sni=www.cloudflare.com#US 🇺🇸 | @jojo_config | 3AA5A2
@@ -86,7 +85,6 @@ trojan://bptHV5U91mWneB61rRKhCQ8f@87.121.218.169:443?security=tls&insecure=0&hea
 trojan://bptHV5U91mWneB61rRKhCQ8f@87.121.218.169:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0#DE 🇩🇪 | @jojo_config | 0CC1F9
 trojan://bX_lNHWoW6ywq82mI=KUr+8i__VSp0Hs_E@172.235.63.252:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0#US 🇺🇸 | @jojo_config | BE23E5
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?sni=hk.catxstar.com&type=tcp#US 🇺🇸 | @jojo_config | 3CF69F
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@leviko-sg7036.shopingggg.ir:20003?sni=hk.catxstar.com&type=tcp#SG 🇸🇬 | @jojo_config | 9BF01A
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@leviko-sg7036.shopingggg.ir:20003?security=tls&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=hk.catxstar.com#SG 🇸🇬 | @jojo_config | 58922D
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#US 🇺🇸 | @jojo_config | E65EEC
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&path=/#US 🇺🇸 | @jojo_config | B5C643
@@ -210,5 +208,3 @@ trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D
 trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=loosnsj5aboijji.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#US 🇺🇸 | @jojo_config | C8602C
 trojan://Z5lvhmLqSc@173.234.15.84:48994?allowInsecure=1&type=tcp#SG 🇸🇬 | @jojo_config | 6E8AD6
 trojan://Z5lvhmLqSc@173.234.15.84:48994?security=tls#SG 🇸🇬 | @jojo_config | AA236B
-trojan://Z5lvhmLqSc@173.234.15.84:48994?allowInsecure=1&sni=173.234.15.84&type=tcp#SG 🇸🇬 | @jojo_config | 116223
-trojan://Z5lvhmLqSc@matrix.phonicsindia.mobi:48994?allowInsecure=1&sni=matrix.phonicsindia.mobi&type=tcp#SG 🇸🇬 | @jojo_config | 94E0D2

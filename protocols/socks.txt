@@ -3,5 +3,6 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — socks — 1 configs
+# @jojo_config — socks — 2 configs
 socks://dXNlckxSZ0s6S3NQQXhaR24@94.194.166.52:42000#MX 🇲🇽 | @jojo_config | 457466
+socks://Og%3D%3D@5.255.117.127:1080#NL 🇳🇱 | @jojo_config | 43EDA0

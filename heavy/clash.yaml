@@ -280,7 +280,7 @@ proxies:
   cipher: 2022-blake3-aes-128-gcm
   password: eCTZsyuW4wZz1MulSky/iw==
   udp: true
-- name: "DE \U0001F1E9\U0001F1EA | @jojo_config | 09F2F8"
+- name: "FI \U0001F1EB\U0001F1EE | @jojo_config | 09F2F8"
   server: ssospsll.rovfelo.ir
   port: 58413
   type: ss
@@ -8529,7 +8529,7 @@ proxies:
     path: /ws/08769909-d06c-4585-9092-b051786aeeb4
     headers:
       Host: nanebaget.dpdns.org
-- name: "DE \U0001F1E9\U0001F1EA | @jojo_config | D5A6AE"
+- name: "Global \U0001F310 | @jojo_config | D5A6AE"
   server: static.66.192.105.178.clients.your-server.de.savfasf.ir
   port: 41432
   type: vless
@@ -9962,34 +9962,6 @@ proxies:
     path: /
     headers:
       Host: ang-el.ir
-- name: "CA \U0001F1E8\U0001F1E6 | @jojo_config | 01FA94"
-  server: 162.159.158.225
-  port: 2083
-  type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  tls: true
-  servername: jghj-4yv.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /season/game/proxyip=ProxyIP.US.CMLiussss.net
-    headers:
-      Host: jghj-4yv.pages.dev
-- name: "US \U0001F1FA\U0001F1F8 | @jojo_config | 28B273"
-  server: 172.66.129.65
-  port: 443
-  type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  tls: true
-  servername: jghj-4yv.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /documents/sort/proxyip=ProxyIP.US.CMLiussss.net
-    headers:
-      Host: jghj-4yv.pages.dev
 - name: "CA \U0001F1E8\U0001F1E6 | @jojo_config | 4AB53A"
   server: 188.114.96.6
   port: 443
@@ -14783,7 +14755,7 @@ proxies:
     path: /?-@AhmadV2ray@AhmadV2ray@AhmadV2ray
     host: carqimer.global.ssl.fastly.net
     mode: auto
-- name: "US \U0001F1FA\U0001F1F8 | @jojo_config | B71ED7"
+- name: "DE \U0001F1E9\U0001F1EA | @jojo_config | B71ED7"
   server: wit-2ip.gymyoga.ir
   port: 443
   type: vless
@@ -14988,7 +14960,7 @@ proxies:
   udp: true
   tls: true
   servername: nl6.mmgse.dynv6.net
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /e7b3f2a1
@@ -15860,6 +15832,18 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
+- name: "RU \U0001F1F7\U0001F1FA | @jojo_config | A88909"
+  server: 201.51.12.98
+  port: 443
+  type: vless
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  udp: true
+  tls: true
+  servername: vps3.nemnogogo.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
 - name: "DE \U0001F1E9\U0001F1EA | @jojo_config | 8C69DB"
   server: n-eu-oidh.amberfieldtech.com
   port: 9443
@@ -16476,7 +16460,7 @@ proxies:
     path: /ws
     headers:
       Host: aIs.SpEeDtEsT.nEt
-- name: "IR \U0001F1EE\U0001F1F7 | @jojo_config | 150A14"
+- name: "Global \U0001F310 | @jojo_config | 150A14"
   server: s9.femqera.ir
   port: 2087
   type: vless
@@ -25659,7 +25643,7 @@ proxies:
   udp: true
   tls: true
   servername: static-7wpa.sagereef.org
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
@@ -29056,7 +29040,7 @@ proxies:
     path: /?-@AhmadV2ray@AhmadV2ray@AhmadV2ray
     headers:
       Host: d2z9bcyvvu13wk.cloudfront.net
-- name: "US \U0001F1FA\U0001F1F8 | @jojo_config | CD523D"
+- name: "Global \U0001F310 | @jojo_config | CD523D"
   server: wit-2ip.xorqelo.ir
   port: 443
   type: vless
@@ -31491,7 +31475,7 @@ proxies:
     short-id: 6ba85179
   client-fingerprint: chrome
   network: tcp
-- name: "IR \U0001F1EE\U0001F1F7 | @jojo_config | F2958D"
+- name: "Global \U0001F310 | @jojo_config | F2958D"
   server: s3.lemvuno.ir
   port: 2087
   type: vless
@@ -32727,7 +32711,7 @@ proxies:
     short-id: ''
   client-fingerprint: chrome
   network: tcp
-- name: "DE \U0001F1E9\U0001F1EA | @jojo_config | E5A146"
+- name: "AE \U0001F1E6\U0001F1EA | @jojo_config | E5A146"
   server: ae-tube-01.stre4m.net
   port: 443
   type: vless
@@ -32798,6 +32782,19 @@ proxies:
     short-id: 1bf10da609fffff6
   client-fingerprint: chrome
   network: tcp
+- name: "US \U0001F1FA\U0001F1F8 | @jojo_config | 73C98C"
+  server: 104.16.148.244
+  port: 8080
+  type: vless
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  servername: free.nadun.store
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 - name: "US \U0001F1FA\U0001F1F8 | @jojo_config | 34F7FE"
   server: 104.18.30.133
   port: 8080
@@ -35811,6 +35808,7 @@ proxies:
   tls: true
   flow: xtls-rprx-vision
   servername: api-v2-6b128932.vmagnum.win
+  client-fingerprint: chrome
   network: tcp
 - name: "KZ \U0001F1F0\U0001F1FF | @jojo_config | 226726"
   server: one.alpheratzz.org
@@ -37610,7 +37608,7 @@ proxies:
     short-id: 7670b1aff090e4f0
   client-fingerprint: chrome
   network: tcp
-- name: "FI \U0001F1EB\U0001F1EE | @jojo_config | 165195"
+- name: "DE \U0001F1E9\U0001F1EA | @jojo_config | 165195"
   server: a213.coctus.ir
   port: 8443
   type: vless
@@ -39537,7 +39535,7 @@ proxies:
     path: /ws
     headers:
       Host: a.cwvps.eu.org
-- name: "FI \U0001F1EB\U0001F1EE | @jojo_config | 2594ED"
+- name: "DE \U0001F1E9\U0001F1EA | @jojo_config | 2594ED"
   server: fdn9.code-academy.ir
   port: 8080
   type: vless
@@ -42293,20 +42291,6 @@ proxies:
     short-id: c39cc7310a
   client-fingerprint: chrome
   network: tcp
-- name: "US \U0001F1FA\U0001F1F8 | @jojo_config | 53D0CC"
-  server: 169.40.42.229
-  port: 443
-  type: vless
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: yahoo.com
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  client-fingerprint: ios
-  network: tcp
 - name: "US \U0001F1FA\U0001F1F8 | @jojo_config | B0A9B2"
   server: 169.40.42.231
   port: 443
@@ -44143,7 +44127,7 @@ proxies:
     short-id: deccc6fac1ddb0ff
   client-fingerprint: chrome
   network: tcp
-- name: "DE \U0001F1E9\U0001F1EA | @jojo_config | 37F541"
+- name: "Global \U0001F310 | @jojo_config | 37F541"
   server: sharghetarik.savfasf.ir
   port: 6969
   type: vless
@@ -44167,7 +44151,7 @@ proxies:
   servername: tcptlsdigikala.savfasf.ir
   client-fingerprint: chrome
   network: tcp
-- name: "DE \U0001F1E9\U0001F1EA | @jojo_config | 62CA1E"
+- name: "Global \U0001F310 | @jojo_config | 62CA1E"
   server: vhjksoaonnw23.savfasf.ir
   port: 41432
   type: vless
@@ -48127,7 +48111,7 @@ proxies:
     path: /sslss
     host: xlssx.hafezsportclub.ir
     mode: auto
-- name: "DE \U0001F1E9\U0001F1EA | @jojo_config | 019131"
+- name: "FI \U0001F1EB\U0001F1EE | @jojo_config | 019131"
   server: ssospsll.rovfelo.ir
   port: 18191
   type: vless
@@ -48141,7 +48125,7 @@ proxies:
     short-id: b8ba623312f2b3f0
   client-fingerprint: chrome
   network: tcp
-- name: "DE \U0001F1E9\U0001F1EA | @jojo_config | 30368A"
+- name: "FI \U0001F1EB\U0001F1EE | @jojo_config | 30368A"
   server: ssospsll.rovfelo.ir
   port: 999
   type: vless
@@ -51031,17 +51015,6 @@ proxies:
       Host: zoom.us
 - name: "US \U0001F1FA\U0001F1F8 | @jojo_config | 143737"
   server: 172.111.36.137
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-- name: "US \U0001F1FA\U0001F1F8 | @jojo_config | E0C902"
-  server: 172.111.36.147
   port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -54251,7 +54224,7 @@ proxy-groups:
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 1D19F4"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 1EE32A"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 06E652"
-  - "DE \U0001F1E9\U0001F1EA | @jojo_config | 09F2F8"
+  - "FI \U0001F1EB\U0001F1EE | @jojo_config | 09F2F8"
   - "CN \U0001F1E8\U0001F1F3 | @jojo_config | 5599DB"
   - "SE \U0001F1F8\U0001F1EA | @jojo_config | 9B3997"
   - "TR \U0001F1F9\U0001F1F7 | @jojo_config | BAE042"
@@ -55231,7 +55204,7 @@ proxy-groups:
   - "TR \U0001F1F9\U0001F1F7 | @jojo_config | FD3BCE"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | D041A9"
   - "Global \U0001F310 | @jojo_config | 306679"
-  - "DE \U0001F1E9\U0001F1EA | @jojo_config | D5A6AE"
+  - "Global \U0001F310 | @jojo_config | D5A6AE"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 5AFE3D"
   - "GB \U0001F1EC\U0001F1E7 | @jojo_config | 531984"
   - "IR \U0001F1EE\U0001F1F7 | @jojo_config | CE78B0"
@@ -55340,8 +55313,6 @@ proxy-groups:
   - "CA \U0001F1E8\U0001F1E6 | @jojo_config | 83FB32"
   - "FI \U0001F1EB\U0001F1EE | @jojo_config | 3B9E57"
   - "FI \U0001F1EB\U0001F1EE | @jojo_config | AAD81E"
-  - "CA \U0001F1E8\U0001F1E6 | @jojo_config | 01FA94"
-  - "US \U0001F1FA\U0001F1F8 | @jojo_config | 28B273"
   - "CA \U0001F1E8\U0001F1E6 | @jojo_config | 4AB53A"
   - "EE \U0001F1EA\U0001F1EA | @jojo_config | 29C4D9"
   - "JP \U0001F1EF\U0001F1F5 | @jojo_config | BD99CE"
@@ -55706,7 +55677,7 @@ proxy-groups:
   - "SE \U0001F1F8\U0001F1EA | @jojo_config | E212FF"
   - "RU \U0001F1F7\U0001F1FA | @jojo_config | 9A2D27"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 0BCE8F"
-  - "US \U0001F1FA\U0001F1F8 | @jojo_config | B71ED7"
+  - "DE \U0001F1E9\U0001F1EA | @jojo_config | B71ED7"
   - "CA \U0001F1E8\U0001F1E6 | @jojo_config | 00305B"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 04F4F5"
   - "JP \U0001F1EF\U0001F1F5 | @jojo_config | 9BDB29"
@@ -55788,6 +55759,7 @@ proxy-groups:
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | BF71EC"
   - "CA \U0001F1E8\U0001F1E6 | @jojo_config | F79FD2"
   - "RU \U0001F1F7\U0001F1FA | @jojo_config | EAF75F"
+  - "RU \U0001F1F7\U0001F1FA | @jojo_config | A88909"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 8C69DB"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 8D6ABF"
   - "AU \U0001F1E6\U0001F1FA | @jojo_config | C1BB51"
@@ -55835,7 +55807,7 @@ proxy-groups:
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 2E5E13"
   - "RU \U0001F1F7\U0001F1FA | @jojo_config | 2DE307"
   - "TH \U0001F1F9\U0001F1ED | @jojo_config | 1219E4"
-  - "IR \U0001F1EE\U0001F1F7 | @jojo_config | 150A14"
+  - "Global \U0001F310 | @jojo_config | 150A14"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 961E8C"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 358D0A"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 3B7A52"
@@ -56786,7 +56758,7 @@ proxy-groups:
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | FC7EEB"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 539095"
   - "FR \U0001F1EB\U0001F1F7 | @jojo_config | DDA7AC"
-  - "US \U0001F1FA\U0001F1F8 | @jojo_config | CD523D"
+  - "Global \U0001F310 | @jojo_config | CD523D"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | E2F509"
   - "TR \U0001F1F9\U0001F1F7 | @jojo_config | A8DC0F"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | F25161"
@@ -56975,7 +56947,7 @@ proxy-groups:
   - "NL \U0001F1F3\U0001F1F1 | @jojo_config | CE3436"
   - "Global \U0001F310 | @jojo_config | EBB184"
   - "CH \U0001F1E8\U0001F1ED | @jojo_config | EF683B"
-  - "IR \U0001F1EE\U0001F1F7 | @jojo_config | F2958D"
+  - "Global \U0001F310 | @jojo_config | F2958D"
   - "Global \U0001F310 | @jojo_config | 8989D9"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 35F5BD"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 1414B0"
@@ -57069,11 +57041,12 @@ proxy-groups:
   - "Global \U0001F310 | @jojo_config | 96B1AB"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 67707F"
   - "AE \U0001F1E6\U0001F1EA | @jojo_config | 3BEC03"
-  - "DE \U0001F1E9\U0001F1EA | @jojo_config | E5A146"
+  - "AE \U0001F1E6\U0001F1EA | @jojo_config | E5A146"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 259DEE"
   - "Global \U0001F310 | @jojo_config | DFEE2A"
   - "IR \U0001F1EE\U0001F1F7 | @jojo_config | ADD799"
   - "IR \U0001F1EE\U0001F1F7 | @jojo_config | BE623B"
+  - "US \U0001F1FA\U0001F1F8 | @jojo_config | 73C98C"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 34F7FE"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | E95AE8"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 06D03E"
@@ -57439,7 +57412,7 @@ proxy-groups:
   - "GB \U0001F1EC\U0001F1E7 | @jojo_config | 026F23"
   - "VN \U0001F1FB\U0001F1F3 | @jojo_config | DE68F9"
   - "IR \U0001F1EE\U0001F1F7 | @jojo_config | BA916D"
-  - "FI \U0001F1EB\U0001F1EE | @jojo_config | 165195"
+  - "DE \U0001F1E9\U0001F1EA | @jojo_config | 165195"
   - "IR \U0001F1EE\U0001F1F7 | @jojo_config | F5E950"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 5A2248"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | C350F0"
@@ -57585,7 +57558,7 @@ proxy-groups:
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | AEEE17"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | FF8798"
   - "CA \U0001F1E8\U0001F1E6 | @jojo_config | 39D89D"
-  - "FI \U0001F1EB\U0001F1EE | @jojo_config | 2594ED"
+  - "DE \U0001F1E9\U0001F1EA | @jojo_config | 2594ED"
   - "IR \U0001F1EE\U0001F1F7 | @jojo_config | 9FD206"
   - "FR \U0001F1EB\U0001F1F7 | @jojo_config | 3E04F8"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 587327"
@@ -57794,7 +57767,6 @@ proxy-groups:
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 269A39"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 776391"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | C7E73E"
-  - "US \U0001F1FA\U0001F1F8 | @jojo_config | 53D0CC"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | B0A9B2"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 18FC79"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 474258"
@@ -57934,9 +57906,9 @@ proxy-groups:
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | B7277C"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 5ACCAA"
   - "TR \U0001F1F9\U0001F1F7 | @jojo_config | 5C3745"
-  - "DE \U0001F1E9\U0001F1EA | @jojo_config | 37F541"
+  - "Global \U0001F310 | @jojo_config | 37F541"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 6D3F23"
-  - "DE \U0001F1E9\U0001F1EA | @jojo_config | 62CA1E"
+  - "Global \U0001F310 | @jojo_config | 62CA1E"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 35F2F0"
   - "IR \U0001F1EE\U0001F1F7 | @jojo_config | E8270A"
   - "IR \U0001F1EE\U0001F1F7 | @jojo_config | D9AB1C"
@@ -58241,8 +58213,8 @@ proxy-groups:
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | A6CA0F"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | DDAFDF"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 585D19"
-  - "DE \U0001F1E9\U0001F1EA | @jojo_config | 019131"
-  - "DE \U0001F1E9\U0001F1EA | @jojo_config | 30368A"
+  - "FI \U0001F1EB\U0001F1EE | @jojo_config | 019131"
+  - "FI \U0001F1EB\U0001F1EE | @jojo_config | 30368A"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 8A921C"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | FAF675"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 81E805"
@@ -58468,7 +58440,6 @@ proxy-groups:
   - "JP \U0001F1EF\U0001F1F5 | @jojo_config | 7B4ED8"
   - "JP \U0001F1EF\U0001F1F5 | @jojo_config | 50EB39"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 143737"
-  - "US \U0001F1FA\U0001F1F8 | @jojo_config | E0C902"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 166836"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | D57224"
   - "BR \U0001F1E7\U0001F1F7 | @jojo_config | 76DE6F"
@@ -58765,7 +58736,7 @@ proxy-groups:
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 1D19F4"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 1EE32A"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 06E652"
-  - "DE \U0001F1E9\U0001F1EA | @jojo_config | 09F2F8"
+  - "FI \U0001F1EB\U0001F1EE | @jojo_config | 09F2F8"
   - "CN \U0001F1E8\U0001F1F3 | @jojo_config | 5599DB"
   - "SE \U0001F1F8\U0001F1EA | @jojo_config | 9B3997"
   - "TR \U0001F1F9\U0001F1F7 | @jojo_config | BAE042"
@@ -59745,7 +59716,7 @@ proxy-groups:
   - "TR \U0001F1F9\U0001F1F7 | @jojo_config | FD3BCE"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | D041A9"
   - "Global \U0001F310 | @jojo_config | 306679"
-  - "DE \U0001F1E9\U0001F1EA | @jojo_config | D5A6AE"
+  - "Global \U0001F310 | @jojo_config | D5A6AE"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 5AFE3D"
   - "GB \U0001F1EC\U0001F1E7 | @jojo_config | 531984"
   - "IR \U0001F1EE\U0001F1F7 | @jojo_config | CE78B0"
@@ -59854,8 +59825,6 @@ proxy-groups:
   - "CA \U0001F1E8\U0001F1E6 | @jojo_config | 83FB32"
   - "FI \U0001F1EB\U0001F1EE | @jojo_config | 3B9E57"
   - "FI \U0001F1EB\U0001F1EE | @jojo_config | AAD81E"
-  - "CA \U0001F1E8\U0001F1E6 | @jojo_config | 01FA94"
-  - "US \U0001F1FA\U0001F1F8 | @jojo_config | 28B273"
   - "CA \U0001F1E8\U0001F1E6 | @jojo_config | 4AB53A"
   - "EE \U0001F1EA\U0001F1EA | @jojo_config | 29C4D9"
   - "JP \U0001F1EF\U0001F1F5 | @jojo_config | BD99CE"
@@ -60220,7 +60189,7 @@ proxy-groups:
   - "SE \U0001F1F8\U0001F1EA | @jojo_config | E212FF"
   - "RU \U0001F1F7\U0001F1FA | @jojo_config | 9A2D27"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 0BCE8F"
-  - "US \U0001F1FA\U0001F1F8 | @jojo_config | B71ED7"
+  - "DE \U0001F1E9\U0001F1EA | @jojo_config | B71ED7"
   - "CA \U0001F1E8\U0001F1E6 | @jojo_config | 00305B"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 04F4F5"
   - "JP \U0001F1EF\U0001F1F5 | @jojo_config | 9BDB29"
@@ -60302,6 +60271,7 @@ proxy-groups:
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | BF71EC"
   - "CA \U0001F1E8\U0001F1E6 | @jojo_config | F79FD2"
   - "RU \U0001F1F7\U0001F1FA | @jojo_config | EAF75F"
+  - "RU \U0001F1F7\U0001F1FA | @jojo_config | A88909"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 8C69DB"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 8D6ABF"
   - "AU \U0001F1E6\U0001F1FA | @jojo_config | C1BB51"
@@ -60349,7 +60319,7 @@ proxy-groups:
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 2E5E13"
   - "RU \U0001F1F7\U0001F1FA | @jojo_config | 2DE307"
   - "TH \U0001F1F9\U0001F1ED | @jojo_config | 1219E4"
-  - "IR \U0001F1EE\U0001F1F7 | @jojo_config | 150A14"
+  - "Global \U0001F310 | @jojo_config | 150A14"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 961E8C"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 358D0A"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 3B7A52"
@@ -61300,7 +61270,7 @@ proxy-groups:
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | FC7EEB"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 539095"
   - "FR \U0001F1EB\U0001F1F7 | @jojo_config | DDA7AC"
-  - "US \U0001F1FA\U0001F1F8 | @jojo_config | CD523D"
+  - "Global \U0001F310 | @jojo_config | CD523D"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | E2F509"
   - "TR \U0001F1F9\U0001F1F7 | @jojo_config | A8DC0F"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | F25161"
@@ -61489,7 +61459,7 @@ proxy-groups:
   - "NL \U0001F1F3\U0001F1F1 | @jojo_config | CE3436"
   - "Global \U0001F310 | @jojo_config | EBB184"
   - "CH \U0001F1E8\U0001F1ED | @jojo_config | EF683B"
-  - "IR \U0001F1EE\U0001F1F7 | @jojo_config | F2958D"
+  - "Global \U0001F310 | @jojo_config | F2958D"
   - "Global \U0001F310 | @jojo_config | 8989D9"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 35F5BD"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 1414B0"
@@ -61583,11 +61553,12 @@ proxy-groups:
   - "Global \U0001F310 | @jojo_config | 96B1AB"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 67707F"
   - "AE \U0001F1E6\U0001F1EA | @jojo_config | 3BEC03"
-  - "DE \U0001F1E9\U0001F1EA | @jojo_config | E5A146"
+  - "AE \U0001F1E6\U0001F1EA | @jojo_config | E5A146"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 259DEE"
   - "Global \U0001F310 | @jojo_config | DFEE2A"
   - "IR \U0001F1EE\U0001F1F7 | @jojo_config | ADD799"
   - "IR \U0001F1EE\U0001F1F7 | @jojo_config | BE623B"
+  - "US \U0001F1FA\U0001F1F8 | @jojo_config | 73C98C"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 34F7FE"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | E95AE8"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 06D03E"
@@ -61953,7 +61924,7 @@ proxy-groups:
   - "GB \U0001F1EC\U0001F1E7 | @jojo_config | 026F23"
   - "VN \U0001F1FB\U0001F1F3 | @jojo_config | DE68F9"
   - "IR \U0001F1EE\U0001F1F7 | @jojo_config | BA916D"
-  - "FI \U0001F1EB\U0001F1EE | @jojo_config | 165195"
+  - "DE \U0001F1E9\U0001F1EA | @jojo_config | 165195"
   - "IR \U0001F1EE\U0001F1F7 | @jojo_config | F5E950"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 5A2248"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | C350F0"
@@ -62099,7 +62070,7 @@ proxy-groups:
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | AEEE17"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | FF8798"
   - "CA \U0001F1E8\U0001F1E6 | @jojo_config | 39D89D"
-  - "FI \U0001F1EB\U0001F1EE | @jojo_config | 2594ED"
+  - "DE \U0001F1E9\U0001F1EA | @jojo_config | 2594ED"
   - "IR \U0001F1EE\U0001F1F7 | @jojo_config | 9FD206"
   - "FR \U0001F1EB\U0001F1F7 | @jojo_config | 3E04F8"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 587327"
@@ -62308,7 +62279,6 @@ proxy-groups:
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 269A39"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 776391"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | C7E73E"
-  - "US \U0001F1FA\U0001F1F8 | @jojo_config | 53D0CC"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | B0A9B2"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 18FC79"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 474258"
@@ -62448,9 +62418,9 @@ proxy-groups:
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | B7277C"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 5ACCAA"
   - "TR \U0001F1F9\U0001F1F7 | @jojo_config | 5C3745"
-  - "DE \U0001F1E9\U0001F1EA | @jojo_config | 37F541"
+  - "Global \U0001F310 | @jojo_config | 37F541"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 6D3F23"
-  - "DE \U0001F1E9\U0001F1EA | @jojo_config | 62CA1E"
+  - "Global \U0001F310 | @jojo_config | 62CA1E"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 35F2F0"
   - "IR \U0001F1EE\U0001F1F7 | @jojo_config | E8270A"
   - "IR \U0001F1EE\U0001F1F7 | @jojo_config | D9AB1C"
@@ -62755,8 +62725,8 @@ proxy-groups:
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | A6CA0F"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | DDAFDF"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 585D19"
-  - "DE \U0001F1E9\U0001F1EA | @jojo_config | 019131"
-  - "DE \U0001F1E9\U0001F1EA | @jojo_config | 30368A"
+  - "FI \U0001F1EB\U0001F1EE | @jojo_config | 019131"
+  - "FI \U0001F1EB\U0001F1EE | @jojo_config | 30368A"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 8A921C"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | FAF675"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 81E805"
@@ -62982,7 +62952,6 @@ proxy-groups:
   - "JP \U0001F1EF\U0001F1F5 | @jojo_config | 7B4ED8"
   - "JP \U0001F1EF\U0001F1F5 | @jojo_config | 50EB39"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 143737"
-  - "US \U0001F1FA\U0001F1F8 | @jojo_config | E0C902"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | 166836"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | D57224"
   - "BR \U0001F1E7\U0001F1F7 | @jojo_config | 76DE6F"

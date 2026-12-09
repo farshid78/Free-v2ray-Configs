@@ -1,54 +1,23 @@
 {
  "schema": 1,
- "updated_at": "2026-12-09T15:19:06Z",
+ "updated_at": "2026-12-09T15:19:59Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-09T15:19:06Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 53,
   "pid": 2587,
   "host": "runnervm5g69j",
   "note": "run_minutes=12.0"
  },
  "cycle": {
-  "id": "runnervm5g69j:2297",
+  "id": "runnervm5g69j:2290",
   "workflow": "aggregate",
-  "started_at": "2026-12-09T15:03:00Z",
-  "finished_at": "2026-12-09T15:13:16Z",
-  "ok": true,
-  "duration_s": 616.0,
-  "error": "",
-  "stages": {
-   "collection": {
-    "status": "ok",
-    "at": "2026-12-09T15:13:15Z",
-    "detail": "",
-    "duration_s": null
-   },
-   "cascade": {
-    "status": "ok",
-    "at": "2026-12-09T15:13:15Z",
-    "detail": "",
-    "duration_s": null
-   },
-   "google": {
-    "status": "ok",
-    "at": "2026-12-09T15:13:15Z",
-    "detail": "",
-    "duration_s": null
-   },
-   "validation": {
-    "status": "ok",
-    "at": "2026-12-09T15:13:15Z",
-    "detail": "",
-    "duration_s": null
-   },
-   "publish": {
-    "status": "ok",
-    "at": "2026-12-09T15:13:15Z",
-    "detail": "",
-    "duration_s": null
-   }
-  }
+  "started_at": "2026-12-09T15:19:59Z",
+  "finished_at": null,
+  "ok": null,
+  "duration_s": null,
+  "error": null,
+  "stages": {}
  },
  "counts": {
   "collected": 18227,
@@ -81,16 +50,28 @@
   }
  },
  "lock": {
+  "owner": "runnervm5g69j:2290",
+  "workflow": "aggregate",
+  "expires_at": 1796831999.1753776,
+  "chain_id": null,
+  "generation": 0,
+  "fencing_token": 0,
+  "owner_run_id": null,
+  "acquired_at": null,
+  "last_heartbeat": null,
+  "status": null
+ },
+ "leader": {
   "owner": null,
-  "workflow": null,
-  "expires_at": null,
-  "chain_id": "chainA",
-  "generation": 1,
-  "fencing_token": 1,
-  "owner_run_id": "run1",
-  "acquired_at": "2026-11-20T14:32:20Z",
-  "last_heartbeat": "2026-11-20T14:32:20Z",
-  "status": "released"
+  "expires_at": 0,
+  "fencing": 0,
+  "since": null,
+  "host": null
+ },
+ "chain": {
+  "generation": 0,
+  "last_link_at": null,
+  "age_s": null
  },
  "history": [
   {

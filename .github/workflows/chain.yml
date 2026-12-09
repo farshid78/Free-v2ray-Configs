@@ -113,7 +113,24 @@ jobs:
                   "slice_minutes": slice_minutes,
               },
           }
-          chain_url = f"https://api.github.com/repos/{repo}/actions/workflows/425314748/dispatches"
+          # شناسه را با نام پیدا کن (شناسهٔ عددی با بازسازیِ ورک‌فلو عوض می‌شود).
+          chain_wf_id = None
+          try:
+              wf_req = urllib.request.Request(
+                  f"https://api.github.com/repos/{repo}/actions/workflows?per_page=100",
+                  headers={"Authorization": f"Bearer {token}",
+                           "Accept": "application/vnd.github+json"})
+              with urllib.request.urlopen(wf_req, timeout=30) as r:
+                  for w in json.loads(r.read()).get("workflows", []):
+                      if "chain" in w.get("name", "").lower():
+                          chain_wf_id = w["id"]
+                          break
+          except Exception as e:
+              print(f"[freight] could not resolve chain workflow id: {e}")
+          if not chain_wf_id:
+              print("[freight] chain workflow id not found — skipping chain handoff")
+              chain_wf_id = 0
+          chain_url = f"https://api.github.com/repos/{repo}/actions/workflows/{chain_wf_id}/dispatches"
           try:
               req = urllib.request.Request(chain_url, data=json.dumps(chain_payload).encode(),
                                            method="POST")
@@ -125,9 +142,10 @@ jobs:
           except Exception as e:
               print(f"[freight] chain next gen dispatch failed: {e}")
 
-          # 2) live bot slice (no inputs accepted)
-          live_payload = {"ref": "main"}
-          live_url = f"https://api.github.com/repos/{repo}/actions/workflows/424771051/dispatches"
+          # 2) live bot slice — با repository_dispatch تا وابسته به شناسهٔ عددی نباشد
+          live_payload = {"event_type": "live-now",
+                          "client_payload": {"reason": "chain"}}
+          live_url = f"https://api.github.com/repos/{repo}/dispatches"
           try:
               req = urllib.request.Request(live_url, data=json.dumps(live_payload).encode(),
                                            method="POST")
@@ -135,7 +153,7 @@ jobs:
               req.add_header("Accept", "application/vnd.github+json")
               req.add_header("X-GitHub-Api-Version", "2022-11-28")
               with urllib.request.urlopen(req, timeout=30) as r:
-                  print(f"[freight] live bot slice dispatched → {r.status}")
+                  print(f"[freight] live bot seed dispatched → {r.status}")
           except Exception as e:
-              print(f"[freight] live bot slice dispatch failed: {e}")
+              print(f"[freight] live bot seed failed: {e}")
           PY

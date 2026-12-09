@@ -35,6 +35,14 @@ on:
         description: "Why this slice was triggered (cron/handoff/watchdog/manual)"
         required: false
         default: "cron"
+  # ★ چرا repository_dispatch ★
+  # زمان‌بندیِ cron در GitHub Actions دیر یا اصلاً اجرا می‌شود (سنجیده روی همین
+  # مخزن: به‌جای هر ۱۰ دقیقه، هر ۹ تا ۱۲ ساعت). پس «زنجیرهٔ خودگردان» از این
+  # مسیر ساخته می‌شود: هر برش، پیش از پایان، event زیر را می‌فرستد و اجرای بعدی
+  # در صفِ `bot-live` می‌ماند. طبق مستنداتِ GitHub، برخلاف رویدادهای `push`،
+  # dispatchِ ساخته‌شده با GITHUB_TOKEN یک اجرای تازه می‌سازد.
+  repository_dispatch:
+    types: [live-now]
 
 concurrency:
   group: bot-live
@@ -72,6 +80,41 @@ jobs:
 
       - name: 📦 Install bot dependencies
         run: pip install -r bot/requirements.txt
+
+      # ── ★ نگه‌دارندهٔ زنجیره: اجرای بعدی را همین اول صف کن ★ ──────────────
+      # چرا در ابتدا و نه در پایان: اگر این برش با سقفِ زمان (timeout) یا خطا
+      # کشته شود، گام‌های پایانی اجرا نمی‌شوند و زنجیره می‌شکند. با dispatchِ
+      # زودهنگام، اجرای بعدی از همان ثانیه در صفِ `bot-live` منتظر است و به‌محضِ
+      # آزاد شدن گروه، شروع می‌شود. گروهِ concurrency فقط **یک** اجرای در انتظار
+      # نگه می‌دارد؛ هر dispatchِ تازه جای قبلی را می‌گیرد، پس تکرار ضرری ندارد.
+      - name: 🔁 Queue next slice (keepalive)
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request
+          token = os.environ.get("GITHUB_TOKEN")
+          repo = os.environ.get("REPO")
+          if not (token and repo):
+              print("[keepalive] no token/repo — skip")
+              raise SystemExit(0)
+          body = json.dumps({"event_type": "live-now",
+                             "client_payload": {"reason": "keepalive"}}).encode()
+          req = urllib.request.Request(
+              f"https://api.github.com/repos/{repo}/dispatches",
+              data=body, method="POST",
+          )
+          req.add_header("Authorization", f"Bearer {token}")
+          req.add_header("Accept", "application/vnd.github+json")
+          req.add_header("X-GitHub-Api-Version", "2022-11-28")
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print(f"[keepalive] next slice queued → {r.status}")
+          except Exception as e:
+              print(f"[keepalive] dispatch failed: {e}", flush=True)
+          PY
 
       - name: 📥 Pull runtime status
         # وضعیتِ چرخه‌ها و شمارنده‌ها را از شاخهٔ state می‌خواند تا داشبورد
@@ -111,20 +154,16 @@ jobs:
           REPO: ${{ github.repository }}
         run: |
           python - <<'PY'
-          import json, os, time, urllib.request
-          trigger = os.environ.get("TRIGGER_REASON", "unknown")
+          import json, os, urllib.request
           token = os.environ.get("GITHUB_TOKEN")
           repo = os.environ.get("REPO")
           if not (token and repo):
               print("[freight] no token/repo — skip freight")
               raise SystemExit(0)
-          payload = {
-              "ref": "main",
-              "inputs": {"reason": f"{trigger}-handoff"},
-          }
-          body = json.dumps(payload).encode()
+          body = json.dumps({"event_type": "live-now",
+                             "client_payload": {"reason": "freight"}}).encode()
           req = urllib.request.Request(
-              f"https://api.github.com/repos/{repo}/actions/workflows/{os.environ.get('GITHUB_WORKFLOW_ID','')}/dispatches",
+              f"https://api.github.com/repos/{repo}/dispatches",
               data=body, method="POST",
           )
           req.add_header("Authorization", f"Bearer {token}")
@@ -133,9 +172,6 @@ jobs:
           try:
               with urllib.request.urlopen(req, timeout=30) as r:
                   print(f"[freight] dispatched next slice → {r.status}")
-          except urllib.error.HTTPError as e:
-              body_text = e.read().decode("utf-8", "replace")[:200]
-              print(f"[freight] dispatch rejected: {e.code} {e.reason} {body_text}", flush=True)
           except Exception as e:
               print(f"[freight] dispatch failed: {e}", flush=True)
           PY

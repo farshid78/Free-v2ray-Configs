@@ -1944,3 +1944,52 @@ jobs:
             ARGS+=(--failed --error "aggregate step: $BIG")
           fi
           python scripts/status.py report --root . "${ARGS[@]}"
+
+      # ── ★ بذرِ زنجیرهٔ ربات ★ ────────────────────────────────────────────
+      # چرا: زمان‌بندیِ cron در این مخزن به‌شدت کم‌اجرا می‌شود (سنجیده: به‌جای
+      # هر ۱۰ دقیقه، هر ۹ تا ۱۲ ساعت). اگر زنجیرهٔ ربات جایی بشکند، هیچ
+      # اجرایی آن را برنمی‌گرداند تا cron بعدی — و آن هم ساعت‌ها بعد. این گام
+      # هر دورِ تجمیع را به یک «بذر» تبدیل می‌کند: اگر ربات آفلاین باشد، یک
+      # برشِ تازه dispatch می‌شود و زنجیره دوباره راه می‌افتد.
+      # اگر ربات آنلاین باشد، dispatch فقط یک اجرای در انتظار می‌گذارد که با
+      # آمدنِ برشِ بعدی جایگزین می‌شود؛ پس هزینه‌اش ناچیز است.
+      - name: 🌱 Seed live bot (keep chain alive)
+        if: always()
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import json, os, time, urllib.request
+          from pathlib import Path
+          token = os.environ.get("GITHUB_TOKEN")
+          repo = os.environ.get("REPO")
+          if not (token and repo):
+              print("[seed] no token/repo — skip")
+              raise SystemExit(0)
+          stale = True
+          try:
+              d = json.loads(Path("data/runtime/status.json").read_text(encoding="utf-8"))
+              hb = (d.get("bot") or {}).get("last_heartbeat")
+              if hb:
+                  t = time.strptime(hb, "%Y-%m-%dT%H:%M:%SZ")
+                  stale = (time.time() - time.mktime(t)) > 150
+          except Exception:
+              stale = True
+          if not stale:
+              print("[seed] bot heartbeat is fresh — no seed needed")
+              raise SystemExit(0)
+          body = json.dumps({"event_type": "live-now",
+                             "client_payload": {"reason": "aggregate-seed"}}).encode()
+          req = urllib.request.Request(f"https://api.github.com/repos/{repo}/dispatches",
+                                       data=body, method="POST")
+          req.add_header("Authorization", f"Bearer {token}")
+          req.add_header("Accept", "application/vnd.github+json")
+          req.add_header("X-GitHub-Api-Version", "2022-11-28")
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print(f"[seed] live slice seeded → {r.status}")
+          except Exception as e:
+              print(f"[seed] failed: {e}", flush=True)
+          PY

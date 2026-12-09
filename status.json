@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2026-12-09T14:40:35Z",
+ "updated_at": "2026-12-09T14:40:50Z",
  "bot": {
   "online": true,
-  "last_heartbeat": "2026-12-09T14:40:35Z",
+  "last_heartbeat": "2026-12-09T14:40:50Z",
   "heartbeat_age_s": 0,
-  "pid": 2965,
-  "host": "runnervm5g69j",
-  "note": "run_minutes=12.0"
+  "pid": 20264,
+  "host": "DESKTOP-PJH7B1E",
+  "note": "run_minutes=0.0"
  },
  "cycle": {
   "id": "DESKTOP-PJH7B1E:11564",
@@ -38,9 +38,9 @@
   "invalid": 1,
   "new": 40,
   "duplicate": 9756,
-  "sent": 62,
+  "sent": 910,
   "send_failed": 16,
-  "queued": 1154
+  "queued": 1245
  },
  "workflows": {
   "test": {

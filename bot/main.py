@@ -156,6 +156,9 @@ def _schedule_lifetime(app: Application) -> None:
         # از داخلِ یک job، loop را زیرِ پای همان job می‌بندد — با اجرای واقعی
         # دیده شد که پروسه تا تایم‌اوت زنده ماند و `Event loop is closed` داد.
         logging.info("⏹️ عمرِ این برش تمام شد (%.1f دقیقه) — خاموشیِ تمیز", RUN_MINUTES)
+        # اول حلقهٔ رهبری را بخوابان، وگرنه یک تمدیدِ هم‌زمان با shutdown
+        # پروسه را با کدِ ۱ می‌کشد و برشِ سالم «شکست‌خورده» ثبت می‌شود.
+        leader.stop()
         context.application.stop_running()
 
     app.job_queue.run_once(_stop, when=RUN_MINUTES * 60)

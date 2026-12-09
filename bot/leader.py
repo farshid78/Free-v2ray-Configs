@@ -40,6 +40,11 @@ TTL = float(os.environ.get("BOT_LEADER_TTL_S", "180") or 180)
 ENABLED = (os.environ.get("BOT_LEADER", "1") or "1").strip().lower() not in (
     "0", "false", "no", "off")
 
+#: پرچمِ خاموشیِ تمیز. حلقهٔ تمدید باید در این حالت **بی‌صدا** برگردد.
+#: بدونِ این، یک تمدیدِ دیررس هنگامِ shutdown پروسه را با کدِ ۱ می‌کشت و
+#: گامِ «Run bot» قرمز می‌شد، در حالی که برش سالم تمام شده بود (دیده شد).
+_stopping = threading.Event()
+
 
 def acquire(wait_s: float = 900.0, retry_s: float = 20.0) -> bool:
     """تلاش برای رهبرشدن. True = این نمونه باید poll کند.
@@ -74,12 +79,24 @@ def start_renew_loop() -> threading.Thread | None:
     interval = max(15.0, TTL / 3.0)
 
     def _loop() -> None:
-        while True:
-            time.sleep(interval)
+        misses = 0
+        while not _stopping.is_set():
+            if _stopping.wait(interval):
+                return
             try:
-                if not rt.renew_bot_leader(OWNER, TTL):
-                    logging.error("leader: lease lost to another instance — exiting")
-                    os._exit(1)
+                if rt.renew_bot_leader(OWNER, TTL):
+                    misses = 0
+                    continue
+                misses += 1
+                # یک تمدیدِ ناموفق می‌تواند مسابقهٔ لحظه‌ای با publish باشد؛
+                # قبل از تسلیم، سه بار دیگر هم تلاش کن.
+                if misses < 3:
+                    logging.warning("leader: renew rejected (%d/3) — retrying", misses)
+                    continue
+                if _stopping.is_set():
+                    return
+                logging.error("leader: lease lost to another instance — exiting")
+                os._exit(1)
             except Exception:
                 # خطای شبکه نباید ربات را بکشد؛ lease با TTL خودش منقضی می‌شود.
                 logging.warning("leader: renew failed (network?) — will retry", exc_info=True)
@@ -89,7 +106,13 @@ def start_renew_loop() -> threading.Thread | None:
     return t
 
 
+def stop() -> None:
+    """حلقهٔ تمدید را بی‌صدا می‌بندد (قبل از shutdown صدا بزنید)."""
+    _stopping.set()
+
+
 def release() -> None:
+    stop()
     if not ENABLED:
         return
     try:

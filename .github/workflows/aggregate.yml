@@ -1971,15 +1971,28 @@ jobs:
           if not (token and repo):
               print("[seed] no token/repo — skip")
               raise SystemExit(0)
+          # منبعِ حقیقت، نسخهٔ **منتشرشده** روی شاخهٔ state است، نه فایلِ محلی.
+          # چرا: در چک‌اوتِ aggregate هیچ heartbeatِ رباتی وجود ندارد (pull آن را
+          # نمی‌آورد)؛ پس بررسیِ محلی همیشه «کهنه» می‌گفت و هر دورِ تجمیع یک
+          # live-now اضافه می‌فرستاد — با اینکه ربات آنلاین بود (اندازه‌گیری شد:
+          # ۴ dispatch در ۱۲ دقیقه، هر کدام یک اجرای در صفِ اضافه).
+          STALE_S = 240
           stale = True
-          try:
-              d = json.loads(Path("data/runtime/status.json").read_text(encoding="utf-8"))
-              hb = (d.get("bot") or {}).get("last_heartbeat")
-              if hb:
-                  t = time.strptime(hb, "%Y-%m-%dT%H:%M:%SZ")
-                  stale = (time.time() - time.mktime(t)) > 150
-          except Exception:
-              stale = True
+          raw = ("https://raw.githubusercontent.com/" + repo + "/state/status.json"
+                 + "?t=" + str(int(time.time())))
+          for src in (raw, f"https://cdn.jsdelivr.net/gh/{repo}@state/status.json"):
+              try:
+                  with urllib.request.urlopen(
+                          urllib.request.Request(src, headers={"User-Agent": "seed"}),
+                          timeout=12) as r:
+                      d = json.loads(r.read().decode("utf-8"))
+                  hb = (d.get("bot") or {}).get("last_heartbeat")
+                  if hb:
+                      t = time.strptime(hb, "%Y-%m-%dT%H:%M:%SZ")
+                      stale = (time.time() - time.mktime(t)) > STALE_S
+                  break
+              except Exception as exc:
+                  print(f"[seed] {src} unreadable: {exc}")
           if not stale:
               print("[seed] bot heartbeat is fresh — no seed needed")
               raise SystemExit(0)

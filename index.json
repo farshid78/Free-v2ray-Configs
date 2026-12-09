@@ -1,11 +1,11 @@
 {
   "brand": "@jojo_config",
   "generator": "jojo-aggregator aggregator",
-  "updated_at": "2026-12-09T14:44:35.433982+00:00",
-  "updated_at_unix": 1796827475,
-  "next_update_eta": "2026-12-09T14:59:35.433982+00:00",
+  "updated_at": "2026-12-09T15:03:39.990582+00:00",
+  "updated_at_unix": 1796828619,
+  "next_update_eta": "2026-12-09T15:18:39.990582+00:00",
   "update_interval_minutes": 15,
-  "elapsed_seconds": 22.3,
+  "elapsed_seconds": 20.2,
   "raw_base": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main",
   "cdn_base": "https://cdn.jsdelivr.net/gh/farshid78/Free-v2ray-Configs@main",
   "primary_base": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main",
@@ -23,14 +23,14 @@
   },
   "categories": {
     "all": {
-      "unique": 10157,
+      "unique": 10158,
       "broken": 1,
-      "duplicates": 8055,
+      "duplicates": 8054,
       "total_fetched": 18227,
       "active_sources": 9,
       "protocols": {
         "vmess": 5090,
-        "vless": 3819,
+        "vless": 3820,
         "shadowsocks": 797,
         "hysteria2": 242,
         "trojan": 204,
@@ -78,14 +78,14 @@
       }
     },
     "light": {
-      "unique": 6564,
+      "unique": 6565,
       "broken": 0,
-      "duplicates": 2619,
+      "duplicates": 2618,
       "total_fetched": 9186,
       "active_sources": 6,
       "protocols": {
         "vmess": 5039,
-        "vless": 893,
+        "vless": 894,
         "shadowsocks": 403,
         "hysteria2": 215,
         "trojan": 12,
@@ -106,7 +106,7 @@
   },
   "protocols": {
     "vmess": 5090,
-    "vless": 3819,
+    "vless": 3820,
     "shadowsocks": 797,
     "hysteria2": 242,
     "trojan": 204,
@@ -170,7 +170,7 @@
   },
   "cascade_categories": {
     "verified": {
-      "unique": 1094,
+      "unique": 1084,
       "criterion": "a real proxied request succeeded in ALL rounds of this run",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/verified/configs.txt",
@@ -184,7 +184,7 @@
       }
     },
     "fast": {
-      "unique": 798,
+      "unique": 786,
       "criterion": "verified AND median delay across all rounds is under the threshold",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/fast/configs.txt",
@@ -198,7 +198,7 @@
       }
     },
     "secure": {
-      "unique": 670,
+      "unique": 637,
       "criterion": "verified AND forward secrecy ((EC)DHE via TLS/REALITY/QUIC) AND certificate validation not disabled",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/secure/configs.txt",
@@ -212,7 +212,7 @@
       }
     },
     "google": {
-      "unique": 495,
+      "unique": 487,
       "criterion": "verified AND, in all rounds, a real proxied request succeeded to gstatic, YouTube and Play generate_204 (exactly 204), a Google Maven POM (2xx) and gemini.google.com (2xx: not blocked, not CAPTCHA-flagged) AND Google places the exit IP in a Gemini-supported country; measured from the CI runner",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/google/configs.txt",
@@ -234,7 +234,7 @@
   },
   "countries": {
     "count": 39,
-    "configs": 1094,
+    "configs": 1084,
     "source": "verified",
     "criterion": "verified configs grouped by the server's country (GeoIP); one .txt per country",
     "index": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/Countries/index.json",
@@ -243,15 +243,15 @@
   "freshness": {
     "cascade": {
       "state": "fresh",
-      "tested_at": "2026-12-09 14:48 UTC",
+      "tested_at": "2026-12-09 15:07 UTC",
       "age_minutes": 0,
-      "detail": "1094 configs"
+      "detail": "1084 configs"
     },
     "google": {
       "state": "fresh",
-      "tested_at": "2026-12-09 14:53 UTC",
+      "tested_at": "2026-12-09 15:12 UTC",
       "age_minutes": 0,
-      "detail": "495 configs"
+      "detail": "487 configs"
     }
   }
 }

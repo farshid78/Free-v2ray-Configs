@@ -1811,8 +1811,8 @@
         "NE 🇳🇪 | @jojo_config | 3A3A9B",
         "DE 🇩🇪 | @jojo_config | 6BE440",
         "SG 🇸🇬 | @jojo_config | 6B7057",
-        "TR 🇹🇷 | @jojo_config | F17F5F",
-        "TR 🇹🇷 | @jojo_config | 5DF2AE",
+        "US 🇺🇸 | @jojo_config | F17F5F",
+        "US 🇺🇸 | @jojo_config | 5DF2AE",
         "US 🇺🇸 | @jojo_config | A875BF",
         "FI 🇫🇮 | @jojo_config | 3028E3",
         "SG 🇸🇬 | @jojo_config | 92C096",
@@ -3205,7 +3205,7 @@
         "RU 🇷🇺 | @jojo_config | 268512",
         "LV 🇱🇻 | @jojo_config | DF5A5A",
         "SG 🇸🇬 | @jojo_config | E52FF3",
-        "DE 🇩🇪 | @jojo_config | 092FF3",
+        "NL 🇳🇱 | @jojo_config | 092FF3",
         "US 🇺🇸 | @jojo_config | 71A442",
         "US 🇺🇸 | @jojo_config | 06CB5C",
         "US 🇺🇸 | @jojo_config | DE108E",
@@ -3356,6 +3356,7 @@
         "GB 🇬🇧 | @jojo_config | 01E388",
         "DE 🇩🇪 | @jojo_config | 994EC1",
         "DE 🇩🇪 | @jojo_config | 4920EC",
+        "DE 🇩🇪 | @jojo_config | 550400",
         "DE 🇩🇪 | @jojo_config | C58B75",
         "DE 🇩🇪 | @jojo_config | 0408DC",
         "DE 🇩🇪 | @jojo_config | A6B014",
@@ -3456,8 +3457,8 @@
         "RU 🇷🇺 | @jojo_config | 1AD51A",
         "FI 🇫🇮 | @jojo_config | CE2A57",
         "FI 🇫🇮 | @jojo_config | BCD9AE",
-        "SG 🇸🇬 | @jojo_config | F54346",
-        "SG 🇸🇬 | @jojo_config | 0CBECB",
+        "Global 🌐 | @jojo_config | F54346",
+        "Global 🌐 | @jojo_config | 0CBECB",
         "KR 🇰🇷 | @jojo_config | 08B5A6",
         "Global 🌐 | @jojo_config | E26B41",
         "US 🇺🇸 | @jojo_config | 99F3B0",
@@ -11430,8 +11431,8 @@
         "NE 🇳🇪 | @jojo_config | 3A3A9B",
         "DE 🇩🇪 | @jojo_config | 6BE440",
         "SG 🇸🇬 | @jojo_config | 6B7057",
-        "TR 🇹🇷 | @jojo_config | F17F5F",
-        "TR 🇹🇷 | @jojo_config | 5DF2AE",
+        "US 🇺🇸 | @jojo_config | F17F5F",
+        "US 🇺🇸 | @jojo_config | 5DF2AE",
         "US 🇺🇸 | @jojo_config | A875BF",
         "FI 🇫🇮 | @jojo_config | 3028E3",
         "SG 🇸🇬 | @jojo_config | 92C096",
@@ -12824,7 +12825,7 @@
         "RU 🇷🇺 | @jojo_config | 268512",
         "LV 🇱🇻 | @jojo_config | DF5A5A",
         "SG 🇸🇬 | @jojo_config | E52FF3",
-        "DE 🇩🇪 | @jojo_config | 092FF3",
+        "NL 🇳🇱 | @jojo_config | 092FF3",
         "US 🇺🇸 | @jojo_config | 71A442",
         "US 🇺🇸 | @jojo_config | 06CB5C",
         "US 🇺🇸 | @jojo_config | DE108E",
@@ -12975,6 +12976,7 @@
         "GB 🇬🇧 | @jojo_config | 01E388",
         "DE 🇩🇪 | @jojo_config | 994EC1",
         "DE 🇩🇪 | @jojo_config | 4920EC",
+        "DE 🇩🇪 | @jojo_config | 550400",
         "DE 🇩🇪 | @jojo_config | C58B75",
         "DE 🇩🇪 | @jojo_config | 0408DC",
         "DE 🇩🇪 | @jojo_config | A6B014",
@@ -13075,8 +13077,8 @@
         "RU 🇷🇺 | @jojo_config | 1AD51A",
         "FI 🇫🇮 | @jojo_config | CE2A57",
         "FI 🇫🇮 | @jojo_config | BCD9AE",
-        "SG 🇸🇬 | @jojo_config | F54346",
-        "SG 🇸🇬 | @jojo_config | 0CBECB",
+        "Global 🌐 | @jojo_config | F54346",
+        "Global 🌐 | @jojo_config | 0CBECB",
         "KR 🇰🇷 | @jojo_config | 08B5A6",
         "Global 🌐 | @jojo_config | E26B41",
         "US 🇺🇸 | @jojo_config | 99F3B0",
@@ -39114,7 +39116,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       }
     },
@@ -41423,7 +41425,7 @@
     },
     {
       "type": "vless",
-      "tag": "TR 🇹🇷 | @jojo_config | F17F5F",
+      "tag": "US 🇺🇸 | @jojo_config | F17F5F",
       "server": "8d3887t.nl25.h1clayd.shop",
       "server_port": 443,
       "uuid": "2d6b68d0-8376-4338-8225-db1c8226a6eb",
@@ -41443,7 +41445,7 @@
     },
     {
       "type": "vless",
-      "tag": "TR 🇹🇷 | @jojo_config | 5DF2AE",
+      "tag": "US 🇺🇸 | @jojo_config | 5DF2AE",
       "server": "8d3887t.nl25.h1clayd.shop",
       "server_port": 443,
       "uuid": "2d6b68d0-8376-4338-8225-db1c8226a6eb",
@@ -67147,7 +67149,7 @@
     },
     {
       "type": "vless",
-      "tag": "DE 🇩🇪 | @jojo_config | 092FF3",
+      "tag": "NL 🇳🇱 | @jojo_config | 092FF3",
       "server": "cdn7-39.vk-cdnvideo.com",
       "server_port": 8443,
       "uuid": "931729a8-3c20-4841-89a1-f18dc9ce0a6f",
@@ -69855,6 +69857,27 @@
     },
     {
       "type": "vless",
+      "tag": "DE 🇩🇪 | @jojo_config | 550400",
+      "server": "152.53.182.222",
+      "server_port": 8443,
+      "uuid": "9e42c913-9d18-46ba-8017-93bcd6fce6c2",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.github.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU",
+          "short_id": "10e6b484e4ec"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "DE 🇩🇪 | @jojo_config | C58B75",
       "server": "leviko-de2021.shopingggg.ir",
       "server_port": 8443,
@@ -71704,7 +71727,7 @@
     },
     {
       "type": "vless",
-      "tag": "SG 🇸🇬 | @jojo_config | F54346",
+      "tag": "Global 🌐 | @jojo_config | F54346",
       "server": "w394e83be.szf-node.552213.xyz",
       "server_port": 1105,
       "uuid": "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef",
@@ -71725,7 +71748,7 @@
     },
     {
       "type": "vless",
-      "tag": "SG 🇸🇬 | @jojo_config | 0CBECB",
+      "tag": "Global 🌐 | @jojo_config | 0CBECB",
       "server": "xdq4zjzme.szf-node.552213.xyz",
       "server_port": 2105,
       "uuid": "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef",
@@ -84196,7 +84219,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         }
       }
     },

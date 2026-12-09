@@ -1404,8 +1404,8 @@
         "NE 🇳🇪 | @jojo_config | 3A3A9B",
         "DE 🇩🇪 | @jojo_config | 6BE440",
         "SG 🇸🇬 | @jojo_config | 6B7057",
-        "TR 🇹🇷 | @jojo_config | F17F5F",
-        "TR 🇹🇷 | @jojo_config | 5DF2AE",
+        "US 🇺🇸 | @jojo_config | F17F5F",
+        "US 🇺🇸 | @jojo_config | 5DF2AE",
         "US 🇺🇸 | @jojo_config | A875BF",
         "FI 🇫🇮 | @jojo_config | 3028E3",
         "SG 🇸🇬 | @jojo_config | 92C096",
@@ -2593,7 +2593,7 @@
         "RU 🇷🇺 | @jojo_config | 268512",
         "LV 🇱🇻 | @jojo_config | DF5A5A",
         "SG 🇸🇬 | @jojo_config | E52FF3",
-        "DE 🇩🇪 | @jojo_config | 092FF3",
+        "NL 🇳🇱 | @jojo_config | 092FF3",
         "US 🇺🇸 | @jojo_config | 71A442",
         "Global 🌐 | @jojo_config | C80870",
         "Global 🌐 | @jojo_config | A75A33",
@@ -5501,8 +5501,8 @@
         "NE 🇳🇪 | @jojo_config | 3A3A9B",
         "DE 🇩🇪 | @jojo_config | 6BE440",
         "SG 🇸🇬 | @jojo_config | 6B7057",
-        "TR 🇹🇷 | @jojo_config | F17F5F",
-        "TR 🇹🇷 | @jojo_config | 5DF2AE",
+        "US 🇺🇸 | @jojo_config | F17F5F",
+        "US 🇺🇸 | @jojo_config | 5DF2AE",
         "US 🇺🇸 | @jojo_config | A875BF",
         "FI 🇫🇮 | @jojo_config | 3028E3",
         "SG 🇸🇬 | @jojo_config | 92C096",
@@ -6690,7 +6690,7 @@
         "RU 🇷🇺 | @jojo_config | 268512",
         "LV 🇱🇻 | @jojo_config | DF5A5A",
         "SG 🇸🇬 | @jojo_config | E52FF3",
-        "DE 🇩🇪 | @jojo_config | 092FF3",
+        "NL 🇳🇱 | @jojo_config | 092FF3",
         "US 🇺🇸 | @jojo_config | 71A442",
         "Global 🌐 | @jojo_config | C80870",
         "Global 🌐 | @jojo_config | A75A33",
@@ -25509,7 +25509,7 @@
     },
     {
       "type": "vless",
-      "tag": "TR 🇹🇷 | @jojo_config | F17F5F",
+      "tag": "US 🇺🇸 | @jojo_config | F17F5F",
       "server": "8d3887t.nl25.h1clayd.shop",
       "server_port": 443,
       "uuid": "2d6b68d0-8376-4338-8225-db1c8226a6eb",
@@ -25529,7 +25529,7 @@
     },
     {
       "type": "vless",
-      "tag": "TR 🇹🇷 | @jojo_config | 5DF2AE",
+      "tag": "US 🇺🇸 | @jojo_config | 5DF2AE",
       "server": "8d3887t.nl25.h1clayd.shop",
       "server_port": 443,
       "uuid": "2d6b68d0-8376-4338-8225-db1c8226a6eb",
@@ -47311,7 +47311,7 @@
     },
     {
       "type": "vless",
-      "tag": "DE 🇩🇪 | @jojo_config | 092FF3",
+      "tag": "NL 🇳🇱 | @jojo_config | 092FF3",
       "server": "cdn7-39.vk-cdnvideo.com",
       "server_port": 8443,
       "uuid": "931729a8-3c20-4841-89a1-f18dc9ce0a6f",
@@ -61556,7 +61556,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         }
       }
     },

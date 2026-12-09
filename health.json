@@ -1,8 +1,8 @@
 {
   "brand": "@jojo_config",
-  "checked_at": "2026-12-09T14:44:35.434918+00:00",
-  "checked_at_unix": 1796827475,
-  "elapsed_seconds": 22.3,
+  "checked_at": "2026-12-09T15:03:39.991349+00:00",
+  "checked_at_unix": 1796828619,
+  "elapsed_seconds": 20.2,
   "summary": {
     "total": 13,
     "ok": 9,
@@ -20,7 +20,7 @@
       "count": 160,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 117
+      "latency_ms": 115
     },
     {
       "url": "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt",
@@ -30,7 +30,7 @@
       "count": 549,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 51
+      "latency_ms": 74
     },
     {
       "url": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt",
@@ -56,7 +56,7 @@
       "count": 5437,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 231
+      "latency_ms": 278
     },
     {
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
@@ -66,7 +66,7 @@
       "count": 1807,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 107
+      "latency_ms": 104
     },
     {
       "url": "https://raw.githubusercontent.com/Danialsamadi/v2go/main/AllConfigsSub.txt",
@@ -76,7 +76,7 @@
       "count": 733,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 57
+      "latency_ms": 83
     },
     {
       "url": "https://raw.githubusercontent.com/LalatinaHub/LatinaSub/main/result/sub",
@@ -86,7 +86,7 @@
       "count": 500,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 142
+      "latency_ms": 158
     },
     {
       "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/refs/heads/main/V2RAY_RAW.txt",
@@ -96,7 +96,7 @@
       "count": 78,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 106
+      "latency_ms": 65
     },
     {
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/All_Configs_base64_Sub.txt",
@@ -106,7 +106,7 @@
       "count": 8820,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 441
+      "latency_ms": 532
     },
     {
       "url": "https://raw.githubusercontent.com/ShadowException/VPN/refs/heads/main/configs/VPN-cat",
@@ -116,7 +116,7 @@
       "count": 143,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 35
+      "latency_ms": 105
     },
     {
       "url": "https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/refs/heads/main/config/all_configs.txt",
@@ -344,23 +344,23 @@
     "db_loaded": 1,
     "by_ip_literal": 3985,
     "unknown_ip_literal": 3,
-    "by_dns": 1468,
-    "dns_failed": 651,
+    "by_dns": 1466,
+    "dns_failed": 653,
     "unknown_after_dns": 16,
     "skipped_no_db": 0,
-    "hosts_resolved": 5453,
-    "hosts_unknown": 670
+    "hosts_resolved": 5451,
+    "hosts_unknown": 672
   },
   "cascade": {
     "exit_country": {
-      "colo": "ORD",
+      "colo": "MSP",
       "loc": "US",
       "source": "https://cp.cloudflare.com/cdn-cgi/trace"
     },
     "layers": {
       "l0_l1": {
-        "in": 10157,
-        "out": 10109,
+        "in": 10158,
+        "out": 10110,
         "dropped": {
           "unparsable": 29,
           "invalid_port": 1,
@@ -369,57 +369,57 @@
           "invalid_server": 3
         },
         "endpoints_unique": 6756,
-        "dedup_saving_pct": 33.17,
-        "seconds": 0.34
+        "dedup_saving_pct": 33.18,
+        "seconds": 0.23
       },
       "l2": {
-        "in": 10109,
-        "out": 5481,
-        "open_pct": 54.22,
-        "open_pct_of_raw_input": 53.96,
-        "dns_failed": 637,
-        "dns_seconds": 16.85,
-        "tcp_seconds": 9.78,
+        "in": 10110,
+        "out": 5497,
+        "open_pct": 54.37,
+        "open_pct_of_raw_input": 54.11,
+        "dns_failed": 639,
+        "dns_seconds": 16.24,
+        "tcp_seconds": 9.77,
         "fd_before": 6,
         "fd_after": 6,
-        "seconds": 27.01
+        "seconds": 26.25
       },
       "l3": {
-        "in": 5481,
+        "in": 5497,
         "rounds": 3,
         "per_run_ok": [
-          1301,
-          1283,
-          1285
+          1314,
+          1334,
+          1260
         ],
-        "ever_ok": 1447,
-        "stable": 1094,
-        "flaky_pct": 24.4,
-        "seconds": 182.24
+        "ever_ok": 1502,
+        "stable": 1084,
+        "flaky_pct": 27.83,
+        "seconds": 187.24
       }
     },
     "buckets": {
-      "verified": 1094,
-      "fast": 798,
-      "secure": 670,
+      "verified": 1084,
+      "fast": 786,
+      "secure": 637,
       "top": 100,
       "top_short_by": 0,
       "fast_threshold_ms": 800
     },
-    "total_seconds": 210.23
+    "total_seconds": 214.1
   },
   "freshness": {
     "cascade": {
       "state": "fresh",
-      "tested_at": "2026-12-09 14:48 UTC",
+      "tested_at": "2026-12-09 15:07 UTC",
       "age_minutes": 0,
-      "detail": "1094 configs"
+      "detail": "1084 configs"
     },
     "google": {
       "state": "fresh",
-      "tested_at": "2026-12-09 14:53 UTC",
+      "tested_at": "2026-12-09 15:12 UTC",
       "age_minutes": 0,
-      "detail": "495 configs"
+      "detail": "487 configs"
     }
   },
   "google": {
@@ -454,7 +454,7 @@
       }
     },
     "removed_previous": [],
-    "input": 1094,
+    "input": 1084,
     "reference": {
       "ok": true,
       "endpoints": {
@@ -496,100 +496,98 @@
       }
     },
     "per_round_seconds": [
-      57.88,
-      54.24
+      56.98,
+      54.79
     ],
-    "panel_ready": 617,
-    "fail": 373,
-    "unknown": 104,
-    "judged": 990,
+    "panel_ready": 595,
+    "fail": 388,
+    "unknown": 101,
+    "judged": 983,
     "per_service": {
       "gstatic": {
-        "all_ok": 954,
-        "all_fail": 6,
-        "mixed": 30,
+        "all_ok": 949,
+        "all_fail": 5,
+        "mixed": 29,
         "fail_outcomes": {
-          "error": 42
+          "error": 39
         }
       },
       "youtube": {
-        "all_ok": 941,
-        "all_fail": 17,
+        "all_ok": 938,
+        "all_fail": 13,
         "mixed": 32,
         "fail_outcomes": {
-          "error": 66
+          "error": 58
         }
       },
       "play": {
-        "all_ok": 925,
-        "all_fail": 16,
-        "mixed": 49,
+        "all_ok": 938,
+        "all_fail": 13,
+        "mixed": 32,
         "fail_outcomes": {
-          "error": 81
+          "error": 58
         }
       },
       "maven": {
-        "all_ok": 712,
-        "all_fail": 245,
-        "mixed": 33,
+        "all_ok": 701,
+        "all_fail": 258,
+        "mixed": 24,
         "fail_outcomes": {
-          "status404": 453,
-          "error": 70
+          "error": 62,
+          "status404": 478
         }
       },
       "gemini": {
-        "all_ok": 800,
-        "all_fail": 156,
-        "mixed": 34,
+        "all_ok": 753,
+        "all_fail": 201,
+        "mixed": 29,
         "fail_outcomes": {
-          "error": 61,
-          "status403": 216,
-          "status404": 69
+          "status403": 245,
+          "status404": 130,
+          "error": 56
         }
       }
     },
     "geo": {
       "source": "https://www.youtube.com/sw.js_data",
       "kept_by_country": {
-        "US": 273,
+        "US": 264,
         "JP": 37,
+        "DE": 32,
         "SG": 31,
-        "DE": 28,
-        "NL": 20,
-        "FR": 16,
-        "TR": 15,
+        "NL": 17,
+        "FR": 15,
+        "ID": 14,
         "IN": 13,
-        "GB": 10,
-        "HK": 7,
-        "CH": 6,
+        "HK": 9,
+        "GB": 7,
+        "TR": 7,
         "KR": 6,
         "AE": 5,
-        "BR": 3,
-        "ES": 3,
-        "ID": 3,
-        "BH": 2,
+        "VN": 5,
+        "BR": 4,
+        "CH": 4,
+        "SE": 3,
         "CA": 2,
         "EE": 2,
-        "PE": 2,
+        "ES": 2,
+        "FI": 2,
         "SA": 2,
-        "SE": 2,
-        "VN": 2,
         "ZA": 2,
         "IQ": 1,
-        "PK": 1,
-        "PL": 1
+        "PK": 1
       },
       "dropped_unsupported_country": {
-        "RU": 121
+        "RU": 101
       },
       "dropped_unknown": {
-        "fetch_failed": 1
+        "fetch_failed": 7
       },
       "retried": 9,
-      "seconds": 186.09
+      "seconds": 222.64
     },
-    "ready": 495,
-    "ready_pct_of_judged": 50.0,
-    "seconds": 298.77
+    "ready": 487,
+    "ready_pct_of_judged": 49.54,
+    "seconds": 335.11
   }
 }

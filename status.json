@@ -1,64 +1,46 @@
 {
  "schema": 1,
- "updated_at": "2026-12-09T14:33:35Z",
+ "updated_at": "2026-12-09T14:33:49Z",
  "bot": {
   "online": true,
-  "last_heartbeat": "2026-12-09T14:33:35Z",
+  "last_heartbeat": "2026-12-09T14:33:49Z",
   "heartbeat_age_s": 0,
-  "pid": 2965,
-  "host": "runnervm5g69j",
-  "note": "run_minutes=12.0"
+  "pid": 20264,
+  "host": "DESKTOP-PJH7B1E",
+  "note": "run_minutes=0.0"
  },
  "cycle": {
-  "id": "runnervm5g69j:2497",
-  "workflow": "aggregate",
-  "started_at": "2026-12-09T14:18:43Z",
-  "finished_at": "2026-12-09T14:27:40Z",
+  "id": "DESKTOP-PJH7B1E:11564",
+  "workflow": "smoke",
+  "started_at": "2026-11-20T08:30:49Z",
+  "finished_at": "2026-11-20T08:31:16Z",
   "ok": true,
-  "duration_s": 537.7,
+  "duration_s": 27.5,
   "error": "",
   "stages": {
    "collection": {
     "status": "ok",
-    "at": "2026-12-09T14:27:40Z",
-    "detail": "",
-    "duration_s": null
-   },
-   "cascade": {
-    "status": "ok",
-    "at": "2026-12-09T14:27:40Z",
-    "detail": "",
-    "duration_s": null
-   },
-   "google": {
-    "status": "ok",
-    "at": "2026-12-09T14:27:40Z",
-    "detail": "",
-    "duration_s": null
-   },
-   "validation": {
-    "status": "ok",
-    "at": "2026-12-09T14:27:40Z",
-    "detail": "",
+    "at": "2026-11-20T08:31:16Z",
+    "detail": "integration",
     "duration_s": null
    },
    "publish": {
     "status": "ok",
-    "at": "2026-12-09T14:27:40Z",
-    "detail": "",
+    "at": "2026-11-20T08:31:16Z",
+    "detail": "smoke",
     "duration_s": null
    }
   }
  },
  "counts": {
-  "collected": 18231,
-  "verified": 1150,
+  "collected": 21263,
+  "verified": 1108,
   "invalid": 1,
-  "new": 1150,
-  "duplicate": 8076,
-  "sent": 20,
+  "new": 40,
+  "duplicate": 9756,
+  "sent": 858,
   "send_failed": 16,
-  "queued": 1196
+  "queued": 250
  },
  "workflows": {
   "test": {
@@ -84,13 +66,13 @@
   "owner": null,
   "workflow": null,
   "expires_at": null,
-  "chain_id": null,
-  "generation": 0,
-  "fencing_token": 0,
-  "owner_run_id": null,
-  "acquired_at": null,
-  "last_heartbeat": null,
-  "status": null
+  "chain_id": "chainA",
+  "generation": 1,
+  "fencing_token": 1,
+  "owner_run_id": "run1",
+  "acquired_at": "2026-11-20T14:32:20Z",
+  "last_heartbeat": "2026-11-20T14:32:20Z",
+  "status": "released"
  },
  "history": [
   {

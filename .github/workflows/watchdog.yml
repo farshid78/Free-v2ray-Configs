@@ -72,20 +72,71 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python - <<'PY'
-          import os, urllib.request, json
+          import json, os, urllib.request
           repo = os.environ.get("GITHUB_REPOSITORY")
           token = os.environ.get("GITHUB_TOKEN")
           if not repo or not token:
               print("missing repo/token"); raise SystemExit(0)
-          url = f"https://api.github.com/repos/{repo}/dispatches"
           body = json.dumps({"event_type": "aggregate-now"}).encode()
-          req = urllib.request.Request(url, data=body, method="POST")
+          req = urllib.request.Request(
+              f"https://api.github.com/repos/{repo}/dispatches",
+              data=body, method="POST",
+          )
           req.add_header("Authorization", f"Bearer {token}")
           req.add_header("Accept", "application/vnd.github+json")
           req.add_header("X-GitHub-Api-Version", "2022-11-28")
           try:
               with urllib.request.urlopen(req, timeout=30) as r:
-                  print("dispatch status", r.status)
+                  print("aggregate-now dispatch status", r.status)
           except Exception as e:
-              print("dispatch failed:", e)
+              print("aggregate-now dispatch failed:", e)
+          PY
+
+      - name: 🚚 Freight a live slice if chain is stale
+        if: steps.health.outputs.stale == 'true' || steps.health.outputs.expired_lease == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request
+          token = os.environ.get("GITHUB_TOKEN")
+          repo = os.environ.get("REPO")
+          if not (token and repo):
+              print("missing token/repo"); raise SystemExit(0)
+          # pick the live bot workflow id by name
+          import json as _json
+          wf_url = f"https://api.github.com/repos/{repo}/actions/workflows?per_page=100"
+          wf_req = urllib.request.Request(wf_url, headers={
+              "Authorization": f"Bearer {token}",
+              "Accept": "application/vnd.github+json",
+          })
+          wf_id = None
+          try:
+              with urllib.request.urlopen(wf_req, timeout=30) as r:
+                  wf_list = _json.loads(r.read())
+                  for w in wf_list.get("workflows", []):
+                      if "live bot" in w.get("name","").lower():
+                          wf_id = w["id"]
+                          break
+          except Exception as e:
+              print("[watchdog] could not resolve live workflow id:", e)
+          if wf_id:
+              # live bot workflow does not accept inputs; just schedule it.
+              payload = {"ref": "main"}
+              body = _json.dumps(payload).encode()
+              req = urllib.request.Request(
+                  f"https://api.github.com/repos/{repo}/actions/workflows/{wf_id}/dispatches",
+                  data=body, method="POST",
+              )
+              req.add_header("Authorization", f"Bearer {token}")
+              req.add_header("Accept", "application/vnd.github+json")
+              req.add_header("X-GitHub-Api-Version", "2022-11-28")
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      print("[watchdog] freighted live slice →", r.status)
+              except Exception as e:
+                  print("[watchdog] freight dispatch failed:", e)
+          else:
+              print("[watchdog] no live bot workflow id — skipping freight")
           PY

@@ -226,7 +226,7 @@ async def adm_cats_help(update: Update, context: ContextTypes.DEFAULT_TYPE) -> N
         "   Maven POM (۲xx)، gemini robots (۲xx) و کشورِ خروج در فهرستِ Gemini.\n"
         "🌐 all — همهٔ کانفیگ‌های dedup، تست‌نشده.\n"
         "📦 heavy — فقط ۵ منبعِ پرحجم.\n"
-        "⭐ light — فقط ۸ منبعِ گزیده.",
+        "⭐ light — فقط ۸ منبعِ گزیه.\n",
         reply_markup=InlineKeyboardMarkup([
             [InlineKeyboardButton("🔙 بازگشت", callback_data="adm_sources")]]),
     )
@@ -256,7 +256,7 @@ async def adm_scan(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     await q.edit_message_text(
         "🔍 URL را بفرستید (وب‌صفحه، raw لینک، یا t.me/channel):\n"
         "پس از اسکن، تعداد کانفیگ‌های استخراج‌شده و نمونه نشان داده می‌شود "
-        "و می‌توانید آن را به منابع اضافه کنید."
+        "و می‌توانید آن را به منابع اضافه کنید.\n"
     )
 
 
@@ -287,9 +287,6 @@ async def adm_addsource_cat(update: Update, context: ContextTypes.DEFAULT_TYPE) 
     cat = q.data.split(":", 1)[1]
     context.user_data["mode"] = f"addsource_{cat}"
     await q.edit_message_text(f"URL منبع ({cat}) را بفرستید:")
-
-
-
 
 
 async def adm_publish(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
@@ -420,7 +417,7 @@ def _format_channel_msg(line: str, cmap: dict) -> str:
 
 
 async def adm_publish_configs(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
-    """انتشارِ دستیِ یک دور کامل (۲۰ کانفیگ) در کانال، با فاصلهٔ تصادفی."""
+    """انتشارِ دستیِ یک دور کامل (۳۰ کانفیگ) در کانال، با فاصلهٔ تصادفی."""
     q = update.callback_query
     await q.answer()
     if not _is_admin(q.from_user.id):
@@ -541,7 +538,7 @@ async def handle_admin_text(update: Update, context: ContextTypes.DEFAULT_TYPE) 
         ])
         await update.message.reply_text(
             f"✅ {len(lines)} کانفیگ استخراج شد.\nنمونه:\n{sample}\n\n"
-            "برای انتشار، این URL را به منابع اضافه کنید:",
+            "برای انتشار، این URL را به منابع اضافه کنید:\n",
             reply_markup=kb,
         )
     elif mode and mode.startswith("addsource_"):
@@ -567,13 +564,15 @@ async def handle_admin_text(update: Update, context: ContextTypes.DEFAULT_TYPE) 
 # ──────────────────────────────────────────────────────────────────────────────
 _AUTO_STATE_PATH = REPO_ROOT / "data" / "auto_publish_state.json"
 
-#: ۲۰ کانفیگ در هر دور، با فاصلهٔ تصادفی بین هر دو ارسال.
+#: ۳۰ کانفیگ در هر دور، با فاصلهٔ تصادفی بین هر دو ارسال.
+# هدف empirical; با گاردهای FloodWait و dead-letter و backoff، هر دور حدود ۳۰ ثانیه طول می‌کشد.
 _PUBLISH_PER_CYCLE = 30
-_PUBLISH_CYCLE_SECONDS = 40
+_PUBLISH_CYCLE_SECONDS = 30
+
 #: فاصلهٔ پایه. تلگرام برای هر کانال حدود ۲۰ پیام در دقیقه اجازه می‌دهد؛
 #: با اندازه‌گیریِ واقعی، ۴۰ و ۲۵ پیام در دقیقه هر دو «Flood control» دادند
 #: (یک‌بار ۵۱۴ ثانیه قفل شد). ۳.۳ ثانیه ⇒ ~۱۸ پیام در دقیقه، پایین‌تر از
-#: سقف، پس یک دورِ ۲۰تایی ~۶۵ ثانیه طول می‌کشد و پایدار می‌ماند.
+#: سقف، پس یک دورِ ۳۰تایی ~۶۵ ثانیه طول می‌کشد و پایدار می‌ماند.
 _GAP_BASE = 1.0
 _GAP_FLOOR = 1.0
 _GAP_CEIL = 30.0
@@ -582,7 +581,7 @@ _GAP_CEIL = 30.0
 _flood_until = 0.0
 _gap_base = _GAP_BASE
 #: زمانی که این نمونه باید خاموش شود (epoch). صفر = بی‌نهایت.
-#: در CI عمرِ هر برش محدود است؛ بدونِ این، یک دستهٔ ۲۰تایی می‌تواند از
+#: در CI عمرِ هر برش محدود است؛ بدونِ این، یک دستهٔ ۳۰تایی می‌تواند از
 #: لحظهٔ خاموشی رد شود و shutdown را قفل کند.
 _deadline = 0.0
 
@@ -594,6 +593,8 @@ def set_run_deadline(epoch: float | None) -> None:
 
 def _time_left() -> float:
     return float("inf") if _deadline <= 0 else _deadline - time.time()
+
+
 #: کفِ امن: کوچک‌ترین فاصله‌ای که تا حالا باعث جریمه شده؛ دیگر از آن پایین‌تر
 #: نمی‌رویم تا هر چند دور یک‌بار دوباره به دیوارِ فلود نخوریم.
 _min_gap = _GAP_FLOOR
@@ -613,7 +614,7 @@ def _load_auto_state() -> dict:
 def _load_auto_offset() -> int:
     """offset ذخیره‌شده؛ در CI (هر برش یک ماشینِ تازه) از ساعت مشتق می‌شود.
 
-    بدونِ این، هر برشِ Actions بی‌حافظه شروع می‌شد و همان ۲۰ کانفیگِ اول را
+    بدونِ این، هر برشِ Actions بی‌حافظه شروع می‌شد و همان ۳۰ کانفیگِ اول را
     دوباره به کانال می‌فرستاد. commitِ فایلِ وضعیت هم گزینه نبود: workflowِ
     تجمیع با force-push منتشر می‌کند و این فایل را پاک می‌کرد. پس نقطهٔ شروع
     را از زمان می‌گیریم؛ در هر برش هم به‌اندازهٔ ارسال‌ها جلو می‌رود.
@@ -646,7 +647,7 @@ def _save_auto_state(offset: int | None = None, gap: float | None = None,
 
 
 def _sync_gap() -> None:
-    """فاصله و کفِ امنِ یادگرفته‌شده را از فایلِ وضعیت برمی‌دارد."""
+    """فاصله و کفِ امنِ یادگرفته‌شده را از فایلِ وضعیت بر می‌دارد."""
     global _gap_base, _min_gap
     st = _load_auto_state()
     _min_gap = _clamp_gap(st["min_gap"])
@@ -736,7 +737,7 @@ async def _send_batch(bot, channel: str, msgs: list[str]) -> int:
             if await _send_one(bot, channel, m):
                 sent += 1
         except _FloodStop:
-            break
+            break  # جریمهٔ تلگرام: بقیه در صف می‌مانند
         if i < len(msgs) - 1:
             await asyncio.sleep(_gap())
     return sent
@@ -756,7 +757,7 @@ async def _drain_outbox(bot, channel: str, limit: int = _PUBLISH_PER_CYCLE) -> i
     """صف را تا سقفِ `limit` پیام خالی می‌کند؛ تعدادِ ارسال را برمی‌گرداند.
 
     سقف عمدی است: بدونِ سقف، یک فراخوانی می‌تواند صدها پیام (چند ساعت) قفل را
-    نگه دارد و هیچ لاگ/عددی به وضعیت نرسد. با سقفِ ۲۰، هر دور یک خطِ لاگ و
+    نگه دارد و هیچ لاگ/عددی به وضعیت نرسد. با سقفِ ۳۰، هر دور یک خطِ لاگ و
     یک به‌روزرسانیِ شمارنده دارد و انسدادِ قفل کوتاه می‌ماند.
     """
     from ..outbox import due, mark_failed, mark_sent
@@ -773,9 +774,9 @@ async def _drain_outbox(bot, channel: str, limit: int = _PUBLISH_PER_CYCLE) -> i
         try:
             ok = await _send_one(bot, channel, row["text"])
         except _FloodStop:
-            break                     # جریمهٔ تلگرام: بقیه در صف می‌مانند
+            break  # جریمهٔ تلگرام: بقیه در صف می‌مانند
         if ok:
-            mark_sent(row["key"])     # بی‌درنگ، بدونِ کارِ دیگر در این میان
+            mark_sent(row["key"])  # بی‌درنگ، بدونِ کارِ دیگر در این میان
             sent += 1
         else:
             attempts = mark_failed(row["key"], "send failed")

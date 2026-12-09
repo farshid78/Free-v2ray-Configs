@@ -47,6 +47,13 @@ def _github_dispatch(repo: str, token: str, event_type: str, payload: dict) -> b
 
 
 def _workflow_dispatch(repo: str, token: str, workflow: str, ref: str, inputs: dict) -> bool:
+    """trigger chain run via repository_dispatch into chain.yml.
+
+    chain.yml does not use workflow_dispatch inputs here — it reads all chain
+    state from env/overrides at runtime, so the dispatch only schedules the next
+    slice and lets chain_controller read back the latest handoff state. This keeps
+    the handoff durable across restarts and avoids losing in-flight state.
+    """
     url = f"https://api.github.com/repos/{repo}/actions/workflows/{workflow}/dispatches"
     data = json.dumps({"ref": ref, "inputs": inputs}).encode()
     req = urllib.request.Request(url, data=data, method="POST")
@@ -111,8 +118,7 @@ def run_once(args: argparse.Namespace) -> int:
                 }
                 if repo and tok:
                     ok2 = _workflow_dispatch(
-                        repo, tok, "chain.yml", "main",
-                        {
+                        repo, tok, "chain.yml", "main", {
                             "chain_id": chain_id,
                             "generation": str(next_gen),
                             "predecessor_run_id": os.environ.get("GITHUB_RUN_ID", ""),

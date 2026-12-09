@@ -11,10 +11,6 @@ on:
         description: "Generation number"
         required: false
         default: "0"
-      predecessor_run_id:
-        description: "Predecessor run id"
-        required: false
-        default: ""
       handoff_id:
         description: "Handoff id"
         required: false
@@ -27,14 +23,18 @@ on:
         description: "Trigger reason"
         required: false
         default: "manual"
+      slice_minutes:
+        description: "Slice duration (minutes)"
+        required: false
+        default: "10"
       expected_owner:
         description: "Expected owner"
         required: false
         default: ""
-      slice_minutes:
-        description: "Slice duration (minutes)"
+      predecessor_run_id:
+        description: "Predecessor run id"
         required: false
-        default: "5"
+        default: ""
 
 permissions:
   contents: write
@@ -56,6 +56,7 @@ jobs:
           python-version: "3.12"
       - name: 📥 Pull runtime status
         run: python scripts/status.py pull || echo "::warning::status pull skipped"
+
       - name: 🔗 Run chain controller
         env:
           CHAIN_ID: ${{ inputs.chain_id }}
@@ -67,8 +68,74 @@ jobs:
           EXPECTED_OWNER: ${{ inputs.expected_owner }}
           SLICE_MINUTES: ${{ inputs.slice_minutes }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
         run: python -X utf8 scripts/chain_controller.py
-      - name: 📤 Publish runtime status
+
+      # Freight the next chain slice and a live bot slice so the bot stays online
+      # and the pipeline unblocks. This runs regardless of chain controller result
+      # so a stalled chain does not leave the bot offline.
+      - name: 🚚 Freight next slice + live bot
         if: always()
         continue-on-error: true
-        run: python scripts/status.py publish || echo "::warning::status publish skipped"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          # reuse chain_id/generation from inputs to build next-generation handoff
+          CHAIN_ID: ${{ inputs.chain_id }}
+          GENERATION: ${{ inputs.generation }}
+          SLICE_MINUTES: ${{ inputs.slice_minutes }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request
+          token = os.environ.get("GITHUB_TOKEN")
+          repo = os.environ.get("REPO")
+          if not (token and repo):
+              print("[freight] missing token/repo — skip")
+              raise SystemExit(0)
+          chain_id = os.environ.get("CHAIN_ID", "default")
+          try:
+              generation = int(os.environ.get("GENERATION", "0")) + 1
+          except Exception:
+              generation = 1
+          slice_minutes = os.environ.get("SLICE_MINUTES", "10")
+
+          # 1) next chain slice
+          chain_payload = {
+              "ref": "main",
+              "inputs": {
+                  "chain_id": chain_id,
+                  "generation": str(generation),
+                  "handoff_id": f"ho-{chain_id}-{generation}-{int(os.times()[4])}",
+                  "handoff_nonce": "",
+                  "trigger_reason": "chain-handoff",
+                  "expected_owner": f"chain:{chain_id}:gen{generation}",
+                  "slice_minutes": slice_minutes,
+              },
+          }
+          chain_url = f"https://api.github.com/repos/{repo}/actions/workflows/425314748/dispatches"
+          try:
+              req = urllib.request.Request(chain_url, data=json.dumps(chain_payload).encode(),
+                                           method="POST")
+              req.add_header("Authorization", f"Bearer {token}")
+              req.add_header("Accept", "application/vnd.github+json")
+              req.add_header("X-GitHub-Api-Version", "2022-11-28")
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print(f"[freight] chain next gen {generation} dispatched → {r.status}")
+          except Exception as e:
+              print(f"[freight] chain next gen dispatch failed: {e}")
+
+          # 2) live bot slice (no inputs accepted)
+          live_payload = {"ref": "main"}
+          live_url = f"https://api.github.com/repos/{repo}/actions/workflows/424771051/dispatches"
+          try:
+              req = urllib.request.Request(live_url, data=json.dumps(live_payload).encode(),
+                                           method="POST")
+              req.add_header("Authorization", f"Bearer {token}")
+              req.add_header("Accept", "application/vnd.github+json")
+              req.add_header("X-GitHub-Api-Version", "2022-11-28")
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print(f"[freight] live bot slice dispatched → {r.status}")
+          except Exception as e:
+              print(f"[freight] live bot slice dispatch failed: {e}")
+          PY

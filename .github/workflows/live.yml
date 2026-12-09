@@ -4,43 +4,54 @@ name: 🟢 Live Bot (24/7 slices)
 # ربات تلگرام، ۲۴ ساعته و بدونِ سرورِ اختصاصی.
 #
 # چرا «برش»: هیچ jobی در GitHub Actions بیشتر از ۶ ساعت زنده نمی‌ماند و اجرای
-# طولانی هم غیرقابل‌اتکاست. پس ربات در برش‌های ۲۵ دقیقه‌ای اجرا می‌شود و هر
-# برش خودش، پیش از رسیدنِ سقفِ زمان، تمیز خاموش می‌شود (`BOT_RUN_MINUTES`).
+# طولانی هم غیرقابل‌اتکاست. پس ربات در برش‌های موقت اجرا می‌شود و هر برش خودش،
+# پیش از رسیدنِ سقفِ زمان، تمیز خاموش می‌شود (`BOT_RUN_MINUTES`).
 #
-# چرا بدونِ وقفه است: cron هر ۲۰ دقیقه یک اجرا می‌سازد و هر اجرا ۲۵ دقیقه زنده
-# است ⇒ هر برش ۵ دقیقه بیشتر از فاصلهٔ شروع‌ها عمر می‌کند. `concurrency` گروه
-# `bot-live` تضمین می‌کند هیچ‌وقت دو ربات هم‌زمان poll نکنند: اجرای بعدی در صف
-# می‌ماند و **همان لحظه‌ای که اجرای فعلی تمام شد** شروع می‌شود. نتیجه: پوششِ
-# پیوسته، بدونِ بازهٔ خالی و بدونِ 409 Conflict.
+# چرای ادامهٔ بی‌وقفه:
+#   - cron اصلی هر ۲۰ دقیقه یک اجرا می‌سازد (پوششِ پایه).
+#   - هر بارِ ربات (هر ساعت) و هر بارِ watchdog (هر ۵ دقیقه، اگر زنجیره گیرکرد)
+#     یک ارجاع دستی به این ورک‌فلو می‌فرستند تا ربات بلافاصله رُکِ دوباره
+#     بگیرد (جامعه‌شدن با queueِ `bot-live`).
+#   - هر برش پیش از خاموشیِ تمیز، خودش یک « Freight to next slice » می‌چسبد:
+#     یعنی ارجاعِ دستیِ بعدی را همینجاünün schedule می‌کند تا وقتی این برش خاموش شد,
+#     اجرای بعدی در همین وسط شروع شود (بدونِ بازهٔ خالی).
 #
-# استقلال از cron: اجرای بعدی از قبل در صف ساخته شده، پس اگر یک برش پیش از
-# موعد بمیرد (خطای شبکه، ری‌استارتِ runner) صف بلافاصله جای آن را می‌گیرد.
+# صفِ سریالی (نه هم‌زمان): `concurrency` گروه `bot-live` تضمین می‌کند هیچ‌وقت دو
+# ربات هم‌زمان poll نکنند. اجراهای ارجاعی در صف می‌مانند و **همان لحظه‌ای که اجرای
+# فعلی تمام شد** شروع می‌شوند.
 #
 # بقیهٔ پروژه (استخراج، آبشار، Google Ready، انتشار داده) در `aggregate.yml`
-# هر ~۱۵ دقیقه اجرا می‌شود؛ پنل‌ها و داشبوردها هم `index.json` را زنده
-# می‌خوانند، پس با هر انتشار خودکار تازه می‌شوند. این workflow فقط یک کار
-# دارد: زنده نگه‌داشتنِ ربات و ارسالِ بی‌وقفهٔ کانفیگ‌ها به کانال.
+# هر ~۱۵ دقیقه اجرا می‌شوند؛ پنل‌ها و داشبوردها هم `index.json` را زنده می‌خوانند،
+# پس با هر انتشار خودکار تازه می‌شوند. این ورک‌فلو فقط یک کار دارد: زنده نگه‌داشتنِ
+# ربات و ارسالِ بی‌وقفهٔ کانفیگ‌ها به کانال.
 # ─────────────────────────────────────────────────────────────────────────────
 
 on:
   schedule:
     - cron: "*/10 * * * *"
   workflow_dispatch:
+    inputs:
+      reason:
+        description: "Why this slice was triggered (cron/handoff/watchdog/manual)"
+        required: false
+        default: "cron"
 
-# صفِ سریالی (نه هم‌زمان): هرگز دو نمونه با یک توکن poll نمی‌کنند.
 concurrency:
   group: bot-live
   cancel-in-progress: false
 
 permissions:
-  contents: write
-  actions: write      # برای repository_dispatch ساعتیِ ربات (aggregate)
+  contents: write        # برای publish روی شاخهٔ state
+  actions: write         # برای repository_dispatch / workflow_dispatchِ ارجاعی
 
 env:
-  BOT_RUN_MINUTES: "12"     # ۱۲ > ۱۰ → هم‌پوشانیِ صف (پوششِ پیوسته)؛ برش‌های کوتاه‌تر = بازیابیِ سریع‌تر
+  BOT_RUN_MINUTES: "12"     # ۱۲ > ۱۰ → هم‌پوشانیِ صف (پوششِ پیوسته)
   CHANNEL_PUBLISH: "live"   # ارسالِ واقعی به کانال
   PYTHONUNBUFFERED: "1"
   PYTHONIOENCODING: "utf-8"
+  # اگر ورک‌فلو ارجاعی (دستوری) شروع شد، از همان شناسهٔ ارجاعی به‌عنوانِ دلیل استفاده کن.
+      # reason is derived inside the job: manual/trigger reasons come from github.event when present.
+
 
 jobs:
   live:
@@ -78,12 +89,56 @@ jobs:
           fi
           echo "✅ BOT_TOKEN is present"
 
-      - name: 🟢 Run bot (25 min slice)
+      - name: 🟢 Run bot (slice)
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           OWNER_ID: ${{ secrets.OWNER_ID }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TRIGGER_REASON: ${{ github.event_name == 'workflow_dispatch' && 'manual-handoff' || github.event_name == 'repository_dispatch' && github.event.client_payload.trigger_reason || 'cron' }}
         run: python -X utf8 -m bot.main
+
+      # ── Freight to next slice ( ارجاعِ دستیِ بعدی هم‌زمان با خاموشیِ تمیز ) ──
+      # چرا: خاموشیِ تمیز ربات قبل از سقفِ job اتفاق می‌افتد (`bot_offline` +
+      # `stop_running`)، ولی執行ات بعدی باید بلافاصله جای خالی را پر کنند. به‌جای
+      # اتکا به cron فقط، این گام پیش از پایان خاموشی، یک dispatch دستوری به همین
+      # ورک‌فلو می‌فرستند تا اجرای بعدی در صف `bot-live` ready شود و بلافاصله
+      # شروع به کار کند (بدونِ بازهٔ خالی). این گام هرگز باید خطا ندهد؛ فقط لاگ می‌کند.
+      - name: 📤 Schedule next slice (freight)
+        if: always()
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import json, os, time, urllib.request
+          trigger = os.environ.get("TRIGGER_REASON", "unknown")
+          token = os.environ.get("GITHUB_TOKEN")
+          repo = os.environ.get("REPO")
+          if not (token and repo):
+              print("[freight] no token/repo — skip freight")
+              raise SystemExit(0)
+          payload = {
+              "ref": "main",
+              "inputs": {"reason": f"{trigger}-handoff"},
+          }
+          body = json.dumps(payload).encode()
+          req = urllib.request.Request(
+              f"https://api.github.com/repos/{repo}/actions/workflows/{os.environ.get('GITHUB_WORKFLOW_ID','')}/dispatches",
+              data=body, method="POST",
+          )
+          req.add_header("Authorization", f"Bearer {token}")
+          req.add_header("Accept", "application/vnd.github+json")
+          req.add_header("X-GitHub-Api-Version", "2022-11-28")
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print(f"[freight] dispatched next slice → {r.status}")
+          except urllib.error.HTTPError as e:
+              body_text = e.read().decode("utf-8", "replace")[:200]
+              print(f"[freight] dispatch rejected: {e.code} {e.reason} {body_text}", flush=True)
+          except Exception as e:
+              print(f"[freight] dispatch failed: {e}", flush=True)
+          PY
 
       - name: 📤 Publish runtime status
         if: always()
@@ -98,5 +153,6 @@ jobs:
         run: |
           echo "### 🟢 Live bot slice finished" >> "$GITHUB_STEP_SUMMARY"
           echo "" >> "$GITHUB_STEP_SUMMARY"
-          echo "- scheduled life: \`${BOT_RUN_MINUTES}\` min" >> "$GITHUB_STEP_SUMMARY"
-          echo "- next slice: queued by the concurrent \`bot-live\` group, starts immediately after this one ends" >> "$GITHUB_STEP_SUMMARY"
+          echo "- scheduled life: `${BOT_RUN_MINUTES}` min" >> "$GITHUB_STEP_SUMMARY"
+          echo "- trigger: `${TRIGGER_REASON}`" >> "$GITHUB_STEP_SUMMARY"
+          echo "- next slice: queued by concurrency group `bot-live`, starts immediately after this one ends" >> "$GITHUB_STEP_SUMMARY"

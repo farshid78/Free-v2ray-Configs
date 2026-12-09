@@ -1,9 +1,13 @@
 """Runtime watchdog for the bot process.
 
-If the heartbeat stops advancing for more than 120 seconds (event loop hung,
+If the heartbeat stops advancing for more than 180 seconds (event loop hung,
 deadlock, or a blocked I/O call), the process exits with a non-zero status so
 that the GitHub Actions runner / supervisor can restart it instead of leaving a
 zombie that reports «online» forever.
+
+چرا ۱۸۰ و نه ۱۲۰: `scripts.status.OFFLINE_AFTER_S` هم ۱۸۰ است. پیش از این
+watchdog در ۱۲۰ ثانیه پروسه را می‌کشت ولی داشبورد تا ۳۰۰ ثانیه «آنلاین»
+می‌گفت — یک پنجرهٔ متناقض که هم ری‌استارتِ بی‌مورد و هم آفلاینِ پنهان می‌ساخت.
 """
 
 from __future__ import annotations
@@ -21,7 +25,7 @@ except Exception:  # pragma: no cover
     _STATE_PATH = Path("data") / "runtime" / "status.json"
 
 _CHECK_INTERVAL = 30.0
-_STALE_AFTER = 120.0
+_STALE_AFTER = 180.0   # = scripts.status.OFFLINE_AFTER_S
 
 
 def _heartbeat_age() -> float | None:

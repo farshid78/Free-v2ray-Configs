@@ -1,0 +1,53 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# واحدِ systemd برای اجرای ۲۴/۷ ربات.
+#
+# نصب (توسط deploy/install.sh خودکار انجام می‌شود):
+#   sudo cp deploy/systemd/jojo-bot.service /etc/systemd/system/
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now jojo-bot
+#   journalctl -u jojo-bot -f
+# ─────────────────────────────────────────────────────────────────────────────
+[Unit]
+Description=JoJo VPN Telegram bot (24/7)
+Documentation=https://github.com/farshid78/Free-v2ray-Configs
+After=network-online.target
+Wants=network-online.target
+# روی سیستم‌های کند، قبل از اولین تلاش کمی صبر کن تا DNS آماده باشد.
+StartLimitIntervalSec=300
+StartLimitBurst=10
+
+[Service]
+Type=simple
+User=jojo
+Group=jojo
+WorkingDirectory=/opt/jojo
+EnvironmentFile=/etc/jojo-bot.env
+# حالتِ سرور: بی‌نهایت. برشِ زمانی فقط برای GitHub Actions است.
+Environment=BOT_RUN_MINUTES=0
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/jojo/.venv/bin/python -m bot.main
+
+# اگر پروسه مرد (watchdog، قطعیِ شبکه، ۴۰۹) دوباره بالا بیاید.
+Restart=always
+RestartSec=10
+# اگر ۵ بار پشتِ‌سرهم در ۵ دقیقه بترکد، متوقف شو تا یک حلقهٔ بی‌پایان نسازیم.
+StartLimitInterval=300
+StartLimitBurst=5
+
+# ارسالِ SIGTERM و فرصتِ خاموشیِ تمیز (publish وضعیت + release رهبری).
+KillSignal=SIGTERM
+TimeoutStopSec=45
+
+# سخت‌سازیِ پایه.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=false
+ReadWritePaths=/opt/jojo/data
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=jojo-bot
+
+[Install]
+WantedBy=multi-user.target

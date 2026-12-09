@@ -1,0 +1,17 @@
+# بیدارکنندهٔ بیرونی — یک اجرا، بعد تمام.
+# timer (jojo-wake.timer) هر ۵ دقیقه صدایش می‌زند.
+[Unit]
+Description=JoJo bot external wake (dispatch live-now if needed)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=jojo
+Group=jojo
+WorkingDirectory=/opt/jojo
+EnvironmentFile=/etc/jojo-bot.env
+ExecStart=/opt/jojo/deploy/wake.sh
+# شکستِ شبکه نباید timer را خراب کند؛ دفعهٔ بعد دوباره تلاش می‌شود.
+SuccessExitStatus=0 2
+TimeoutStartSec=60

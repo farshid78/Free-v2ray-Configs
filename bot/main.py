@@ -16,6 +16,7 @@ from .config import BOT_TOKEN, RUN_MINUTES
 from .db import add_admin
 from .handlers import user, admin
 from .keyboards import main_menu
+from . import leader
 
 
 logging.basicConfig(level=logging.INFO)
@@ -190,6 +191,21 @@ def main() -> None:
     # بررسیِ ۴۰۹ روی یک loop مستقل؛ بعدش یک loop تازه به‌عنوانِ current
     # می‌گذاریم، چون `asyncio.run` آن را پاک می‌کند و `run_polling` بعدی
     # `RuntimeError: There is no current event loop` می‌دهد.
+    # ── رهبری: فقط یک نمونه در کلِ شبکه poll می‌کند ────────────────────────
+    # در برشِ کوتاهِ Actions (RUN_MINUTES>0) فقط یک تلاش می‌کنیم؛ اگر سروری
+    # رهبر است، این برش باید فوراً کنار برود نه ۱۵ دقیقه منتظر بماند. روی
+    # سرور (RUN_MINUTES=0) تا ۱۵ دقیقه منتظر می‌مانیم تا اگر رهبر افتاد،
+    # standby جایش را بگیرد — بدونِ نیاز به دخالتِ دستی.
+    # در CI کمی بیشتر از یک TTL صبر می‌کنیم (۲۰۰s > ۱۸۰s): اگر برشِ قبلی با
+    # timeout کشته شده و lease را جا گذاشته، این برش به‌جای «standby و خروجِ
+    # فوری» چند لحظه صبر می‌کند و بعد رهبری را می‌گیرد — بدونِ شکافِ چنددقیقه‌ای.
+    wait_s = 200.0 if RUN_MINUTES > 0 else 900.0
+    if not leader.acquire(wait_s=wait_s):
+        print("[standby] another instance holds the bot lease — this instance does not poll",
+              flush=True)
+        return
+    leader.start_renew_loop()
+
     # انتشارِ فوری تا داشبورد از همان ابتدای برش «آنلاین» ببیند.
     try:
         from scripts import status as _rt
@@ -233,6 +249,7 @@ def main() -> None:
         try:
             from scripts import status as rt
             rt.bot_offline("stopped")
+            leader.release()
             rt.publish()
         except Exception:
             pass

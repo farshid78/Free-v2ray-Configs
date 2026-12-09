@@ -389,15 +389,42 @@
     rows.push(["کانفیگ‌ها", num(c.collected), "خوانده‌شده در این چرخه"]);
     rows.push(["معتبر / نامعتبر", num(c.verified) + " / " + num(c.invalid), "verified در برابر broken"]);
     rows.push(["تکراری", num(c.duplicate), "حذف‌شده در dedup"]);
-    rows.push(["ارسال به کانال", num(c.sent) + " موفق", num(c.send_failed) + " تلاشِ ناموفق · " + num(c.queued) + " در صف"]);
-    Object.keys(wfs).forEach(function (name) {
-      var w = wfs[name] || {};
-      rows.push(["workflow «" + name + "»", dot(w.last_ok) + (w.last_ok ? " آخرین اجرا موفق" : " آخرین اجرا ناموفق"),
-                 (w.last_run_at ? ago(w.last_run_at) : "—") +
-                 (w.duration_s ? " · " + Math.round(w.duration_s) + " ثانیه" : "") +
-                 (w.error ? " · " + w.error : "")]);
-    });
-    var stageKeys = Object.keys(stages);
+
+    /* ── ★ مرزِ ادمین/کاربر در پنل ★ ────────────────────────────────────────
+       چرا: این ردیف‌ها عملیاتِ داخلیِ سرویس‌اند، نه اطلاعاتِ کاربر:
+         • «ارسال به کانال» — صفِ انتشار، تلاش‌های ناموفق و تعدادِ در صف.
+         • «workflow …» — وضعیتِ ورک‌فلوها (تست/اسموک/تجمیع/زنجیره).
+         • «مراحل» و «سلامتِ زنجیره» — جزئیاتِ عملیاتی.
+       کاربرِ عادی فقط چیزی را می‌بیند که به او مربوط است: آنلاین‌بودن،
+       تازگیِ داده و شمارنده‌های کانفیگ. بقیه فقط برای OWNER_ID رندر می‌شود
+       (نه این‌که با CSS پنهان شود؛ از ابتدا در DOM ساخته نمی‌شود). */
+    var isOwner = ownerOk();
+    if (isOwner) {
+      rows.push(["ارسال به کانال", num(c.sent) + " موفق",
+                 num(c.send_failed) + " تلاشِ ناموفق · " + num(c.queued) + " در صف"]);
+      Object.keys(wfs).forEach(function (name) {
+        var w = wfs[name] || {};
+        rows.push(["workflow «" + name + "»", dot(w.last_ok) + (w.last_ok ? " آخرین اجرا موفق" : " آخرین اجرا ناموفق"),
+                   (w.last_run_at ? ago(w.last_run_at) : "—") +
+                   (w.duration_s ? " · " + Math.round(w.duration_s) + " ثانیه" : "") +
+                   (w.error ? " · " + w.error : "")]);
+      });
+      var ch = s.chain || {};
+      if (ch.age_s != null) {
+        rows.push(["زنجیره (lease)", (ch.age_s <= 240 ? "🟢" : "🟠") + " " +
+                   (ch.age_s < 120 ? ch.age_s + " ثانیه پیش" : Math.round(ch.age_s / 60) + " دقیقه پیش"),
+                   "نسل " + (ch.generation || 0) + " · " +
+                   (ch.age_s <= 240 ? "سالم" : "کهنه — بیدارکننده لازم است")]);
+      }
+      var led = s.leader || {};
+      if (led.owner) {
+        rows.push(["رباتِ رهبر", "👑 " + led.owner, "فقط این نمونه poll می‌کند"]);
+      }
+    } else {
+      rows.push(["وضعیتِ سرویس", "🔒 بخشِ مدیریتی",
+                 "ارسال به کانال، ورک‌فلوها و جزئیاتِ زنجیره فقط برای ادمین است."]);
+    }
+    var stageKeys = isOwner ? Object.keys(stages) : [];
     var stageHtml = stageKeys.length ? ('<div class="hint" style="margin-top:8px">مراحل: ' +
       stageKeys.map(function (k) {
         var v = stages[k] || {};
@@ -600,15 +627,22 @@
     var cards = [
       ["📊 آمار پروژه", num(allCount()) + " کانفیگ · " + num(idx.countries && idx.countries.count) + " کشور", "stats"],
       ["📋 منابع و آنالیز", num(s.ok) + " سالم از " + num(s.total) + " منبع", "sources"],
+      ["🚀 بیدارکننده (لینک)", "باز کردنِ صفحهٔ بیدارکننده — یک کلیک", "wake"],
       ["🔄 اجرای تجمیع", "Trigger aggregate-now از ربات", "bot"],
       ["📢 Broadcast", "ارسال پیام به کاربرانِ ربات", "bot"],
       ["➕ افزودن منبع", "URL منبع را در ربات بفرستید", "bot"],
       ["🛡️ افزودن/حذف ادمین", "فقط مالک (OWNER_ID)", "bot"]
     ];
     $("adminBody").innerHTML = cards.map(function (c) {
-      var action = c[2] === "bot"
-        ? '<a class="btn" target="_blank" rel="noopener noreferrer" href="https://t.me/' + esc(BOT) + '">در ربات</a>'
-        : '<button class="btn ghost" data-goto="' + c[2] + '">باز کردن</button>';
+      var action;
+      if (c[2] === "bot") {
+        action = '<a class="btn" target="_blank" rel="noopener noreferrer" href="https://t.me/' + esc(BOT) + '">در ربات</a>';
+      } else if (c[2] === "wake") {
+        // لینکِ بیدارکننده: یک صفحهٔ مستقل که با یک کلیک workflow را dispatch می‌کند.
+        action = '<a class="btn" target="_blank" rel="noopener noreferrer" href="wake.html">باز کردن</a>';
+      } else {
+        action = '<button class="btn ghost" data-goto="' + c[2] + '">باز کردن</button>';
+      }
       return '<div class="glass" style="padding:12px 14px;border-radius:14px;margin-bottom:8px">' +
         '<div style="display:flex;align-items:center;gap:10px">' +
           '<div style="flex:1"><div class="t">' + esc(c[0]) + '</div><div class="c">' + esc(c[1]) + "</div></div>" +

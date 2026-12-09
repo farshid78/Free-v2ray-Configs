@@ -64,6 +64,21 @@ HISTORY_MAX = 20
 
 SCHEMA = 1
 
+#: آستانهٔ «آفلاین». ربات هر ۶۰ ثانیه heartbeat می‌دهد و watchdog در ۱۸۰ ثانیه
+#: پروسه را می‌کشد؛ این عدد با watchdog یکی است تا داشبورد و راننده یک حرف
+#: بزنند (قبلاً یکی ۱۲۰ و دیگری ۳۰۰ بود و یک پنجرهٔ ۳ دقیقه‌ایِ متناقض می‌ساخت).
+OFFLINE_AFTER_S = 180
+
+#: آدرسِ خامِ وضعیت روی شاخهٔ state — برای قفلِ بین‌ماشینی بدونِ git.
+RAW_BASE = os.environ.get(
+    "STATE_RAW_BASE",
+    "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/state",
+)
+CDN_BASE = os.environ.get(
+    "STATE_CDN_BASE",
+    "https://cdn.jsdelivr.net/gh/farshid78/Free-v2ray-Configs@state",
+)
+
 
 def _now() -> float:
     return time.time()
@@ -90,6 +105,11 @@ def _default() -> dict:
                 "chain_id": None, "generation": 0, "fencing_token": 0,
                 "owner_run_id": None, "acquired_at": None,
                 "last_heartbeat": None, "status": None},
+        # قفلِ «رباتِ رهبر»: فقط یک نمونه در کلِ شبکه poll می‌کند.
+        "leader": {"owner": None, "expires_at": 0, "fencing": 0,
+                   "since": None, "host": None},
+        # سنِ زنجیره: داشبورد باید ببیند زنجیره چند ثانیه پیش نفس کشیده است.
+        "chain": {"generation": 0, "age_s": None, "last_link_at": None},
         "history": [],
     }
 
@@ -335,6 +355,120 @@ def is_lease_valid(fencing_token: int) -> bool:
             and lock.get("status") in ("active", None))
 
 
+# ──────────────────────────────────────────────────────────────────────────────
+# قفلِ بین‌ماشینی: خواندنِ وضعیتِ منتشرشده و انتخابِ «رهبر»
+# ──────────────────────────────────────────────────────────────────────────────
+def remote_status(timeout: float = 10.0) -> dict | None:
+    """وضعیتِ منتشرشده روی شاخهٔ `state` را با HTTP می‌خواند (بدونِ git).
+
+    چرا HTTP و نه git: چند سرور که هم‌زمان ربات دارند نباید برای هر بررسی
+    یک fetch بزنند؛ یک GET با `?t=` کافی است. خطا ⇒ None (fail-open).
+    """
+    import urllib.request
+    for base in (RAW_BASE, CDN_BASE):
+        try:
+            url = f"{base.rstrip('/')}/{STATE_FILE}?t={int(_now())}"
+            req = urllib.request.Request(url, headers={"User-Agent": "jojo-bot"})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                data = json.loads(r.read().decode("utf-8"))
+            if isinstance(data, dict):
+                return data
+        except Exception:
+            continue
+    return None
+
+
+def leader_state() -> dict:
+    """رهبرِ فعلی از نسخهٔ محلی و (اگر لازم شد) نسخهٔ منتشرشده."""
+    local = (load().get("leader") or {})
+    return dict(local)
+
+
+def claim_bot_leader(owner: str, ttl_s: float = 180.0) -> tuple[bool, str]:
+    """قفلِ «تنها نمونهٔ poll‌کننده» را می‌گیرد.
+
+    قانون: اگر leaseی معتبر از مالکی دیگر روی شاخهٔ state هست، رد کن. وگرنه
+    بگیر و فوراً منتشر کن تا سرورهای دیگر ببینند. رقابتِ همزمان نادر است و
+    اگر رخ دهد، خودِ تلگرام با ۴۰۹ داورِ نهایی است.
+    """
+    remote = remote_status()
+    rl = (remote or {}).get("leader") or {}
+    rem_owner = rl.get("owner")
+    rem_exp = float(rl.get("expires_at") or 0)
+    if rem_owner and rem_owner != owner and rem_exp > _now():
+        return False, f"leader is {rem_owner} (expires in {int(rem_exp - _now())}s)"
+    result = {"ok": False, "fencing": 0}
+
+    def _apply(data: dict) -> None:
+        led = data.setdefault("leader", {})
+        cur = led.get("owner")
+        exp = float(led.get("expires_at") or 0)
+        if cur and cur != owner and exp > _now():
+            return
+        if cur != owner:
+            led["since"] = _iso()
+        led.update({"owner": owner, "host": socket.gethostname(),
+                    "expires_at": _now() + ttl_s,
+                    "fencing": int(led.get("fencing") or 0) + 1})
+        result["ok"] = True
+        result["fencing"] = led["fencing"]
+
+    _mutate(_apply)
+    if result["ok"]:
+        publish()
+    return result["ok"], (owner if result["ok"] else "lost a race; retry")
+
+
+def renew_bot_leader(owner: str, ttl_s: float = 180.0) -> bool:
+    """lease را تمدید می‌کند؛ اگر مالکِ دیگری روی remote معتبر باشد، False."""
+    remote = remote_status()
+    rl = (remote or {}).get("leader") or {}
+    if (rl.get("owner") and rl.get("owner") != owner
+            and float(rl.get("expires_at") or 0) > _now()):
+        return False
+    ok = {"v": False}
+
+    def _apply(data: dict) -> None:
+        led = data.setdefault("leader", {})
+        if led.get("owner") != owner:
+            return
+        led["expires_at"] = _now() + ttl_s
+        led["host"] = socket.gethostname()
+        ok["v"] = True
+
+    _mutate(_apply)
+    return ok["v"]
+
+
+def release_bot_leader(owner: str) -> None:
+    def _apply(data: dict) -> None:
+        led = data.setdefault("leader", {})
+        if led.get("owner") == owner:
+            led.update({"owner": None, "expires_at": 0})
+
+    _mutate(_apply)
+
+
+def begin_distributed(workflow: str, ttl_min: float = 40.0,
+                      owner: str | None = None) -> tuple[bool, str]:
+    """`begin` + بررسیِ قفلِ منتشرشده، برای چند ماشین.
+
+    بدونِ این، دو سرور با ماشین‌های متفاوت هر دو قفلِ محلی می‌گرفتند و هر دو
+    استخراج را هم‌زمان اجرا می‌کردند؛ نتیجه دو force-pushِ رقیب روی `main` بود.
+    """
+    owner = owner or f"{socket.gethostname()}:{os.getpid()}"
+    remote = remote_status()
+    rl = (remote or {}).get("lock") or {}
+    if (rl.get("owner") and rl.get("owner") != owner
+            and float(rl.get("expires_at") or 0) > _now()):
+        return False, (f"remote cycle running: owner={rl.get('owner')} "
+                       f"expires_in={int(float(rl.get('expires_at') or 0) - _now())}s")
+    ok, info = begin(workflow, ttl_min, owner=owner)
+    if ok:
+        publish()          # قفل فوراً دیده شود
+    return ok, info
+
+
 def stage(name: str, status: str = "ok", detail: str = "") -> None:
     def _apply(data: dict) -> None:
         cyc = data.setdefault("cycle", {})
@@ -494,13 +628,24 @@ def summarize() -> dict:
                 tzinfo=_dt.timezone.utc).timestamp()
             age = int(_now() - t)
             bot["heartbeat_age_s"] = age
-            # آستانهٔ آفلاین: ربات هر ۶۰ ثانیه heartbeat می‌دهد؛ ۵ دقیقه
-            # بی‌خبری یعنی «آفلاین» (حاشیهٔ ۵ برابر، پس یک تأخیرِ گذرا
-            # وضعیت را قرمز نمی‌کند).
-            bot["online"] = bool(bot.get("online")) and age <= 300
+            # آستانهٔ آفلاین، هم‌تراز با watchdog (۱۸۰ ثانیه = ۳ برابرِ
+            # فاصلهٔ heartbeat). یک تأخیرِ گذرا وضعیت را قرمز نمی‌کند.
+            bot["online"] = bool(bot.get("online")) and age <= OFFLINE_AFTER_S
     else:
         bot["online"] = False
     data["bot"] = bot
+    # سنِ زنجیره: از آخرین تمدیدِ lease حساب می‌شود. اگر زنجیره بیفتد، این
+    # عدد بزرگ می‌شود و پنل آن را می‌بیند — پیش از این هیچ‌جا دیده نمی‌شد.
+    lock = data.get("lock") or {}
+    hb = lock.get("last_heartbeat") or lock.get("acquired_at")
+    chain = {"generation": int(lock.get("generation") or 0),
+             "last_link_at": hb, "age_s": None}
+    if hb:
+        with contextlib.suppress(Exception):
+            t = _dt.datetime.strptime(hb, "%Y-%m-%dT%H:%M:%SZ").replace(
+                tzinfo=_dt.timezone.utc).timestamp()
+            chain["age_s"] = int(_now() - t)
+    data["chain"] = chain
     return data
 
 
@@ -569,7 +714,7 @@ def publish() -> bool:
                         _age = int(_now() - _t)
                         data["bot"]["heartbeat_age_s"] = _age
                         data["bot"]["online"] = bool(
-                            data["bot"].get("online")) and _age <= 300
+                            data["bot"].get("online")) and _age <= OFFLINE_AFTER_S
             # حفظِ cycle/counts/workflows/history/lock از remote وقتی محلی
             # خالی است (رباتِ زنده هیچ‌کدام را نمی‌نویسد و نباید دادهٔ
             # چرخهٔ aggregate را پاک کند).
@@ -596,6 +741,12 @@ def publish() -> bool:
             _rhistory = _remote.get("history")
             if isinstance(_rhistory, list) and len(_rhistory) > len(data.get("history") or []):
                 data["history"] = list(_rhistory)
+            # رهبر: نسخهٔ با fencing بالاتر برنده است.
+            _rlead = _remote.get("leader")
+            if isinstance(_rlead, dict) and _rlead.get("owner"):
+                _llead = data.setdefault("leader", {})
+                if int(_rlead.get("fencing") or 0) > int(_llead.get("fencing") or 0):
+                    data["leader"] = dict(_rlead)
     except Exception:
         pass
     # کپیِ منتشرشده نباید رکوردهای حجیمِ محلی را ببرد؛ همان ساختار کافی است.
@@ -688,6 +839,21 @@ def main(argv: list[str]) -> int:
     b.add_argument("--workflow", default="aggregate")
     b.add_argument("--ttl-min", type=float, default=40.0)
 
+    bd = sub.add_parser("begin-distributed")
+    bd.add_argument("--workflow", default="aggregate")
+    bd.add_argument("--ttl-min", type=float, default=40.0)
+
+    lc = sub.add_parser("leader-claim")
+    lc.add_argument("--owner", default=None)
+    lc.add_argument("--ttl-s", type=float, default=180.0)
+
+    lr = sub.add_parser("leader-renew")
+    lr.add_argument("--owner", default=None)
+    lr.add_argument("--ttl-s", type=float, default=180.0)
+
+    lx = sub.add_parser("leader-release")
+    lx.add_argument("--owner", default=None)
+
     s = sub.add_parser("stage")
     s.add_argument("name")
     s.add_argument("--status", default="ok")
@@ -732,6 +898,25 @@ def main(argv: list[str]) -> int:
         ok, info = begin(args.workflow, args.ttl_min)
         print(f"{'acquired' if ok else 'busy'}: {info}")
         return 0 if ok else 75          # 75 = EX_TEMPFAIL → «رد شد»، نه «شکست»
+    if args.cmd == "begin-distributed":
+        ok, info = begin_distributed(args.workflow, args.ttl_min)
+        print(f"{'acquired' if ok else 'busy'}: {info}")
+        return 0 if ok else 75
+    if args.cmd == "leader-claim":
+        owner = args.owner or f"{socket.gethostname()}:{os.getpid()}"
+        ok, info = claim_bot_leader(owner, args.ttl_s)
+        print(f"{'leader' if ok else 'follower'}: {info}")
+        return 0 if ok else 1
+    if args.cmd == "leader-renew":
+        owner = args.owner or f"{socket.gethostname()}:{os.getpid()}"
+        ok = renew_bot_leader(owner, args.ttl_s)
+        print("renewed" if ok else "lost leadership")
+        return 0 if ok else 1
+    if args.cmd == "leader-release":
+        owner = args.owner or f"{socket.gethostname()}:{os.getpid()}"
+        release_bot_leader(owner)
+        print("leader released")
+        return 0
     if args.cmd == "stage":
         stage(args.name, args.status, args.detail)
         if args.seconds is not None:

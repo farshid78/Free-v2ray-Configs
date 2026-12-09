@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex,nofollow">
+<title>JoJo — بیدارکنندهٔ ربات</title>
+<!--
+  بیدارکنندهٔ بیرونی (Wake link)
+  ─────────────────────────────
+  هدف: ادمین یک لینک باز می‌کند و ربات/ورک‌فلو بدون هیچ کار اضافه‌ای اجرا می‌شود.
+
+  • بار اول: توکنِ گیت‌هاب را یک‌بار وارد می‌کند. توکن فقط در localStorage همین
+    مرورگر می‌ماند و هیچ‌جا (نه در مخزن، نه در سرور) ذخیره نمی‌شود.
+  • بارهای بعد: همان لینک کافی است. با `?auto=live` صفحه در لحظهٔ بازشدن
+    dispatch می‌کند و ادمین فقط یک کلیک می‌زند.
+
+  چرا توکن لازم است: GitHub برای dispatch احراز هویت می‌خواهد و هیچ راهِ
+  بدونِ‌توکنی وجود ندارد. لینکِ عمومی مثل `actions/workflows/live.yml` کاربر
+  را مجبور می‌کند وارد شود، «Run workflow» را پیدا کند و بزند — سه کار.
+
+  ساختِ توکن (یک‌بار): GitHub → Settings → Developer settings →
+  Personal access tokens → Fine-grained → دسترسی به همین مخزن:
+      Actions: Read and write        (برای workflow_dispatch)
+      Contents: Read and write       (برای repository_dispatch)
+-->
+<style>
+  :root{--glass:rgba(255,255,255,.07);--line:rgba(255,255,255,.16);--text:#eaf0ff;
+        --muted:#9bb0d6;--accent:#4f9cff;--accent2:#8b5cff;--ok:#2ecc71;--bad:#ff6b6b;--warn:#f6c343}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);
+    background:radial-gradient(1200px 600px at 18% -10%,#1a2a4a 0%,#0b1020 62%),
+               radial-gradient(900px 520px at 112% 108%,#1a3a6a 0%,transparent 60%);
+    background-attachment:fixed;min-height:100vh;padding:18px 14px 40px}
+  .glass{background:var(--glass);backdrop-filter:blur(18px) saturate(140%);
+    -webkit-backdrop-filter:blur(18px) saturate(140%);border:1px solid var(--line);
+    border-radius:18px;box-shadow:0 8px 32px rgba(0,0,0,.35)}
+  h1{font-size:18px;margin:6px 4px 4px}
+  .sub{color:var(--muted);font-size:12px;margin:0 4px 16px;line-height:1.8}
+  .card{padding:14px;margin-bottom:12px}
+  label{display:block;font-size:12px;color:var(--muted);margin-bottom:6px}
+  input{width:100%;padding:11px 12px;border-radius:12px;border:1px solid var(--line);
+    background:rgba(0,0,0,.25);color:var(--text);font:inherit;font-size:13px;direction:ltr}
+  .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  button{border:0;border-radius:12px;padding:11px 14px;font:inherit;font-size:13px;cursor:pointer;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;font-weight:600}
+  button.ghost{background:rgba(255,255,255,.12);border:1px solid var(--line);color:var(--text);font-weight:400}
+  button:disabled{opacity:.55;cursor:not-allowed}
+  .big{width:100%;padding:16px;font-size:15px;margin-top:4px}
+  .hint{color:var(--muted);font-size:11.5px;line-height:1.8;margin-top:10px}
+  .hint code{background:rgba(0,0,0,.3);padding:1px 5px;border-radius:6px;direction:ltr;display:inline-block}
+  #log{margin-top:12px;font:11.5px/1.7 ui-monospace,Consolas,monospace;white-space:pre-wrap;
+    word-break:break-all;background:rgba(0,0,0,.28);border:1px solid var(--line);
+    border-radius:12px;padding:10px 12px;max-height:38vh;overflow:auto;display:none}
+  a{color:#9cc4ff}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--muted);margin-inline-end:6px}
+  .dot.ok{background:var(--ok);box-shadow:0 0 8px var(--ok)}
+  .dot.bad{background:var(--bad);box-shadow:0 0 8px var(--bad)}
+</style>
+</head>
+<body>
+<h1>🚀 بیدارکنندهٔ ربات</h1>
+<p class="sub">
+  یک کلیک کافی است. توکن فقط در همین مرورگر می‌ماند.
+</p>
+
+<div class="glass card">
+  <label for="tok">توکن گیت‌هاب (یک‌بار وارد کنید)</label>
+  <input id="tok" type="password" placeholder="github_pat_… یا ghp_…" autocomplete="off" spellcheck="false">
+  <div class="row">
+    <button class="ghost" id="save">💾 ذخیرهٔ توکن</button>
+    <button class="ghost" id="forget">🗑️ پاک کردن</button>
+  </div>
+  <div class="hint">
+    دسترسی‌های لازم روی همین مخزن: <code>Actions: write</code> و <code>Contents: write</code>.
+    <br>وضعیت توکن: <span id="tokState"><span class="dot"></span>ذخیره نشده</span>
+  </div>
+</div>
+
+<div class="glass card">
+  <button class="big" id="wake">▶️ بیدار کردن ربات (برش ۱۲ دقیقه‌ای)</button>
+  <div class="row">
+    <button class="ghost" id="agg">🔄 اجرای تجمیع</button>
+    <button class="ghost" id="chain">🔗 اجرای زنجیره</button>
+    <button class="ghost" id="watch">🐕 چکِ سلامت</button>
+  </div>
+  <div class="hint" id="autoHint"></div>
+</div>
+
+<div class="glass card">
+  <div class="hint" style="margin:0">
+    «بیدار کردن ربات» رویداد <code>live-now</code> را می‌فرستد؛ برش در صفِ
+    <code>bot-live</code> می‌نشیند و به‌محضِ آزاد شدن اجرا می‌شود. اگر ربات
+    همین حالا آنلاین است، این کلیک فقط یک اجرای در انتظار می‌گذارد و ضرری
+    ندارد. نتیجه را در
+    <a id="runs" target="_blank" rel="noopener noreferrer">صفحهٔ Actions</a>
+    ببینید.
+  </div>
+</div>
+
+<pre id="log"></pre>
+
+<script>
+(function () {
+  "use strict";
+  var OWNER = "farshid78", REPO = "Free-v2ray-Configs";
+  var WORKFLOWS = {
+    live:  "live.yml",
+    chain: "chain.yml",
+    watch: "watchdog.yml"
+  };
+  var KEY = "jojo_gh_token";
+  var $ = function (id) { return document.getElementById(id); };
+  var params = new URLSearchParams(location.search);
+  var token = "";
+
+  function log(msg) {
+    var el = $("log");
+    el.style.display = "block";
+    el.textContent += (el.textContent ? "\n" : "") + msg;
+    el.scrollTop = el.scrollHeight;
+  }
+
+  function paintTok() {
+    $("tokState").innerHTML = token
+      ? '<span class="dot ok"></span>ذخیره شده · ' + token.slice(0, 7) + "…"
+      : '<span class="dot bad"></span>ذخیره نشده';
+  }
+
+  function loadTok() {
+    try { token = localStorage.getItem(KEY) || ""; } catch (e) { token = ""; }
+    $("tok").value = token ? token : "";
+    paintTok();
+  }
+
+  function api(path, body) {
+    return fetch("https://api.github.com" + path, {
+      method: "POST",
+      headers: {
+        "Authorization": "Bearer " + token,
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify(body || {})
+    }).then(function (r) {
+      if (r.status === 204) return { ok: true, status: 204 };
+      return r.text().then(function (t) {
+        var j = null; try { j = JSON.parse(t); } catch (e) {}
+        return { ok: r.ok, status: r.status, body: j || t };
+      });
+    });
+  }
+
+  function needToken() {
+    if (token) return true;
+    log("✗ توکن ذخیره نشده است — اول توکن را وارد و ذخیره کنید.");
+    $("tok").focus();
+    return false;
+  }
+
+  function dispatchLive() {
+    if (!needToken()) return;
+    log("… ارسال live-now");
+    api("/repos/" + OWNER + "/" + REPO + "/dispatches",
+        { event_type: "live-now", client_payload: { reason: "wake-page" } })
+      .then(function (res) {
+        if (res.ok) {
+          log("✅ بیدار شد — برشِ تازه در صف است.");
+          log("   https://github.com/" + OWNER + "/" + REPO + "/actions/workflows/live.yml");
+        } else {
+          log("✗ رد شد (" + res.status + "): " + JSON.stringify(res.body));
+        }
+      })
+      .catch(function (e) { log("✗ خطای شبکه: " + e.message); });
+  }
+
+  function dispatchWorkflow(file, label) {
+    if (!needToken()) return;
+    log("… اجرای " + label + " (" + file + ")");
+    api("/repos/" + OWNER + "/" + REPO + "/actions/workflows/" + file + "/dispatches",
+        { ref: "main" })
+      .then(function (res) {
+        if (res.ok) log("✅ " + label + " در صف قرار گرفت.");
+        else log("✗ رد شد (" + res.status + "): " + JSON.stringify(res.body));
+      })
+      .catch(function (e) { log("✗ خطای شبکه: " + e.message); });
+  }
+
+  $("save").addEventListener("click", function () {
+    var v = ($("tok").value || "").trim();
+    if (!/^(gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,})$/.test(v)) {
+      log("✗ شکلِ توکن درست نیست. مقدارِ کامل را از GitHub کپی کنید.");
+      return;
+    }
+    try { localStorage.setItem(KEY, v); token = v; paintTok(); log("💾 توکن ذخیره شد (فقط در همین مرورگر)."); }
+    catch (e) { log("✗ مرورگر اجازهٔ ذخیره نداد: " + e.message); }
+  });
+
+  $("forget").addEventListener("click", function () {
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    token = ""; $("tok").value = ""; paintTok(); log("🗑️ توکن پاک شد.");
+  });
+
+  $("wake").addEventListener("click", dispatchLive);
+  $("agg").addEventListener("click", function () { dispatchWorkflow("aggregate.yml", "تجمیع"); });
+  $("chain").addEventListener("click", function () { dispatchWorkflow("chain.yml", "زنجیره"); });
+  $("watch").addEventListener("click", function () { dispatchWorkflow("watchdog.yml", "watchdog"); });
+  $("runs").href = "https://github.com/" + OWNER + "/" + REPO + "/actions";
+
+  // لینکِ «یک‌کلیکی»: ?auto=live → به‌محضِ باز شدن، اگر توکن هست، dispatch کن.
+  var auto = (params.get("auto") || "").toLowerCase();
+  if (auto) {
+    $("autoHint").innerHTML = "حالتِ خودکار: <code>?auto=" + auto + "</code> فعال است.";
+    if (auto === "live" || auto === "wake") setTimeout(dispatchLive, 250);
+    else if (auto === "agg" || auto === "aggregate") setTimeout(function () { dispatchWorkflow("aggregate.yml", "تجمیع"); }, 250);
+    else if (auto === "chain") setTimeout(function () { dispatchWorkflow("chain.yml", "زنجیره"); }, 250);
+  }
+
+  loadTok();
+})();
+</script>
+</body>
+</html>

@@ -48,12 +48,18 @@
 - `docs-src/app.js.in` — داشبورد اصلی (EN/FA): در `localhost`/`127.0.0.1` داده را از همان origin می‌خواند (`LOCAL`, `getFile`, `urlOf`).
 - `dashboard-src/` — اپ React/TS (Vite) صفحهٔ `/docs/status/`؛ `src/lib/fetchJson.ts` با `resolveBases()` در loopback از origin محلی، وگرنه raw/CDN. اسکریپت‌ها: `bundle` (parcel + html-inline + make-docs)، `typecheck`.
 - `docs/miniapp.html` — داشبورد تلگرام (Mini App)؛ کارت «وضعیت سیستم» (`#sysBody`) با `renderSystem()/loadStatus()` که `status.json` را از شاخهٔ `state` می‌خواند (online، heartbeat، counts، وضعیت workflow، تأخیر).
+  - مرزِ دسترسی: تب و دکمهٔ «ادمین» برای همه پنهان است؛ ردیف‌های مدیریتی («ارسال به کانال»، `workflow …`، مراحل، زنجیره، رهبر) **فقط برای `OWNER_ID`** در DOM ساخته می‌شوند. کاربرِ عادی فقط آنلاین‌بودن، تازگیِ داده و شمارنده‌های کانفیگ را می‌بیند.
+- `docs/wake.html` — بیدارکنندهٔ یک‌کلیکی: توکنِ گیت‌هاب را در `localStorage` همان مرورگر نگه می‌دارد و با `repository_dispatch` برش می‌فرستد؛ `?auto=live` حالتِ کاملاً خودکار است.
 - `assets/make_*.py` — تولید SVG/PNG‌های برند (علامت، social preview، promo، pipeline).
 - `tools/graphify/build.py` — گراف کد (`graphify-out/`)؛ `graphify-out/GRAPH_REPORT.md` گزارش خوشه‌هاست.
 
 ### داده و گردش‌کار
 - `.github/workflows/aggregate.yml` — cron `*/5` (یک cron، نه چهار) + `workflow_dispatch` + `repository_dispatch` (`aggregate-now`) + `push`; دروازهٔ تازگی ۱۳min؛ قفل/مالکیت روی شاخهٔ `state`؛ گام `Begin cycle` (id: cycle, rc=75 busy)؛ گام `Report cycle` (always); شرط‌های downstream gated on busy.
-- `.github/workflows/live.yml` — برش ۲۵دقیقه‌ای ربات (cron `*/20`, timeout 32)؛ pull/publish runtime status.
+- `.github/workflows/live.yml` — برش ۱۲دقیقه‌ای ربات (`BOT_RUN_MINUTES=12`، `timeout-minutes: 18`)؛ `repository_dispatch: live-now` + cron پشتیبان؛ گامِ «Queue next slice» در **ابتدای** برش و «Schedule next slice» در پایان، تا کشته‌شدنِ job زنجیره را نشکند.
+- `.github/workflows/watchdog.yml` — هر ۵ دقیقه (cron، که عملاً throttle می‌شود) + `repository_dispatch`؛ در صورت کهنگیِ heartbeat یا lease منقضی، `live-now` می‌فرستد.
+- `.github/workflows/chain.yml` — `workflow_dispatch`؛ `scripts/chain_controller.py` با lease/fencing؛ شناسهٔ ورک‌فلوها با **نام** پیدا می‌شود، نه عددِ ثابت.
+- `bot/leader.py` — انتخابِ تنها نمونهٔ poll‌کننده بینِ چند سرور/برش؛ lease در `status.json` (`leader`) روی شاخهٔ `state`، تمدید هر TTL/3، پس‌دادن با `os._exit(1)`.
+- `deploy/` — اجرای ۲۴/۷: `install.sh` (Ubuntu/systemd)، `docker/` (Dockerfile + compose)، `systemd/` (`jojo-bot.service`، `jojo-wake.service` + `.timer`)، `wake.sh` (بیدارکنندهٔ بیرونی هر ۵ دقیقه).
 - `data/bot.db` (sqlite ربات)، `data/sources_extra.json` (منابع افزوده‌شده از ربات)، `.env` (کلیدها).
 
 ---

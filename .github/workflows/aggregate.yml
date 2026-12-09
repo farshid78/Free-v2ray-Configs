@@ -449,7 +449,10 @@ jobs:
         run: |
           python scripts/status.py pull || true
           set +e
-          OUT=$(python scripts/status.py begin --workflow aggregate --ttl-min 40 2>&1)
+          # begin-distributed: قبل از گرفتنِ قفلِ محلی، نسخهٔ منتشرشدهٔ قفل روی
+          # شاخهٔ state را هم می‌بیند. بدونِ این، دو سرور (یا یک سرور + Actions)
+          # هر دو استخراج را هم‌زمان اجرا می‌کردند و دو force-push رقیب می‌ساختند.
+          OUT=$(python scripts/status.py begin-distributed --workflow aggregate --ttl-min 40 2>&1)
           RC=$?
           echo "$OUT"
           if [ "$RC" -eq 75 ]; then

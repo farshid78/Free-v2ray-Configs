@@ -1,0 +1,14 @@
+# هر ۵ دقیقه: اگر ربات کهنه باشد، یک برشِ تازه dispatch می‌شود.
+# این تنها راهی است که به cronِ GitHub وابسته نیست.
+[Unit]
+Description=Wake the JoJo bot every 5 minutes if its heartbeat is stale
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+AccuracySec=30s
+Unit=jojo-wake.service
+Persistent=true
+
+[Install]
+WantedBy=timers.target

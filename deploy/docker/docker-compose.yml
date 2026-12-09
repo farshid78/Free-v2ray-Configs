@@ -1,0 +1,40 @@
+# اجرای ۲۴/۷ با compose.
+# استفاده (از ریشهٔ مخزن):
+#   cp .env.example .env      # BOT_TOKEN، OWNER_ID، GITHUB_TOKEN را پر کنید
+#   docker compose -f deploy/docker/docker-compose.yml up -d --build
+#   docker compose -f deploy/docker/docker-compose.yml logs -f
+#
+# نکتهٔ مهم: روی هر ماشین **یک** نمونه کافی است. اگر چند ماشین داشته باشید،
+# ربات خودش رهبر را انتخاب می‌کند (bot/leader.py) و بقیه در حالت standby
+# می‌مانند؛ نیازی به خاموش‌کردنِ دستی نیست.
+services:
+  bot:
+    build:
+      context: ../..
+      dockerfile: deploy/docker/Dockerfile
+    image: jojo-bot:latest
+    container_name: jojo-bot
+    restart: unless-stopped
+    env_file:
+      - ../../.env
+    environment:
+      # حالتِ سرور: ربات تا وقتی کسی متوقفش نکند زنده می‌ماند.
+      BOT_RUN_MINUTES: "0"
+      # چرخهٔ وضعیت روی شاخهٔ state نوشته می‌شود؛ این مسیر داخلِ ایمیج است.
+      BOT_DB: /app/data/bot.db
+    volumes:
+      - ../../data:/app/data
+      # اگر می‌خواهید ربات با git به شاخهٔ state پوش کند و مخزن را از داخل
+      # ایمیج تازه نگه دارید، مخزن را mount کنید (اختیاری):
+      # - ../../.git:/app/.git
+    healthcheck:
+      test: ["CMD", "python", "-c", "import json,pathlib,sys; p=pathlib.Path('data/runtime/status.json'); sys.exit(0 if p.exists() else 1)"]
+      interval: 60s
+      timeout: 10s
+      retries: 3
+      start_period: 90s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

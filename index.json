@@ -1,11 +1,11 @@
 {
   "brand": "@jojo_config",
   "generator": "jojo-aggregator aggregator",
-  "updated_at": "2026-12-09T14:33:19.102551+00:00",
-  "updated_at_unix": 1796826799,
-  "next_update_eta": "2026-12-09T14:48:19.102551+00:00",
+  "updated_at": "2026-12-09T14:44:35.433982+00:00",
+  "updated_at_unix": 1796827475,
+  "next_update_eta": "2026-12-09T14:59:35.433982+00:00",
   "update_interval_minutes": 15,
-  "elapsed_seconds": 19.9,
+  "elapsed_seconds": 22.3,
   "raw_base": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main",
   "cdn_base": "https://cdn.jsdelivr.net/gh/farshid78/Free-v2ray-Configs@main",
   "primary_base": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main",
@@ -170,7 +170,7 @@
   },
   "cascade_categories": {
     "verified": {
-      "unique": 1096,
+      "unique": 1094,
       "criterion": "a real proxied request succeeded in ALL rounds of this run",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/verified/configs.txt",
@@ -184,7 +184,7 @@
       }
     },
     "fast": {
-      "unique": 720,
+      "unique": 798,
       "criterion": "verified AND median delay across all rounds is under the threshold",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/fast/configs.txt",
@@ -198,7 +198,7 @@
       }
     },
     "secure": {
-      "unique": 663,
+      "unique": 670,
       "criterion": "verified AND forward secrecy ((EC)DHE via TLS/REALITY/QUIC) AND certificate validation not disabled",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/secure/configs.txt",
@@ -212,7 +212,7 @@
       }
     },
     "google": {
-      "unique": 502,
+      "unique": 495,
       "criterion": "verified AND, in all rounds, a real proxied request succeeded to gstatic, YouTube and Play generate_204 (exactly 204), a Google Maven POM (2xx) and gemini.google.com (2xx: not blocked, not CAPTCHA-flagged) AND Google places the exit IP in a Gemini-supported country; measured from the CI runner",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/google/configs.txt",
@@ -233,8 +233,8 @@
     "url_mirror": "https://cdn.jsdelivr.net/gh/farshid78/Free-v2ray-Configs@main/top100.txt"
   },
   "countries": {
-    "count": 40,
-    "configs": 1096,
+    "count": 39,
+    "configs": 1094,
     "source": "verified",
     "criterion": "verified configs grouped by the server's country (GeoIP); one .txt per country",
     "index": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/Countries/index.json",
@@ -243,15 +243,15 @@
   "freshness": {
     "cascade": {
       "state": "fresh",
-      "tested_at": "2026-12-09 14:37 UTC",
+      "tested_at": "2026-12-09 14:48 UTC",
       "age_minutes": 0,
-      "detail": "1096 configs"
+      "detail": "1094 configs"
     },
     "google": {
       "state": "fresh",
-      "tested_at": "2026-12-09 14:41 UTC",
+      "tested_at": "2026-12-09 14:53 UTC",
       "age_minutes": 0,
-      "detail": "502 configs"
+      "detail": "495 configs"
     }
   }
 }

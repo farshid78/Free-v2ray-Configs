@@ -7,4 +7,4 @@
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://29582d2f-e2f9-4a05-8c86-f7cce056731e@3ebbb811f0551914.web.vipercloud.ir:38780?security=reality&encryption=mlkem768x25519plus.native.0rtt.g4zPsP8_Ju17nfVQ9cRaBqzWPbv0Ve4ELGpzE9yf8CA&pbk=ReHMqevx3CbPPwUzjbt4VXRBZTRMH5udoYOF4KrrrmY&headerType=none&fp=chrome&type=tcp&sni=www.yfuhvgh.ir&sid=be523f5f33575cef#IR 🇮🇷 | @jojo_config | EDFA10
+vless://e923b311-f4be-4e82-88d7-b8c973309e91@mojif.fusetea.ir:1080?mode=packet-up&security=reality&encryption=none&pbk=u3EnhSlPtnsjoA4OQwRa8Pk5mQCnBXHYWSP1bfdjYm8&fp=chrome&type=xhttp&sni=www.aparat.com&sid=a17c76d6a2f35aaf#IR 🇮🇷 | @jojo_config | BCF2EC

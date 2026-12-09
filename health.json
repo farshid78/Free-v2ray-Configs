@@ -1,8 +1,8 @@
 {
   "brand": "@jojo_config",
-  "checked_at": "2026-12-09T14:33:19.103046+00:00",
-  "checked_at_unix": 1796826799,
-  "elapsed_seconds": 19.9,
+  "checked_at": "2026-12-09T14:44:35.434918+00:00",
+  "checked_at_unix": 1796827475,
+  "elapsed_seconds": 22.3,
   "summary": {
     "total": 13,
     "ok": 9,
@@ -20,7 +20,7 @@
       "count": 160,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 49
+      "latency_ms": 117
     },
     {
       "url": "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt",
@@ -30,7 +30,7 @@
       "count": 549,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 104
+      "latency_ms": 51
     },
     {
       "url": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt",
@@ -56,7 +56,7 @@
       "count": 5437,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 263
+      "latency_ms": 231
     },
     {
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
@@ -66,7 +66,7 @@
       "count": 1807,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 132
+      "latency_ms": 107
     },
     {
       "url": "https://raw.githubusercontent.com/Danialsamadi/v2go/main/AllConfigsSub.txt",
@@ -76,7 +76,7 @@
       "count": 733,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 148
+      "latency_ms": 57
     },
     {
       "url": "https://raw.githubusercontent.com/LalatinaHub/LatinaSub/main/result/sub",
@@ -86,7 +86,7 @@
       "count": 500,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 177
+      "latency_ms": 142
     },
     {
       "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/refs/heads/main/V2RAY_RAW.txt",
@@ -96,7 +96,7 @@
       "count": 78,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 131
+      "latency_ms": 106
     },
     {
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/All_Configs_base64_Sub.txt",
@@ -106,7 +106,7 @@
       "count": 8820,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 398
+      "latency_ms": 441
     },
     {
       "url": "https://raw.githubusercontent.com/ShadowException/VPN/refs/heads/main/configs/VPN-cat",
@@ -116,7 +116,7 @@
       "count": 143,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 92
+      "latency_ms": 35
     },
     {
       "url": "https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/refs/heads/main/config/all_configs.txt",
@@ -344,16 +344,16 @@
     "db_loaded": 1,
     "by_ip_literal": 3985,
     "unknown_ip_literal": 3,
-    "by_dns": 1464,
-    "dns_failed": 655,
+    "by_dns": 1468,
+    "dns_failed": 651,
     "unknown_after_dns": 16,
     "skipped_no_db": 0,
-    "hosts_resolved": 5449,
-    "hosts_unknown": 674
+    "hosts_resolved": 5453,
+    "hosts_unknown": 670
   },
   "cascade": {
     "exit_country": {
-      "colo": "PDX",
+      "colo": "ORD",
       "loc": "US",
       "source": "https://cp.cloudflare.com/cdn-cgi/trace"
     },
@@ -370,56 +370,56 @@
         },
         "endpoints_unique": 6756,
         "dedup_saving_pct": 33.17,
-        "seconds": 0.25
+        "seconds": 0.34
       },
       "l2": {
         "in": 10109,
-        "out": 5509,
-        "open_pct": 54.5,
-        "open_pct_of_raw_input": 54.24,
-        "dns_failed": 641,
-        "dns_seconds": 13.11,
-        "tcp_seconds": 9.75,
+        "out": 5481,
+        "open_pct": 54.22,
+        "open_pct_of_raw_input": 53.96,
+        "dns_failed": 637,
+        "dns_seconds": 16.85,
+        "tcp_seconds": 9.78,
         "fd_before": 6,
         "fd_after": 6,
-        "seconds": 23.14
+        "seconds": 27.01
       },
       "l3": {
-        "in": 5509,
+        "in": 5481,
         "rounds": 3,
         "per_run_ok": [
-          1314,
-          1292,
-          1330
+          1301,
+          1283,
+          1285
         ],
-        "ever_ok": 1502,
-        "stable": 1096,
-        "flaky_pct": 27.03,
-        "seconds": 194.61
+        "ever_ok": 1447,
+        "stable": 1094,
+        "flaky_pct": 24.4,
+        "seconds": 182.24
       }
     },
     "buckets": {
-      "verified": 1096,
-      "fast": 720,
-      "secure": 663,
+      "verified": 1094,
+      "fast": 798,
+      "secure": 670,
       "top": 100,
       "top_short_by": 0,
       "fast_threshold_ms": 800
     },
-    "total_seconds": 218.42
+    "total_seconds": 210.23
   },
   "freshness": {
     "cascade": {
       "state": "fresh",
-      "tested_at": "2026-12-09 14:37 UTC",
+      "tested_at": "2026-12-09 14:48 UTC",
       "age_minutes": 0,
-      "detail": "1096 configs"
+      "detail": "1094 configs"
     },
     "google": {
       "state": "fresh",
-      "tested_at": "2026-12-09 14:41 UTC",
+      "tested_at": "2026-12-09 14:53 UTC",
       "age_minutes": 0,
-      "detail": "502 configs"
+      "detail": "495 configs"
     }
   },
   "google": {
@@ -454,7 +454,7 @@
       }
     },
     "removed_previous": [],
-    "input": 1096,
+    "input": 1094,
     "reference": {
       "ok": true,
       "endpoints": {
@@ -496,101 +496,100 @@
       }
     },
     "per_round_seconds": [
-      60.26,
-      60.21
+      57.88,
+      54.24
     ],
-    "panel_ready": 609,
-    "fail": 409,
-    "unknown": 78,
-    "judged": 1018,
+    "panel_ready": 617,
+    "fail": 373,
+    "unknown": 104,
+    "judged": 990,
     "per_service": {
       "gstatic": {
-        "all_ok": 969,
-        "all_fail": 7,
-        "mixed": 42,
+        "all_ok": 954,
+        "all_fail": 6,
+        "mixed": 30,
         "fail_outcomes": {
-          "error": 56
+          "error": 42
         }
       },
       "youtube": {
-        "all_ok": 937,
-        "all_fail": 22,
-        "mixed": 59,
+        "all_ok": 941,
+        "all_fail": 17,
+        "mixed": 32,
         "fail_outcomes": {
-          "error": 103
+          "error": 66
         }
       },
       "play": {
-        "all_ok": 944,
-        "all_fail": 21,
-        "mixed": 53,
+        "all_ok": 925,
+        "all_fail": 16,
+        "mixed": 49,
         "fail_outcomes": {
-          "error": 95
+          "error": 81
         }
       },
       "maven": {
-        "all_ok": 739,
-        "all_fail": 227,
-        "mixed": 52,
+        "all_ok": 712,
+        "all_fail": 245,
+        "mixed": 33,
         "fail_outcomes": {
-          "error": 83,
-          "status404": 423
+          "status404": 453,
+          "error": 70
         }
       },
       "gemini": {
-        "all_ok": 801,
-        "all_fail": 169,
-        "mixed": 48,
+        "all_ok": 800,
+        "all_fail": 156,
+        "mixed": 34,
         "fail_outcomes": {
-          "error": 84,
-          "status404": 93,
-          "status403": 209
+          "error": 61,
+          "status403": 216,
+          "status404": 69
         }
       }
     },
     "geo": {
       "source": "https://www.youtube.com/sw.js_data",
       "kept_by_country": {
-        "US": 283,
-        "JP": 36,
+        "US": 273,
+        "JP": 37,
         "SG": 31,
-        "DE": 30,
-        "NL": 21,
+        "DE": 28,
+        "NL": 20,
+        "FR": 16,
+        "TR": 15,
         "IN": 13,
-        "FR": 10,
+        "GB": 10,
         "HK": 7,
-        "KR": 7,
-        "SE": 7,
-        "TR": 6,
+        "CH": 6,
+        "KR": 6,
         "AE": 5,
-        "GB": 5,
-        "VN": 5,
-        "BR": 4,
-        "CH": 4,
-        "ID": 4,
-        "BH": 3,
+        "BR": 3,
         "ES": 3,
-        "TH": 3,
+        "ID": 3,
+        "BH": 2,
         "CA": 2,
         "EE": 2,
-        "FI": 2,
         "PE": 2,
-        "PL": 2,
         "SA": 2,
+        "SE": 2,
+        "VN": 2,
         "ZA": 2,
-        "PK": 1
+        "IQ": 1,
+        "PK": 1,
+        "PL": 1
       },
       "dropped_unsupported_country": {
-        "RU": 102
+        "RU": 121
       },
       "dropped_unknown": {
-        "fetch_failed": 5
+        "fetch_failed": 1
       },
-      "retried": 6,
-      "seconds": 161.88
+      "retried": 9,
+      "seconds": 186.09
     },
-    "ready": 502,
-    "ready_pct_of_judged": 49.31,
-    "seconds": 282.75
+    "ready": 495,
+    "ready_pct_of_judged": 50.0,
+    "seconds": 298.77
   }
 }

@@ -7,7 +7,7 @@
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://aeb891b8-defc-4148-5355-b078eefc9a58@84.32.215.132:443?fp=firefox&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&security=reality&serviceName=UserService&sid=595704f74eb6&sni=ufw.org&type=grpc#LT 🇱🇹 | @jojo_config | FC18B5
 vless://aeb891b8-defc-4148-5355-b078eefc9a58@84.32.215.132:443?security=reality&type=grpc&mode=gun&serviceName=UserService&sni=ufw.org&fp=firefox&sid=595704f74eb6&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs#LT 🇱🇹 | @jojo_config | 7963ED
+vless://aeb891b8-defc-4148-5355-b078eefc9a58@84.32.215.132:443?fp=firefox&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&security=reality&serviceName=UserService&sid=595704f74eb6&sni=ufw.org&type=grpc#LT 🇱🇹 | @jojo_config | FC18B5
 vless://aeb891b8-defc-4148-5355-b078eefc9a58@lt.happy-cozy.com:443?fp=firefox&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&security=reality&serviceName=UserService&sid=595704f74eb6&sni=ufw.org&type=grpc#LT 🇱🇹 | @jojo_config | 4241E5
 vless://aeb891b8-defc-4148-5355-b078eefc9a58@lt.happy-cozy.com:443?security=reality&type=grpc&mode=gun&serviceName=UserService&sni=ufw.org&fp=firefox&sid=595704f74eb6&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs#LT 🇱🇹 | @jojo_config | 3680ED

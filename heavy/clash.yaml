@@ -13820,7 +13820,7 @@ proxies:
     short-id: 6ba85179e30d4fc2
   client-fingerprint: chrome
   network: tcp
-- name: "US \U0001F1FA\U0001F1F8 | @jojo_config | F17F5F"
+- name: "TR \U0001F1F9\U0001F1F7 | @jojo_config | F17F5F"
   server: 8d3887t.nl25.h1clayd.shop
   port: 443
   type: vless
@@ -13833,7 +13833,7 @@ proxies:
     short-id: 3c32e1d148f1b29c
   client-fingerprint: chrome
   network: tcp
-- name: "US \U0001F1FA\U0001F1F8 | @jojo_config | 5DF2AE"
+- name: "TR \U0001F1F9\U0001F1F7 | @jojo_config | 5DF2AE"
   server: 8d3887t.nl25.h1clayd.shop
   port: 443
   type: vless
@@ -55607,8 +55607,8 @@ proxy-groups:
   - "NE \U0001F1F3\U0001F1EA | @jojo_config | 3A3A9B"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 6BE440"
   - "SG \U0001F1F8\U0001F1EC | @jojo_config | 6B7057"
-  - "US \U0001F1FA\U0001F1F8 | @jojo_config | F17F5F"
-  - "US \U0001F1FA\U0001F1F8 | @jojo_config | 5DF2AE"
+  - "TR \U0001F1F9\U0001F1F7 | @jojo_config | F17F5F"
+  - "TR \U0001F1F9\U0001F1F7 | @jojo_config | 5DF2AE"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | A875BF"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | E9F42E"
   - "FI \U0001F1EB\U0001F1EE | @jojo_config | 3028E3"
@@ -60119,8 +60119,8 @@ proxy-groups:
   - "NE \U0001F1F3\U0001F1EA | @jojo_config | 3A3A9B"
   - "DE \U0001F1E9\U0001F1EA | @jojo_config | 6BE440"
   - "SG \U0001F1F8\U0001F1EC | @jojo_config | 6B7057"
-  - "US \U0001F1FA\U0001F1F8 | @jojo_config | F17F5F"
-  - "US \U0001F1FA\U0001F1F8 | @jojo_config | 5DF2AE"
+  - "TR \U0001F1F9\U0001F1F7 | @jojo_config | F17F5F"
+  - "TR \U0001F1F9\U0001F1F7 | @jojo_config | 5DF2AE"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | A875BF"
   - "US \U0001F1FA\U0001F1F8 | @jojo_config | E9F42E"
   - "FI \U0001F1EB\U0001F1EE | @jojo_config | 3028E3"

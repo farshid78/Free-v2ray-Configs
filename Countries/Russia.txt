@@ -3,21 +3,30 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — RUSSIA (RU) — 14 configs
+# @jojo_config — RUSSIA (RU) — 23 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
 vless://3706631a-4acc-439d-92d9-f7f968914379@api.ashfieldatlas.top:443?flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&security=reality&sid=a8&sni=api.ashfieldatlas.top&type=tcp#RU 🇷🇺 | @jojo_config | BE0D58
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@nl.alpheratzz.org:8443?sni=api-v2-6b128932.vmagnum.win&flow=xtls-rprx-vision&fp=chrome&security=tls#RU 🇷🇺 | @jojo_config | 8ACD18
 vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@196.240.125.26:8443?flow=xtls-rprx-vision&fp=firefox&security=tls&sni=api-v1-6b186784.sirius.com.de&type=tcp#RU 🇷🇺 | @jojo_config | 4E4C0C
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@nl.alpheratzz.org:8443?sni=api-v2-6b128932.vmagnum.win&flow=xtls-rprx-vision&fp=chrome&security=tls#RU 🇷🇺 | @jojo_config | 8ACD18
+vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?mode=auto&path=/&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=0a6d793d.ferrin.uk#RU 🇷🇺 | @jojo_config | 88F04A
 vless://6e9bf2c2-2531-4ac1-9cc3-d181b7f57008@196.240.125.29:8443?alpn=h2&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=api-v1-6b18d7ee.sirius.com.de&type=tcp#RU 🇷🇺 | @jojo_config | B5924D
-vless://c7cfb9df-6669-0001-b067-a6cebd156aa9@81.177.219.9:443?headerType=none&allowInsecure=0&encryption=none&fp=chrome&pcs=e3836e86605bafc05e85d3010baf67347f5b872433af918d1057b512c7bef713&alpn=h2,http/1.1&insecure=0&type=tcp&sni=qospnctxoflmacqsro.fcloudservices.site&security=tls#RU 🇷🇺 | @jojo_config | 4F3977
+vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443?mode=auto&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=4c922a45.ferrin.uk#RU 🇷🇺 | @jojo_config | 09BBF0
+vless://d061d0e9-1349-499b-99fa-6ff91d23097d@83.141.70.102:443?security=reality&encryption=none&pbk=VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ru1.cloudgran.net&sid=caee11cf164c6e6a#RU 🇷🇺 | @jojo_config | DEC856
 vless://45e66283-51ea-4184-8104-bef27b73b989@9a7c6ct.msk5.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&security=reality&sid=2c88f347d4db6b6c&sni=9a7c6ct.msk5.hopnode.icu&type=tcp#RU 🇷🇺 | @jojo_config | 30D2BC
+vless://9a14a0b0-fe92-4d5e-aeb6-2367c8440207@48.102.213.255:443?alpn=h2&encryption=none&fp=chrome&host=ru1.meowcat.me&mode=auto&path=/3d1dff6cb6b2&security=tls&sni=ru1.meowcat.me&type=xhttp#RU 🇷🇺 | @jojo_config | CA7E80
+vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=baza221.wba-pn.ru#RU 🇷🇺 | @jojo_config | C1EAA2
+vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443/?type=xhttp&encryption=none&flow=&security=tls&sni=4c922a45.ferrin.uk&alpn=h2&fp=chrome#RU 🇷🇺 | @jojo_config | 70B79E
+vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=baza221.wba-pn.ru#RU 🇷🇺 | @jojo_config | A04DE1
+vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=baza221.wba-pn.ru#RU 🇷🇺 | @jojo_config | 9F3125
+vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443?mode=auto&path=/&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=4c922a45.ferrin.uk#RU 🇷🇺 | @jojo_config | D4F0D6
 vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.133:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api02.burevestnik.io&type=raw#RU 🇷🇺 | @jojo_config | 32FC18
-vless://9a14a0b0-fe92-4d5e-aeb6-2367c8440207@ru1.meowcat.me:443?mode=auto&path=/3d1dff6cb6b2&security=tls&alpn=h2&encryption=none&insecure=0&host=ru1.meowcat.me&fp=chrome&type=xhttp&allowInsecure=0&sni=ru1.meowcat.me#RU 🇷🇺 | @jojo_config | D97FBA
+vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?encryption=none&security=tls&sni=baza221.wba-pn.ru&fp=android&type=ws&path=/#RU 🇷🇺 | @jojo_config | DC7C12
 vless://45e66283-51ea-4184-8104-bef27b73b989@3ac64dg.msk5.hopnode.icu:443?encryption=none&fp=&pbk=4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0&security=reality&serviceName=df15f9ab7ee1&sid=36042356472229fd&sni=3ac64dg.msk5.hopnode.icu&type=grpc#RU 🇷🇺 | @jojo_config | CCA6F0
 vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?encryption=none&fp=&mode=auto&path=/405a9161442e&pbk=_NYsDQ9L1VzkIq24rFHS6jhqZS-0MoWnH1niOwlon1U&security=reality&sid=5f848932f8ec5dcd&sni=878a3bx.pl17.hopnode.icu&type=xhttp#RU 🇷🇺 | @jojo_config | 064BB8
 vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?encryption=none&fp=&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&security=reality&sid=1463e3da6fb051f8&sni=95e489t.pl17.hopnode.icu&type=tcp#RU 🇷🇺 | @jojo_config | 818D97
-vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?type=xhttp&security=tls&path=/api/v2/nl-xhttp/&sni=ru-nltw1.wemakecode.ru&fp=chrome#RU 🇷🇺 | @jojo_config | 052A63
+vless://c7cfb9df-6669-0001-b067-a6cebd156aa9@81.177.219.9:443?headerType=none&allowInsecure=0&encryption=none&fp=chrome&pcs=e3836e86605bafc05e85d3010baf67347f5b872433af918d1057b512c7bef713&alpn=h2,http/1.1&insecure=0&type=tcp&sni=qospnctxoflmacqsro.fcloudservices.site&security=tls#RU 🇷🇺 | @jojo_config | 4F3977
+vless://02760a90-7bd9-428f-8232-e2f470a776e5@83.141.79.213:443?encryption=none&security=reality&sni=jitsi.cfdatasync.ru&pbk=mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c&sid=84049cca0dcba66b&fp=chrome&type=xhttp&path=/xmpp-websocket/&host=jitsi.cfdatasync.ru&mode=packet-up#RU 🇷🇺 | @jojo_config | 843155
 vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?mode=auto&path=/api/v2/nl-xhttp/&security=tls&encryption=none&insecure=0&type=xhttp&allowInsecure=0&sni=ru-nltw1.wemakecode.ru#RU 🇷🇺 | @jojo_config | A844B8
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?encryption=none&fp=chrome&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&security=reality&sid=0b7a02ad3ef5b4e3&sni=bdc5a0t.lt4.h1clayd.click&type=tcp#RU 🇷🇺 | @jojo_config | 6676D2
+vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?type=xhttp&security=tls&path=/api/v2/nl-xhttp/&sni=ru-nltw1.wemakecode.ru&fp=chrome#RU 🇷🇺 | @jojo_config | 052A63

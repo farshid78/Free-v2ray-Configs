@@ -1,5 +1,5 @@
 {
-  "round": 10229,
+  "round": 10230,
   "schema": 1,
   "sources": {
     "03dd6ba32e0a": {
@@ -91,12 +91,11 @@
     "17d79afe99aa": {
       "disabled_since": null,
       "fail": 0,
-      "last_seen": "2026-12-09T14:33:15Z",
+      "last_seen": "2026-12-09T14:44:30Z",
       "reason": null,
-      "rounds": 10229,
+      "rounds": 10230,
       "tier": "light",
       "unique": [
-        80,
         85,
         85,
         80,
@@ -115,11 +114,11 @@
         92,
         140,
         142,
+        125,
         125
       ],
       "url": "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt",
       "yield": [
-        416,
         436,
         436,
         400,
@@ -138,18 +137,18 @@
         444,
         517,
         517,
+        530,
         530
       ]
     },
     "26c4b656bc53": {
       "disabled_since": null,
       "fail": 0,
-      "last_seen": "2026-12-09T14:33:15Z",
+      "last_seen": "2026-12-09T14:44:30Z",
       "reason": null,
-      "rounds": 3021,
+      "rounds": 3022,
       "tier": "light",
       "unique": [
-        362,
         380,
         383,
         394,
@@ -168,11 +167,11 @@
         378,
         400,
         390,
+        411,
         411
       ],
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
       "yield": [
-        794,
         806,
         805,
         837,
@@ -191,18 +190,18 @@
         806,
         851,
         853,
+        810,
         810
       ]
     },
     "3d9683d61c66": {
       "disabled_since": null,
       "fail": 1,
-      "last_seen": "2026-12-09T14:33:15Z",
+      "last_seen": "2026-12-09T14:44:30Z",
       "reason": null,
-      "rounds": 10229,
+      "rounds": 10230,
       "tier": "heavy",
       "unique": [
-        3,
         6,
         10,
         3,
@@ -221,11 +220,11 @@
         2,
         0,
         2,
+        2,
         2
       ],
       "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/refs/heads/main/V2RAY_RAW.txt",
       "yield": [
-        78,
         100,
         105,
         93,
@@ -244,6 +243,7 @@
         77,
         107,
         99,
+        78,
         78
       ]
     },
@@ -303,12 +303,11 @@
     "8686f61fd235": {
       "disabled_since": null,
       "fail": 2,
-      "last_seen": "2026-12-09T14:33:15Z",
+      "last_seen": "2026-12-09T14:44:30Z",
       "reason": null,
-      "rounds": 10229,
+      "rounds": 10230,
       "tier": "heavy",
       "unique": [
-        3536,
         3523,
         3519,
         3542,
@@ -327,11 +326,11 @@
         3568,
         3494,
         3489,
+        3495,
         3495
       ],
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/All_Configs_base64_Sub.txt",
       "yield": [
-        4476,
         4475,
         4475,
         4474,
@@ -350,18 +349,18 @@
         4450,
         4444,
         4444,
+        4444,
         4444
       ]
     },
     "a04365da7f6d": {
       "disabled_since": null,
       "fail": 0,
-      "last_seen": "2026-12-09T14:33:15Z",
+      "last_seen": "2026-12-09T14:44:30Z",
       "reason": null,
-      "rounds": 10229,
+      "rounds": 10230,
       "tier": "light",
       "unique": [
-        4511,
         4502,
         4505,
         4505,
@@ -380,11 +379,11 @@
         4602,
         4613,
         4611,
+        4625,
         4625
       ],
       "url": "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/server.txt",
       "yield": [
-        5228,
         5224,
         5229,
         5235,
@@ -403,18 +402,18 @@
         5311,
         5319,
         5326,
+        5333,
         5333
       ]
     },
     "c751be4ebbaa": {
       "disabled_since": null,
       "fail": 0,
-      "last_seen": "2026-12-09T14:33:15Z",
+      "last_seen": "2026-12-09T14:44:30Z",
       "reason": null,
-      "rounds": 3021,
+      "rounds": 3022,
       "tier": "light",
       "unique": [
-        38,
         32,
         36,
         216,
@@ -433,13 +432,13 @@
         51,
         74,
         74,
+        72,
         72
       ],
       "url": "https://raw.githubusercontent.com/Danialsamadi/v2go/main/AllConfigsSub.txt",
       "yield": [
         568,
         568,
-        568,
         836,
         836,
         509,
@@ -454,6 +453,7 @@
         548,
         548,
         548,
+        733,
         733,
         733,
         733
@@ -515,12 +515,11 @@
     "dbf1e97aa252": {
       "disabled_since": null,
       "fail": 0,
-      "last_seen": "2026-12-09T14:33:15Z",
+      "last_seen": "2026-12-09T14:44:30Z",
       "reason": null,
-      "rounds": 7653,
+      "rounds": 7654,
       "tier": "light",
       "unique": [
-        45,
         44,
         116,
         56,
@@ -539,11 +538,11 @@
         27,
         52,
         53,
+        31,
         31
       ],
       "url": "https://raw.githubusercontent.com/iampedii/whitedns-sub/main/base64.txt",
       "yield": [
-        147,
         147,
         235,
         143,
@@ -562,15 +561,16 @@
         127,
         135,
         135,
+        136,
         136
       ]
     },
     "ec3b2e2b4363": {
       "disabled_since": null,
       "fail": 1,
-      "last_seen": "2026-12-09T14:33:15Z",
+      "last_seen": "2026-12-09T14:44:30Z",
       "reason": null,
-      "rounds": 10229,
+      "rounds": 10230,
       "tier": "heavy",
       "unique": [
         85,
@@ -585,7 +585,7 @@
         85,
         85,
         85,
-        85,
+        86,
         86,
         86,
         86,
@@ -621,12 +621,11 @@
     "f9192be4f09b": {
       "disabled_since": null,
       "fail": 0,
-      "last_seen": "2026-12-09T14:33:15Z",
+      "last_seen": "2026-12-09T14:44:30Z",
       "reason": null,
-      "rounds": 3021,
+      "rounds": 3022,
       "tier": "light",
       "unique": [
-        16,
         9,
         9,
         42,
@@ -645,11 +644,11 @@
         9,
         17,
         15,
+        14,
         14
       ],
       "url": "https://raw.githubusercontent.com/LalatinaHub/LatinaSub/main/result/sub",
       "yield": [
-        251,
         244,
         244,
         257,
@@ -666,11 +665,12 @@
         254,
         255,
         255,
+        244,
         244,
         244,
         244
       ]
     }
   },
-  "updated_at": "2026-12-09T14:33:15Z"
+  "updated_at": "2026-12-09T14:44:30Z"
 }

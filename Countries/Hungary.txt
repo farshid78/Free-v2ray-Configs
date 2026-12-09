@@ -1,10 +1,10 @@
-#profile-title: @jojo_config — CZECHIA (CZ)
+#profile-title: @jojo_config — HUNGARY (HU)
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — CZECHIA (CZ) — 1 configs
+# @jojo_config — HUNGARY (HU) — 1 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://b34a52cb-cd52-49a8-9362-b8e97c151d49@212.102.38.25:443?flow=xtls-rprx-vision&security=reality&encryption=none&sni=udemy.com&fp=ios&pbk=23cb4W9THzBKsrECsLh-A_FcKZfkAtUONoDze8-GnQE&sid=e90360ec7cc61b20&type=tcp&path=/#CZ 🇨🇿 | @jojo_config | 5AD3FE
+vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@13.143.191.29:443?mode=auto&path=/hu1&security=reality&encryption=none&pbk=msDTRAK9QO184QF4acSlPhN3Zve00pbblTiPpQh7eXg&host=hu1.source-open.cc&fp=chrome&type=xhttp&sni=hu1.source-open.cc#HU 🇭🇺 | @jojo_config | FFBD65

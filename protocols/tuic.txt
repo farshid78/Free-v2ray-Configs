@@ -1,0 +1,7 @@
+#profile-title: @jojo_config — TUIC
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/jojo_config
+#profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
+# @jojo_config — tuic — 1 configs
+tuic://c11ff50c-f582-11ee-94df-f23c9164ca5d:c11ff50c-f582-11ee-94df-f23c9164ca5d@04877f03-tpneo0-u3xqxa-1q91p.sj.gotochinatown.net:443?congestion_control=bbr&udp_relay_mode=native&alpn=h3&sni=04877f03-tpneo0-u3xqxa-1q91p.sj.gotochinatown.net#US 🇺🇸 | @jojo_config | 77A5E8

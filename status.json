@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-10T00:22:25Z",
+ "updated_at": "2026-12-10T00:23:09Z",
  "bot": {
   "online": true,
-  "last_heartbeat": "2026-12-10T00:22:09Z",
-  "heartbeat_age_s": 16,
+  "last_heartbeat": "2026-12-10T00:23:09Z",
+  "heartbeat_age_s": 0,
   "pid": 2500,
   "host": "runnervmr193z",
   "note": "run_minutes=12.0"
@@ -63,7 +63,7 @@
  },
  "leader": {
   "owner": "runnervmr193z:2500",
-  "expires_at": 1796862250.2278836,
+  "expires_at": 1796862310.3133745,
   "fencing": 1,
   "since": "2026-12-10T00:17:08Z",
   "host": "runnervmr193z"

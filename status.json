@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-10T23:54:02Z",
+ "updated_at": "2026-12-10T23:54:45Z",
  "bot": {
   "online": true,
-  "last_heartbeat": "2026-12-10T23:53:45Z",
-  "heartbeat_age_s": 29,
+  "last_heartbeat": "2026-12-10T23:54:45Z",
+  "heartbeat_age_s": 0,
   "pid": 2490,
   "host": "runnervmr193z",
   "note": "run_minutes=12.0"

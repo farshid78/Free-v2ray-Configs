@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2026-12-10T12:03:13Z",
+ "updated_at": "2026-12-10T12:03:15Z",
  "bot": {
-  "online": false,
-  "last_heartbeat": "2026-12-10T12:01:56Z",
-  "heartbeat_age_s": 77,
-  "pid": 2275,
+  "online": true,
+  "last_heartbeat": "2026-12-10T12:03:15Z",
+  "heartbeat_age_s": 0,
+  "pid": 2273,
   "host": "runnervm5g69j",
-  "note": "stopped"
+  "note": "run_minutes=12.0"
  },
  "cycle": {
   "id": "runnervm5g69j:2307",

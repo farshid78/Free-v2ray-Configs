@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-11T17:38:46Z",
+ "updated_at": "2026-12-11T17:39:25Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-11T17:38:46Z",
-  "heartbeat_age_s": 28,
+  "heartbeat_age_s": 40,
   "pid": 2438,
   "host": "ip-10-0-128-5",
   "note": "run_minutes=12.0"
@@ -13,18 +13,49 @@
   "id": "runnervm5g69j:2970",
   "workflow": "aggregate",
   "started_at": "2026-12-11T17:31:11Z",
-  "finished_at": null,
-  "ok": null,
-  "duration_s": null,
-  "error": null,
-  "stages": {}
+  "finished_at": "2026-12-11T17:39:25Z",
+  "ok": true,
+  "duration_s": 494.8,
+  "error": "",
+  "stages": {
+   "collection": {
+    "status": "ok",
+    "at": "2026-12-11T17:39:25Z",
+    "detail": "",
+    "duration_s": null
+   },
+   "cascade": {
+    "status": "ok",
+    "at": "2026-12-11T17:39:25Z",
+    "detail": "",
+    "duration_s": null
+   },
+   "google": {
+    "status": "ok",
+    "at": "2026-12-11T17:39:25Z",
+    "detail": "",
+    "duration_s": null
+   },
+   "validation": {
+    "status": "ok",
+    "at": "2026-12-11T17:39:25Z",
+    "detail": "",
+    "duration_s": null
+   },
+   "publish": {
+    "status": "ok",
+    "at": "2026-12-11T17:39:25Z",
+    "detail": "",
+    "duration_s": null
+   }
+  }
  },
  "counts": {
-  "collected": 16343,
-  "verified": 750,
+  "collected": 16353,
+  "verified": 765,
   "invalid": 1,
-  "new": 750,
-  "duplicate": 6397,
+  "new": 765,
+  "duplicate": 6405,
   "sent": 190,
   "send_failed": 1,
   "queued": 560
@@ -43,9 +74,9 @@
    "error": ""
   },
   "aggregate": {
-   "last_run_at": "2026-12-09T14:27:40Z",
+   "last_run_at": "2026-12-11T17:39:25Z",
    "last_ok": true,
-   "duration_s": 537.7,
+   "duration_s": 494.8,
    "error": ""
   }
  },
@@ -74,23 +105,6 @@
   "age_s": null
  },
  "history": [
-  {
-   "at": "2026-12-05T23:32:33Z",
-   "workflow": "aggregate",
-   "ok": true,
-   "duration_s": 545.6,
-   "error": "",
-   "counts": {
-    "collected": 17750,
-    "duplicate": 7809,
-    "invalid": 1,
-    "verified": 1354,
-    "queued": 0,
-    "sent": 0,
-    "send_failed": 0,
-    "new": 1354
-   }
-  },
   {
    "at": "2026-12-06T02:59:03Z",
    "workflow": "aggregate",
@@ -412,6 +426,23 @@
     "sent": 0,
     "send_failed": 0,
     "new": 1150
+   }
+  },
+  {
+   "at": "2026-12-11T17:39:25Z",
+   "workflow": "aggregate",
+   "ok": true,
+   "duration_s": 494.8,
+   "error": "",
+   "counts": {
+    "collected": 16353,
+    "duplicate": 6405,
+    "invalid": 1,
+    "verified": 765,
+    "queued": 0,
+    "sent": 0,
+    "send_failed": 0,
+    "new": 765
    }
   }
  ]

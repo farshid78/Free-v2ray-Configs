@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-11T15:54:13Z",
+ "updated_at": "2026-12-11T15:54:23Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-11T15:54:13Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 29,
   "pid": 2438,
   "host": "ip-10-0-133-247",
   "note": "run_minutes=12.0"
@@ -25,9 +25,9 @@
   "invalid": 1,
   "new": 818,
   "duplicate": 6401,
-  "sent": 100,
+  "sent": 130,
   "send_failed": 1,
-  "queued": 718
+  "queued": 688
  },
  "workflows": {
   "test": {
@@ -63,7 +63,7 @@
  },
  "leader": {
   "owner": "ip-10-0-133-247:2438",
-  "expires_at": 1797004574.8178966,
+  "expires_at": 1797004634.8468454,
   "fencing": 1,
   "since": "2026-12-11T15:46:12Z",
   "host": "ip-10-0-133-247"

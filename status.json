@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2026-12-11T22:48:07Z",
+ "updated_at": "2026-12-11T22:48:09Z",
  "bot": {
-  "online": true,
+  "online": false,
   "last_heartbeat": "2026-12-11T22:48:07Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 2,
   "pid": 2440,
   "host": "ip-10-0-141-98",
-  "note": "run_minutes=12.0"
+  "note": "stopped"
  },
  "cycle": {
   "id": "ip-10-0-139-226:2476",
@@ -93,8 +93,8 @@
   "status": null
  },
  "leader": {
-  "owner": "ip-10-0-141-98:2440",
-  "expires_at": 1797029408.127625,
+  "owner": null,
+  "expires_at": 0,
   "fencing": 1,
   "since": "2026-12-11T22:36:06Z",
   "host": "ip-10-0-141-98"

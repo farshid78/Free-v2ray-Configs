@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-11T06:05:46Z",
+ "updated_at": "2026-12-11T06:06:01Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-11T06:05:46Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 29,
   "pid": 2957,
   "host": "runnervmr193z",
   "note": "run_minutes=12.0"
@@ -25,9 +25,9 @@
   "invalid": 1,
   "new": 1154,
   "duplicate": 7555,
-  "sent": 20,
+  "sent": 40,
   "send_failed": 1,
-  "queued": 1134
+  "queued": 1114
  },
  "workflows": {
   "test": {
@@ -63,7 +63,7 @@
  },
  "leader": {
   "owner": "runnervmr193z:2957",
-  "expires_at": 1796969267.7924385,
+  "expires_at": 1796969327.818789,
   "fencing": 1,
   "since": "2026-12-11T06:03:45Z",
   "host": "runnervmr193z"

@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "updated_at": "2026-12-11T15:01:36Z",
+ "updated_at": "2026-12-11T15:01:55Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-11T15:01:36Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 19,
   "pid": 2439,
   "host": "ip-10-0-129-235",
   "note": "run_minutes=12.0"
  },
  "cycle": {
-  "id": "runnervm5g69j:2513",
+  "id": "runnervm5g69j:2494",
   "workflow": "aggregate",
-  "started_at": "2026-12-11T14:11:54Z",
+  "started_at": "2026-12-11T15:01:55Z",
   "finished_at": null,
   "ok": null,
   "duration_s": null,
@@ -50,9 +50,9 @@
   }
  },
  "lock": {
-  "owner": "runnervm5g69j:2513",
+  "owner": "runnervm5g69j:2494",
   "workflow": "aggregate",
-  "expires_at": 1797000714.1936173,
+  "expires_at": 1797003715.0207121,
   "chain_id": null,
   "generation": 0,
   "fencing_token": 0,

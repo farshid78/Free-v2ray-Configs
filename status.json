@@ -4,7 +4,7 @@
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-12T02:22:29Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 29,
   "pid": 2282,
   "host": "runnervm5g69j",
   "note": "run_minutes=12.0"
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "runnervm5g69j:2282",
-  "expires_at": 1797042269.8881853,
+  "expires_at": 1797042329.9074779,
   "fencing": 1,
   "since": "2026-12-12T02:18:28Z",
   "host": "runnervm5g69j"

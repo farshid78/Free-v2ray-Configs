@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-12T17:12:05Z",
+ "updated_at": "2026-12-12T17:12:48Z",
  "bot": {
   "online": true,
-  "last_heartbeat": "2026-12-12T17:11:48Z",
-  "heartbeat_age_s": 29,
+  "last_heartbeat": "2026-12-12T17:12:48Z",
+  "heartbeat_age_s": 0,
   "pid": 2439,
   "host": "ip-10-0-141-212",
   "note": "run_minutes=12.0"

@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2026-12-12T09:40:29Z",
+ "updated_at": "2026-12-12T09:41:29Z",
  "bot": {
   "online": true,
-  "last_heartbeat": "2026-12-12T09:40:29Z",
+  "last_heartbeat": "2026-12-12T09:41:29Z",
   "heartbeat_age_s": 0,
   "pid": 2440,
   "host": "ip-10-0-131-247",
@@ -56,9 +56,9 @@
   "invalid": 1,
   "new": 926,
   "duplicate": 7765,
-  "sent": 130,
+  "sent": 160,
   "send_failed": 2,
-  "queued": 796
+  "queued": 766
  },
  "workflows": {
   "test": {
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "ip-10-0-131-247:2440",
-  "expires_at": 1797068551.390091,
+  "expires_at": 1797068611.417987,
   "fencing": 1,
   "since": "2026-12-12T09:31:28Z",
   "host": "ip-10-0-131-247"

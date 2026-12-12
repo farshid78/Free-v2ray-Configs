@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-12T09:28:55Z",
+ "updated_at": "2026-12-12T09:28:56Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-12T09:28:55Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 29,
   "pid": 2444,
   "host": "ip-10-0-141-183",
   "note": "run_minutes=12.0"
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "ip-10-0-141-183:2444",
-  "expires_at": 1797067856.6884758,
+  "expires_at": 1797067916.822787,
   "fencing": 1,
   "since": "2026-12-12T09:18:54Z",
   "host": "ip-10-0-141-183"

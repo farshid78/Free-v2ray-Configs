@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-12T11:24:59Z",
+ "updated_at": "2026-12-12T11:25:15Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-12T11:24:59Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 29,
   "pid": 2500,
   "host": "runnervm5g69j",
   "note": "run_minutes=12.0"
@@ -56,9 +56,9 @@
   "invalid": 1,
   "new": 783,
   "duplicate": 7798,
-  "sent": 20,
+  "sent": 40,
   "send_failed": 2,
-  "queued": 763
+  "queued": 743
  },
  "workflows": {
   "test": {
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "runnervm5g69j:2500",
-  "expires_at": 1797074820.0455325,
+  "expires_at": 1797074880.0559945,
   "fencing": 1,
   "since": "2026-12-12T11:22:58Z",
   "host": "runnervm5g69j"

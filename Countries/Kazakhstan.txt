@@ -3,19 +3,20 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — KAZAKHSTAN (KZ) — 12 configs
+# @jojo_config — KAZAKHSTAN (KZ) — 13 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk&allowInsecure=0&type=tcp&headerType=none&encryption=none&fp=chrome&security=tls&insecure=0#KZ 🇰🇿 | @jojo_config | 499514
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.237:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#KZ 🇰🇿 | @jojo_config | BAE136
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.220:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none#KZ 🇰🇿 | @jojo_config | 3FC17C
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.221:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ 🇰🇿 | @jojo_config | C30DAC
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.213:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome#KZ 🇰🇿 | @jojo_config | 23EDE7
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.205:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#KZ 🇰🇿 | @jojo_config | 8BCB14
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#KZ 🇰🇿 | @jojo_config | 9E14A3
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.212:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#KZ 🇰🇿 | @jojo_config | 126AC6
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.220:8443?allowInsecure=0&headerType=none&encryption=none&insecure=0&security=tls&sni=6b128932-v4.cervantes.org.uk&flow=xtls-rprx-vision&type=tcp#KZ 🇰🇿 | @jojo_config | 3FC17C
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.212:8443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome#KZ 🇰🇿 | @jojo_config | 126AC6
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.222:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ 🇰🇿 | @jojo_config | 67AD1C
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&type=tcp&headerType=none#KZ 🇰🇿 | @jojo_config | 000400
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.230:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ 🇰🇿 | @jojo_config | 68D5E4
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk&allowInsecure=0&type=tcp&headerType=none&encryption=none&fp=chrome&security=tls&insecure=0#KZ 🇰🇿 | @jojo_config | 499514
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?flow=xtls-rprx-vision&fp=chrome&path=%2F&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ 🇰🇿 | @jojo_config | 9321B7
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.251:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ 🇰🇿 | @jojo_config | FA8F0D
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.206:8443?flow=xtls-rprx-vision&fp=chrome&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ 🇰🇿 | @jojo_config | 931A1F
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision-udp443&sni=6b128932-v4.cervantes.org.uk#KZ 🇰🇿 | @jojo_config | 0ED005
 vless://fa906181-5d9b-4ff6-8a81-e6148ce4ece7@5.180.27.134:443?security=reality&encryption=none&pbk=qljbddkyGqBkkOnPdvgw4s6HX_iyEUB2qesNM1qiFg0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=kz.koteika3528.dev&sid=36f3c7#KZ 🇰🇿 | @jojo_config | 80F1E3
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?encryption=none&flow=xtls-rprx-vision&fp=edge&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ 🇰🇿 | @jojo_config | 000400
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=/vless/&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0#KZ 🇰🇿 | @jojo_config | E0FF46
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@38.107.234.57:8443?path=/vless/&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=3h-kazakhstan1.09vpn.com#KZ 🇰🇿 | @jojo_config | 670BC0
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@one.alpheratzz.org:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none#KZ 🇰🇿 | @jojo_config | 226726

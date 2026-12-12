@@ -7,9 +7,9 @@
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A=@108.181.121.170:443#ES 🇪🇸 | @jojo_config | 7485B8
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXU3lMNFhUd05zZHY@108.181.121.178:443#ES 🇪🇸 | @jojo_config | 8BAF64
-vless://06b21aa9-65fe-4896-b0b6-a72182e1ed8a@212.227.235.66:2053?fp=safari&pbk=vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU&security=reality&sid=385366c80310403d&sni=www.apple.com&type=tcp#ES 🇪🇸 | @jojo_config | 6768A6
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A@108.181.121.170:443#ES 🇪🇸 | @jojo_config | 7485B8
 vless://06b21aa9-65fe-4896-b0b6-a72182e1ed8a@212.227.235.66:2053?fp=chrome&path=%2F&pbk=vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU&security=reality&sid=385366c80310403d&sni=www.apple.com&type=tcp#ES 🇪🇸 | @jojo_config | AC11C5
-vless://54b7761a-113d-4f4c-8552-95cf3e314f15@195.216.168.101:9543?encryption=none&flow=xtls-rprx-vision&fp=&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&security=reality&sid=123abcdf&sni=storage.yandexcloud.net&type=tcp#ES 🇪🇸 | @jojo_config | B2593C
-vless://54b7761a-113d-4f4c-8552-95cf3e314f15@195.216.168.101:9543?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&host=storage.yandexcloud.net&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=123abcdf#ES 🇪🇸 | @jojo_config | EE87FF
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A@leviko-es0761.shopingggg.ir:443#ES 🇪🇸 | @jojo_config | 2690D6
+vless://06b21aa9-65fe-4896-b0b6-a72182e1ed8a@212.227.235.66:2053?alpn=h3&fp=firefox&pbk=vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU&security=reality&sid=385366c80310403d&sni=www.apple.com&type=tcp#ES 🇪🇸 | @jojo_config | DDB7EA
+vless://06b21aa9-65fe-4896-b0b6-a72182e1ed8a@212.227.235.66:2053?fp=chrome&pbk=vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU&security=reality&sid=385366c80310403d&sni=www.apple.com&type=tcp#ES 🇪🇸 | @jojo_config | 6768A6

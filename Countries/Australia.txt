@@ -7,5 +7,5 @@
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
+vless://f7fa5a16-1279-46ba-ac18-001b41884080@46.250.240.80:2053?fp=firefox&pbk=nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE&security=reality&sid=3611e663b53177f2&sni=www.cloudflare.com&type=tcp#AU 🇦🇺 | @jojo_config | 452DFB
 vless://f7fa5a16-1279-46ba-ac18-001b41884080@46.250.240.80:2053?fp=firefox&path=%2F&pbk=nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE&security=reality&sid=3611e663b53177f2&sni=www.cloudflare.com&type=tcp#AU 🇦🇺 | @jojo_config | 61BBC0
-vless://f7fa5a16-1279-46ba-ac18-001b41884080@46.250.240.80:2053?fp=safari&pbk=nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE&security=reality&sid=3611e663b53177f2&sni=www.cloudflare.com&type=tcp#AU 🇦🇺 | @jojo_config | 452DFB

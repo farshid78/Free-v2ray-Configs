@@ -3,78 +3,68 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — JAPAN (JP) — 71 configs
+# @jojo_config — JAPAN (JP) — 61 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.16.50:5555#JP 🇯🇵 | @jojo_config | F666C6
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.86:6666#JP 🇯🇵 | @jojo_config | 4C16E1
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.151:5555#JP 🇯🇵 | @jojo_config | 24274E
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.15.111:5555#JP 🇯🇵 | @jojo_config | 470CF8
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#JP 🇯🇵 | @jojo_config | 21926D
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#JP 🇯🇵 | @jojo_config | 7650AA
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.15:5555#JP 🇯🇵 | @jojo_config | 0A4EFE
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.198.176:5555#JP 🇯🇵 | @jojo_config | A6BF46
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.222.150:5555?#JP 🇯🇵 | @jojo_config | 409BAE
-vless://1666cdd5-b83f-4dfd-bc46-3af4325e5d87@23.175.24.80:443?flow=xtls-rprx-vision&fp=safari&host=www.apple.com&path=%2F&pbk=Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE&security=reality&sid=9c29d5bf24cadfba&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | 468985
-vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=safari&host=www.apple.com&path=%2F&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | 6633AA
-vless://f0c9d84f-f740-4652-9ebb-d9dcca00c69f@23.175.24.62:443?flow=xtls-rprx-vision&fp=safari&pbk=c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU&security=reality&sid=a63367d06006b716&sni=www.apple.com&type=raw#JP 🇯🇵 | @jojo_config | 1C659B
-vless://6860a77e-bade-46f9-a014-07a9d5403e1f@116.206.93.33:443?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI&security=reality&sid=9b395e284c122848&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | 85EB8C
-vless://a725456f-d38d-40f7-933b-eb477a25731e@23.175.24.78:443?flow=xtls-rprx-vision&fp=safari&host=www.apple.com&path=%2F&pbk=eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE&security=reality&sid=24a3286fe092a0c5&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | 0AE0FD
-vless://6860a77e-bade-46f9-a014-07a9d5403e1f@116.206.93.33:443?flow=xtls-rprx-vision&pbk=QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI&security=reality&sid=9b395e284c122848&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | A399D8
-vless://f0c9d84f-f740-4652-9ebb-d9dcca00c69f@23.175.24.62:443?flow=xtls-rprx-vision&fp=safari&host=www.apple.com&path=%2F&pbk=c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU&security=reality&sid=a63367d06006b716&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | DC8E90
-vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?flow=xtls-rprx-vision&fp=random&host=www.microsoft.com&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8&security=reality&sid=684c7531e599dec0&sni=www.microsoft.com&type=tcp#JP 🇯🇵 | @jojo_config | FFAB94
-vless://1666cdd5-b83f-4dfd-bc46-3af4325e5d87@23.175.24.80:443?encryption=none&flow=xtls-rprx-vision&pbk=Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE&security=reality&sid=9c29d5bf24cadfba&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | 321EC0
-vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?security=reality&type=tcp&sni=www.microsoft.com&fp=chrome&flow=xtls-rprx-vision&sid=684c7531e599dec0&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8#JP 🇯🇵 | @jojo_config | AA31A8
-vless://a725456f-d38d-40f7-933b-eb477a25731e@23.175.24.78:443?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE&security=reality&sid=24a3286fe092a0c5&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | 1764B5
-vless://a725456f-d38d-40f7-933b-eb477a25731e@23.175.24.78:443?flow=xtls-rprx-vision&pbk=eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE&security=reality&sid=24a3286fe092a0c5&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | 47BC84
-vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | 358E73
-vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&path=%2F%2CJP&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | CD5550
-vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8&security=reality&sid=684c7531e599dec0&sni=www.microsoft.com&type=tcp#JP 🇯🇵 | @jojo_config | 37E9D6
-vmess://eyJhZGQiOiIxNjEuMzMuMjAuMjU1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImUwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNSIsIm5hbWUiOiJKUCDwn4ev8J+HtSB8IEBqb2pvX2NvbmZpZyB8IEU0RTMxQiIsIm5ldCI6IndzIiwicGF0aCI6Ii9lMDg1NjUwOC1kNjkzLTQ1MGEtYTA5OS00NTUwOTFkYzRmMjUtdm0iLCJwb3J0Ijo4ODgwLCJwcyI6IkpQIPCfh6/wn4e1IHwgQGpvam9fY29uZmlnIHwgRTRFMzFCIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
-vless://1666cdd5-b83f-4dfd-bc46-3af4325e5d87@23.175.24.80:443?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE&security=reality&sid=9c29d5bf24cadfba&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | 314EC5
-vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | 8C2DB5
-vmess://eyJhZGQiOiIxNzIuMTExLjE0Ni42NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiIwNWI4Yzc4My03ZjU5LTQ3ZjktOTkyMy0wNmE0NjU2NzlmNmEiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MvIiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiJKUCDwn4ev8J+HtSB8IEBqb2pvX2NvbmZpZyB8IDdCNEVEOCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6ImF1dG8iLCJ2IjoiMiIsInZjbiI6IiJ9
-vmess://eyJ2IjpudWxsLCJwcyI6IkpQIPCfh6/wn4e1IHwgQGpvam9fY29uZmlnIHwgRjI2ODNFIiwiYWRkIjoiMTYxLjMzLjIwLjI1NSIsInBvcnQiOjg4ODAsImlkIjoiZTA4NTY1MDgtZDY5My00NTBhLWEwOTktNDU1MDkxZGM0ZjI1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOm51bGwsImhvc3QiOiIxNjEuMzMuMjAuMjU1IiwiYWxwbiI6bnVsbCwicGF0aCI6ImUwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNS12bSIsInRscyI6Im5vbmUiLCJzbmkiOm51bGwsImZwIjpudWxsLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAam9qb19jb25maWcgfCBGMjY4M0UifQ==
-vmess://eyJhZGQiOiIxNjEuMzMuMjAuMjU1IiwiYWlkIjowLCJob3N0IjoiMTYxLjMzLjIwLjI1NSIsImlkIjoiZTA4NTY1MDgtZDY5My00NTBhLWEwOTktNDU1MDkxZGM0ZjI1IiwibmFtZSI6IkpQIPCfh6/wn4e1IHwgQGpvam9fY29uZmlnIHwgQ0M4RkM3IiwibmV0Ijoid3MiLCJwYXRoIjoiL2UwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNS12bSIsInBvcnQiOjg4ODAsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAam9qb19jb25maWcgfCBDQzhGQzciLCJzY3kiOiJhdXRvIiwic25pIjoiMTYxLjMzLjIwLjI1NSIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
-vmess://eyJhZGQiOiIxNjEuMzMuMjAuMjU1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImUwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNSIsImluc2VjdXJlIjoiMCIsIm5hbWUiOiJKUCDwn4ev8J+HtSB8IEBqb2pvX2NvbmZpZyB8IDk4QTQ4OSIsIm5ldCI6IndzIiwicGF0aCI6ImUwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNS12bSIsInBjcyI6IiIsInBvcnQiOjg4ODAsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAam9qb19jb25maWcgfCA5OEE0ODkiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
-ss://YWVzLTEyOC1nY206QndscWg3R2NGQg@168.138.205.100:53758#JP 🇯🇵 | @jojo_config | 1A14DC
-vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAam9qb19jb25maWcgfCA1MEVCMzkiLCJhZGQiOiIxNzIuMTExLjE0Ni42NCIsInBvcnQiOjgwLCJpZCI6IjA1YjhjNzgzLTdmNTktNDdmOS05OTIzLTA2YTQ2NTY3OWY2YSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiJ6b29tLnVzIiwicGF0aCI6Ii92bWVzcy8iLCJ0bHMiOiJub25lIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIiwibmFtZSI6IkpQIPCfh6/wn4e1IHwgQGpvam9fY29uZmlnIHwgNTBFQjM5In0=
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.89:5555#JP 🇯🇵 | @jojo_config | BB3AD6
-vmess://eyJhZGQiOiIxNzIuMTExLjE0Ni42NCIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6IjE3Mi4xMTEuMTQ2LjY0IiwiaWQiOiIwNWI4Yzc4My03ZjU5LTQ3ZjktOTkyMy0wNmE0NjU2NzlmNmEiLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAam9qb19jb25maWcgfCAyM0MyNzUiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MvIiwicG9ydCI6ODAsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAam9qb19jb25maWcgfCAyM0MyNzUiLCJzY3kiOiJhdXRvIiwic25pIjpudWxsLCJ0bHMiOiJub25lIiwidHlwZSI6bnVsbCwidiI6bnVsbH0=
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.167:5555#JP 🇯🇵 | @jojo_config | B5851B
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.205:5555#JP 🇯🇵 | @jojo_config | 4AAAE2
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.190:5555#JP 🇯🇵 | @jojo_config | 2EC390
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.41:5555#JP 🇯🇵 | @jojo_config | 389011
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.83:5555#JP 🇯🇵 | @jojo_config | 87B79C
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.0:5555#JP 🇯🇵 | @jojo_config | 6A3E30
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.98:5555#JP 🇯🇵 | @jojo_config | EC4CA8
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.185:5555#JP 🇯🇵 | @jojo_config | EC5E49
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.84:5555#JP 🇯🇵 | @jojo_config | 180A2A
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.60:5555#JP 🇯🇵 | @jojo_config | B3A7A1
-vless://e7109e79-7211-445a-a8e5-8a2c914bee9c@46.250.250.149:2053?fp=ios&path=%2F&pbk=zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE&security=reality&sid=1ae3e2a180b2e0f8&sni=www.cloudflare.com&type=tcp#JP 🇯🇵 | @jojo_config | 3C1FC6
-vless://e7109e79-7211-445a-a8e5-8a2c914bee9c@46.250.250.149:2053?fp=firefox&pbk=zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE&security=reality&sid=1ae3e2a180b2e0f8&sni=www.cloudflare.com&type=tcp#JP 🇯🇵 | @jojo_config | E81F90
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.29.60:5555#JP 🇯🇵 | @jojo_config | C11BCA
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.9.21:5555#JP 🇯🇵 | @jojo_config | 99E83C
-vless://3ea00657-d287-4e4b-ba44-b109345c09ea@160.21.74.16:2087?flow=xtls-rprx-vision&fp=firefox&pbk=3BWvKdhOGM2tYjRGTbKEU4TtQrvig_Ur6Z_wPCEjyCk&security=reality&sid=147372bc4990246a&sni=gateway.icloud.com&type=tcp#JP 🇯🇵 | @jojo_config | A42E3E
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.54.15:5555#JP 🇯🇵 | @jojo_config | D025D6
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.230:5555#JP 🇯🇵 | @jojo_config | 715FDC
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.24.29:5555#JP 🇯🇵 | @jojo_config | AE8501
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.90:5555#JP 🇯🇵 | @jojo_config | 3BCB69
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.49.154:5555#JP 🇯🇵 | @jojo_config | CDF196
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.32.129:5555#JP 🇯🇵 | @jojo_config | 376B2F
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.190:5555#JP 🇯🇵 | @jojo_config | 2EC390
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.217:5555#JP 🇯🇵 | @jojo_config | 78F51C
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.0.168:5555#JP 🇯🇵 | @jojo_config | 1EF7F1
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.132.94:5555#JP 🇯🇵 | @jojo_config | 94E5C8
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.10.204:5555#JP 🇯🇵 | @jojo_config | DF6400
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.199.75:5555#JP 🇯🇵 | @jojo_config | A55DB8
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjYWM0MzQ3NmNiMTU0MmE0ODMwMjUwNDQ0MTI4Yjg2Mw@jp-telegram-khp25-viber-09773510813.premiumx.giize.com:1080#JP 🇯🇵 | @jojo_config | FFFE16
+vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAam9qb19jb25maWcgfCA5QjVDMzMiLCJhZGQiOiIxNjguMTEwLjYzLjI0NyIsInBvcnQiOiI4MDgxIiwiaWQiOiJjM2JkZTI5Ni04ZTQ0LTRiOGMtYTMyNS01NzdkNWIzY2M3YzgiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6IiIsInRscyI6IiIsInBhdGgiOiIvdmxlc3MifQ==
+vmess://eyJhZGQiOiIxNjguMTEwLjYzLjI0NyIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiYzNiZGUyOTYtOGU0NC00YjhjLWEzMjUtNTc3ZDViM2NjN2M4IiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZsZXNzIiwicG9ydCI6ODA4MSwicHMiOiJKUCDwn4ev8J+HtSB8IEBqb2pvX2NvbmZpZyB8IENFNjNDMSIsInNjeSI6ImF1dG8iLCJzZXJ2aWNlTmFtZSI6IiIsInNuaSI6IjE2OC4xMTAuNjMuMjQ3IiwidGxzIjoibm9uZSIsInYiOiIyIiwibmFtZSI6IkpQIPCfh6/wn4e1IHwgQGpvam9fY29uZmlnIHwgQ0U2M0MxIn0=
+vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?flow=xtls-rprx-vision&fp=firefox&path=%2F&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8&security=reality&sid=684c7531e599dec0&sni=www.microsoft.com&type=tcp#JP 🇯🇵 | @jojo_config | 37E9D6
+vless://6860a77e-bade-46f9-a014-07a9d5403e1f@116.206.93.33:443?flow=xtls-rprx-vision&fp=chrome&host=www.apple.com&path=%2F&pbk=QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI&security=reality&sid=9b395e284c122848&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | 40A9A4
+vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=safari&host=www.apple.com&path=%2F&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | 6633AA
+vless://f0c9d84f-f740-4652-9ebb-d9dcca00c69f@23.175.24.62:443?security=reality&encryption=none&pbk=c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU&host=www.apple.com&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a63367d06006b716#JP 🇯🇵 | @jojo_config | 4C8F8D
+vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | 358E73
+vless://6860a77e-bade-46f9-a014-07a9d5403e1f@116.206.93.33:443?flow=xtls-rprx-vision&fp=chrome&path=/&pbk=QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI&security=reality&sid=9b395e284c122848&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | 85EB8C
+vless://6860a77e-bade-46f9-a014-07a9d5403e1f@116.206.93.33:443?security=reality&encryption=none&pbk=QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI&headerType=&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=9b395e284c122848#JP 🇯🇵 | @jojo_config | A399D8
+vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&path=%2F%2CJP&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | CD5550
+vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | 8C2DB5
+vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?flow=xtls-rprx-vision&fp=random&host=www.microsoft.com&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8&security=reality&sid=684c7531e599dec0&sni=www.microsoft.com&type=tcp#JP 🇯🇵 | @jojo_config | FFAB94
+vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?security=reality&type=tcp&sni=www.microsoft.com&fp=chrome&flow=xtls-rprx-vision&sid=684c7531e599dec0&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8#JP 🇯🇵 | @jojo_config | AA31A8
+vless://f0c9d84f-f740-4652-9ebb-d9dcca00c69f@23.175.24.62:443?flow=xtls-rprx-vision&fp=safari&host=www.apple.com&path=%2F&pbk=c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU&security=reality&sid=a63367d06006b716&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | DC8E90
+vmess://eyJhZGQiOiIxNjguMTM4LjQzLjc1IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCJuZXQiOiJ3cyIsInBhdGgiOiIvY2N0djEzLm0zdTgiLCJwb3J0IjoiODAiLCJwcyI6IkpQIPCfh6/wn4e1IHwgQGpvam9fY29uZmlnIHwgNzRBNzE5Iiwic25pIjoiMTY4LjEzOC40My43NSIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vless://f0c9d84f-f740-4652-9ebb-d9dcca00c69f@23.175.24.62:443?flow=xtls-rprx-vision&fp=firefox&pbk=c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU&security=reality&sid=a63367d06006b716&sni=www.apple.com&type=tcp#JP 🇯🇵 | @jojo_config | 1C659B
+vmess://eyJhZGQiOiIxNjEuMzMuMjAuMjU1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImUwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNSIsImluc2VjdXJlIjoiMCIsIm5hbWUiOiJKUCDwn4ev8J+HtSB8IEBqb2pvX2NvbmZpZyB8IDk4QTQ4OSIsIm5ldCI6IndzIiwicGF0aCI6ImUwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNS12bSIsInBjcyI6IiIsInBvcnQiOjg4ODAsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAam9qb19jb25maWcgfCA5OEE0ODkiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
+vmess://eyJhZGQiOiIxNjguMTM4LjQzLjc1IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCJuZXQiOiJ3cyIsInBhdGgiOiIvY2N0djEzLm0zdTgiLCJwb3J0IjoiODAiLCJwcyI6IkpQIPCfh6/wn4e1IHwgQGpvam9fY29uZmlnIHwgNjlDRjBEIiwic25pIjoianAwMS5hMGEueHl6IiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAam9qb19jb25maWcgfCA3NUM3RUQiLCJhZGQiOiIxNjguMTM4LjQzLjc1IiwicG9ydCI6IjgwIiwiaWQiOiIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6IiIsInRscyI6IiIsImFscG4iOiIiLCJwYXRoIjoiL2NjdHYxMy5tM3U4IiwiaG9zdCI6Ik5vbmUifQ==
+vless://e7109e79-7211-445a-a8e5-8a2c914bee9c@46.250.250.149:2053?fp=safari&path=%2F&pbk=zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE&security=reality&sid=1ae3e2a180b2e0f8&sni=www.cloudflare.com&type=tcp#JP 🇯🇵 | @jojo_config | 3C1FC6
+vless://e7109e79-7211-445a-a8e5-8a2c914bee9c@46.250.250.149:2053?fp=chrome&pbk=zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE&security=reality&sid=1ae3e2a180b2e0f8&sni=www.cloudflare.com&type=tcp#JP 🇯🇵 | @jojo_config | E81F90
+vmess://eyJhZGQiOiIxNzIuMTExLjE0Ni42NCIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6IjE3Mi4xMTEuMTQ2LjY0IiwiaWQiOiIwNWI4Yzc4My03ZjU5LTQ3ZjktOTkyMy0wNmE0NjU2NzlmNmEiLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAam9qb19jb25maWcgfCAyM0MyNzUiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MvIiwicG9ydCI6ODAsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAam9qb19jb25maWcgfCAyM0MyNzUiLCJzY3kiOiJhdXRvIiwic25pIjpudWxsLCJ0bHMiOiJub25lIiwidHlwZSI6bnVsbCwidiI6bnVsbH0=
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.40.77:5555#JP 🇯🇵 | @jojo_config | 897FE2
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.176:5555#JP 🇯🇵 | @jojo_config | B58132
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.15.175:5555#JP 🇯🇵 | @jojo_config | 4FE7ED
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.170:5555#JP 🇯🇵 | @jojo_config | E6FE7D
+vmess://eyJhZGQiOiIxNzIuMTExLjE0Ni42NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoiem9vbS51cyIsImlkIjoiMDViOGM3ODMtN2Y1OS00N2Y5LTk5MjMtMDZhNDY1Njc5ZjZhIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzLyIsInBvcnQiOjgwLCJwcyI6IkpQIPCfh6/wn4e1IHwgQGpvam9fY29uZmlnIHwgNTBFQjM5Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJuYW1lIjoiSlAg8J+Hr/Cfh7UgfCBAam9qb19jb25maWcgfCA1MEVCMzkifQ==
+vless://7072eeba-94fd-4fb3-92f2-a4506dd84cd8@31.76.91.98:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=fuji.etherhub.cc&fp=chrome&pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg&sid=bd6f67b6b2152b45&type=tcp&headerType=none#JP 🇯🇵 | @jojo_config | 890048
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.245.25:5555#JP 🇯🇵 | @jojo_config | 1CD8CC
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.18.249:5555#JP 🇯🇵 | @jojo_config | 1F1F05
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.190:5555#JP 🇯🇵 | @jojo_config | 3BBBF0
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.41.139:5555#JP 🇯🇵 | @jojo_config | 2671D7
+vmess://eyJhZGQiOiIxNzIuMTExLjE0Ni42NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiIwNWI4Yzc4My03ZjU5LTQ3ZjktOTkyMy0wNmE0NjU2NzlmNmEiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MvIiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiJKUCDwn4ev8J+HtSB8IEBqb2pvX2NvbmZpZyB8IDdCNEVEOCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ==
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.253.213:5555#JP 🇯🇵 | @jojo_config | 355116
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.154:5555#JP 🇯🇵 | @jojo_config | 528814
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.173:5555#JP 🇯🇵 | @jojo_config | F554AD
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.98:5555#JP 🇯🇵 | @jojo_config | EC4CA8
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.27.11:5555#JP 🇯🇵 | @jojo_config | 41974C
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.2.13:5555#JP 🇯🇵 | @jojo_config | D68081
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.245.25:5555#JP 🇯🇵 | @jojo_config | 1CD8CC
-ss://YWVzLTEyOC1nY206QndscWg3R2NGQg==@jpa.123069.xyz:53758#JP 🇯🇵 | @jojo_config | 66A632
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.11.25:5555#JP 🇯🇵 | @jojo_config | 88BAA7
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.191:5555#JP 🇯🇵 | @jojo_config | E6EE98
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.30:5555#JP 🇯🇵 | @jojo_config | 2A8AB3
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.18.202:5555#JP 🇯🇵 | @jojo_config | D9A12C
-vmess://eyJhZGQiOiIxNjguMTM4LjQzLjc1IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCJuZXQiOiJ3cyIsInBhdGgiOiIvY2N0djEzLm0zdTgiLCJwb3J0IjoiODAiLCJwcyI6IkpQIPCfh6/wn4e1IHwgQGpvam9fY29uZmlnIHwgNzRBNzE5Iiwic25pIjoiMTY4LjEzOC40My43NSIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.223:5555#JP 🇯🇵 | @jojo_config | 51D70B
-vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAam9qb19jb25maWcgfCAxRTFDMTQiLCJhZGQiOiIxNjguMTM4LjQzLjc1IiwicG9ydCI6IjgwIiwiaWQiOiIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6IiIsInRscyI6IiIsImFscG4iOiIiLCJwYXRoIjoiL2NjdHYxMy5tM3U4IiwiaG9zdCI6ImpwMDEuYTBhLnh5eiJ9
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.40.243:5555#JP 🇯🇵 | @jojo_config | E6B419
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.129.80:5555#JP 🇯🇵 | @jojo_config | 12CA47
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmdWNrZnVja3hqcGdmdw@ipv4.ap-northeast-1.aws.proxy.moslb.com:8087#JP 🇯🇵 | @jojo_config | 893988
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.197.190:5555#JP 🇯🇵 | @jojo_config | 2E5748
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmdWNrZnVja3hqcGdmdw@54.64.16.147:8087#JP 🇯🇵 | @jojo_config | CAE100
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.189:5555#JP 🇯🇵 | @jojo_config | 98A01D
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.217:5555#JP 🇯🇵 | @jojo_config | 78F51C
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#JP 🇯🇵 | @jojo_config | 21926D
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#JP 🇯🇵 | @jojo_config | 7650AA
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.14:5555#JP 🇯🇵 | @jojo_config | CEDBEE
+ss://YWVzLTEyOC1nY206QndscWg3R2NGQg@jpa.123069.xyz:53758#JP 🇯🇵 | @jojo_config | 66A632
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.89:5555#JP 🇯🇵 | @jojo_config | BB3AD6
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.10:6666#JP 🇯🇵 | @jojo_config | 9FBC75
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.142:5555#JP 🇯🇵 | @jojo_config | 8D3961
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.19:5555#JP 🇯🇵 | @jojo_config | 5C8144
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.31.150:5555#JP 🇯🇵 | @jojo_config | DD482C

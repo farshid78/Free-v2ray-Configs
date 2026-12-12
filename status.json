@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-12T22:43:36Z",
+ "updated_at": "2026-12-12T22:43:56Z",
  "bot": {
   "online": false,
   "last_heartbeat": "2026-12-12T22:42:36Z",
-  "heartbeat_age_s": 64,
+  "heartbeat_age_s": 81,
   "pid": 2461,
   "host": "ip-10-0-142-245",
   "note": "stopped"
@@ -93,11 +93,11 @@
   "status": null
  },
  "leader": {
-  "owner": null,
-  "expires_at": 0,
+  "owner": "runnervm5g69j:2457",
+  "expires_at": 1797115616.7476563,
   "fencing": 1,
-  "since": "2026-12-12T22:31:35Z",
-  "host": "ip-10-0-142-245"
+  "since": "2026-12-12T22:43:56Z",
+  "host": "runnervm5g69j"
  },
  "chain": {
   "generation": 0,

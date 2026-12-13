@@ -4,7 +4,7 @@
  "bot": {
   "online": false,
   "last_heartbeat": "2026-12-13T14:48:54Z",
-  "heartbeat_age_s": 4,
+  "heartbeat_age_s": 7,
   "pid": 2443,
   "host": "ip-10-0-134-224",
   "note": "stopped"

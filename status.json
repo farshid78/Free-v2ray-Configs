@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2026-12-13T12:29:43Z",
+ "updated_at": "2026-12-13T12:30:43Z",
  "bot": {
   "online": true,
-  "last_heartbeat": "2026-12-13T12:29:43Z",
+  "last_heartbeat": "2026-12-13T12:30:43Z",
   "heartbeat_age_s": 0,
   "pid": 2443,
   "host": "ip-10-0-133-21",
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "ip-10-0-133-21:2443",
-  "expires_at": 1797165104.5679202,
+  "expires_at": 1797165164.5968003,
   "fencing": 1,
   "since": "2026-12-13T12:20:42Z",
   "host": "ip-10-0-133-21"

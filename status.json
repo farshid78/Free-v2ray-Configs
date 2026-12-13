@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-13T06:23:38Z",
+ "updated_at": "2026-12-13T06:23:52Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-13T06:23:38Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 29,
   "pid": 2426,
   "host": "ip-10-0-142-19",
   "note": "run_minutes=12.0"
@@ -56,9 +56,9 @@
   "invalid": 1,
   "new": 1114,
   "duplicate": 7805,
-  "sent": 20,
+  "sent": 40,
   "send_failed": 1,
-  "queued": 1094
+  "queued": 1074
  },
  "workflows": {
   "test": {
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "ip-10-0-142-19:2426",
-  "expires_at": 1797143138.579805,
+  "expires_at": 1797143198.5899417,
   "fencing": 1,
   "since": "2026-12-13T06:21:37Z",
   "host": "ip-10-0-142-19"

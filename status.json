@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-13T03:07:52Z",
+ "updated_at": "2026-12-13T03:07:54Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-13T03:07:52Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 29,
   "pid": 2342,
   "host": "runnervm5g69j",
   "note": "run_minutes=12.0"
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "runnervm5g69j:2342",
-  "expires_at": 1797131394.2715926,
+  "expires_at": 1797131454.3080904,
   "fencing": 1,
   "since": "2026-12-13T03:03:51Z",
   "host": "runnervm5g69j"

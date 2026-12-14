@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-14T20:26:08Z",
+ "updated_at": "2026-12-14T20:27:07Z",
  "bot": {
   "online": true,
-  "last_heartbeat": "2026-12-14T20:26:07Z",
-  "heartbeat_age_s": 29,
+  "last_heartbeat": "2026-12-14T20:27:07Z",
+  "heartbeat_age_s": 0,
   "pid": 2449,
   "host": "ip-10-0-132-98",
   "note": "run_minutes=12.0"
@@ -25,9 +25,9 @@
   "invalid": 1,
   "new": 711,
   "duplicate": 7687,
-  "sent": 70,
+  "sent": 100,
   "send_failed": 1,
-  "queued": 641
+  "queued": 611
  },
  "workflows": {
   "test": {

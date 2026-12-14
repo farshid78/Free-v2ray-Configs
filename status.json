@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-14T20:26:07Z",
+ "updated_at": "2026-12-14T20:26:08Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-14T20:26:07Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 29,
   "pid": 2449,
   "host": "ip-10-0-132-98",
   "note": "run_minutes=12.0"
@@ -63,7 +63,7 @@
  },
  "leader": {
   "owner": "ip-10-0-132-98:2449",
-  "expires_at": 1797280088.5537007,
+  "expires_at": 1797280148.5838017,
   "fencing": 1,
   "since": "2026-12-14T20:20:06Z",
   "host": "ip-10-0-132-98"

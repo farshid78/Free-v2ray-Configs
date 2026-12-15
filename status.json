@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-15T01:32:14Z",
+ "updated_at": "2026-12-15T01:32:23Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-15T01:32:07Z",
-  "heartbeat_age_s": 7,
+  "heartbeat_age_s": 29,
   "pid": 2438,
   "host": "ip-10-0-141-242",
   "note": "run_minutes=12.0"
@@ -56,9 +56,9 @@
   "invalid": 1,
   "new": 1004,
   "duplicate": 7738,
-  "sent": 20,
+  "sent": 40,
   "send_failed": 1,
-  "queued": 1062
+  "queued": 1042
  },
  "workflows": {
   "test": {
@@ -74,9 +74,9 @@
    "error": ""
   },
   "aggregate": {
-   "last_run_at": "2026-12-15T01:32:14Z",
+   "last_run_at": "2026-12-09T14:27:40Z",
    "last_ok": true,
-   "duration_s": 562.1,
+   "duration_s": 537.7,
    "error": ""
   }
  },
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "ip-10-0-141-242:2438",
-  "expires_at": 1797298448.558382,
+  "expires_at": 1797298508.588548,
   "fencing": 1,
   "since": "2026-12-15T01:30:06Z",
   "host": "ip-10-0-141-242"
@@ -105,6 +105,23 @@
   "age_s": null
  },
  "history": [
+  {
+   "at": "2026-12-05T23:32:33Z",
+   "workflow": "aggregate",
+   "ok": true,
+   "duration_s": 545.6,
+   "error": "",
+   "counts": {
+    "collected": 17750,
+    "duplicate": 7809,
+    "invalid": 1,
+    "verified": 1354,
+    "queued": 0,
+    "sent": 0,
+    "send_failed": 0,
+    "new": 1354
+   }
+  },
   {
    "at": "2026-12-06T02:59:03Z",
    "workflow": "aggregate",
@@ -426,23 +443,6 @@
     "sent": 0,
     "send_failed": 0,
     "new": 1150
-   }
-  },
-  {
-   "at": "2026-12-15T01:32:14Z",
-   "workflow": "aggregate",
-   "ok": true,
-   "duration_s": 562.1,
-   "error": "",
-   "counts": {
-    "collected": 18067,
-    "duplicate": 7738,
-    "invalid": 1,
-    "verified": 1004,
-    "queued": 0,
-    "sent": 0,
-    "send_failed": 0,
-    "new": 1004
    }
   }
  ]

@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2026-12-15T06:27:11Z",
+ "updated_at": "2026-12-15T06:27:13Z",
  "bot": {
-  "online": true,
+  "online": false,
   "last_heartbeat": "2026-12-15T06:27:11Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 2,
   "pid": 2365,
   "host": "ip-10-0-130-100",
-  "note": "run_minutes=12.0"
+  "note": "stopped"
  },
  "cycle": {
   "id": "runnervm5g69j:2532",
@@ -62,8 +62,8 @@
   "status": null
  },
  "leader": {
-  "owner": "ip-10-0-130-100:2365",
-  "expires_at": 1797316153.5905726,
+  "owner": null,
+  "expires_at": 0,
   "fencing": 1,
   "since": "2026-12-15T06:15:11Z",
   "host": "ip-10-0-130-100"

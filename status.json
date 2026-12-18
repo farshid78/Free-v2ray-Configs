@@ -1,54 +1,23 @@
 {
  "schema": 1,
- "updated_at": "2026-12-18T16:05:05Z",
+ "updated_at": "2026-12-18T16:05:24Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-18T16:05:05Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 19,
   "pid": 2209,
   "host": "runnervm5g69j",
   "note": "run_minutes=12.0"
  },
  "cycle": {
-  "id": "ip-10-0-140-103:2398",
+  "id": "runnervmee2he:2443",
   "workflow": "aggregate",
-  "started_at": "2026-12-18T15:15:42Z",
-  "finished_at": "2026-12-18T15:27:18Z",
-  "ok": true,
-  "duration_s": 696.7,
-  "error": "",
-  "stages": {
-   "collection": {
-    "status": "ok",
-    "at": "2026-12-18T15:27:18Z",
-    "detail": "",
-    "duration_s": null
-   },
-   "cascade": {
-    "status": "ok",
-    "at": "2026-12-18T15:27:18Z",
-    "detail": "",
-    "duration_s": null
-   },
-   "google": {
-    "status": "ok",
-    "at": "2026-12-18T15:27:18Z",
-    "detail": "",
-    "duration_s": null
-   },
-   "validation": {
-    "status": "ok",
-    "at": "2026-12-18T15:27:18Z",
-    "detail": "",
-    "duration_s": null
-   },
-   "publish": {
-    "status": "ok",
-    "at": "2026-12-18T15:27:18Z",
-    "detail": "",
-    "duration_s": null
-   }
-  }
+  "started_at": "2026-12-18T16:05:24Z",
+  "finished_at": null,
+  "ok": null,
+  "duration_s": null,
+  "error": null,
+  "stages": {}
  },
  "counts": {
   "collected": 20833,
@@ -81,9 +50,9 @@
   }
  },
  "lock": {
-  "owner": "ip-10-0-140-103:2398",
+  "owner": "runnervmee2he:2443",
   "workflow": "aggregate",
-  "expires_at": 1797609342.6176708,
+  "expires_at": 1797612324.2240334,
   "chain_id": null,
   "generation": 0,
   "fencing_token": 0,

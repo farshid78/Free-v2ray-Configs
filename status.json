@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2026-12-19T10:28:51Z",
+ "updated_at": "2026-12-19T10:29:51Z",
  "bot": {
-  "online": true,
+  "online": false,
   "last_heartbeat": "2026-12-19T10:28:51Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 60,
   "pid": 2365,
   "host": "ip-10-0-133-146",
-  "note": "run_minutes=12.0"
+  "note": "stopped"
  },
  "cycle": {
   "id": "runnervmee2he:2353",
@@ -56,9 +56,9 @@
   "invalid": 1,
   "new": 2236,
   "duplicate": 9606,
-  "sent": 160,
+  "sent": 175,
   "send_failed": 1,
-  "queued": 2010
+  "queued": 1995
  },
  "workflows": {
   "test": {
@@ -93,8 +93,8 @@
   "status": null
  },
  "leader": {
-  "owner": "ip-10-0-133-146:2365",
-  "expires_at": 1797676253.022144,
+  "owner": null,
+  "expires_at": 0,
   "fencing": 1,
   "since": "2026-12-19T10:17:50Z",
   "host": "ip-10-0-133-146"

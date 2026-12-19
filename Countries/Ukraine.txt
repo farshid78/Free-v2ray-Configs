@@ -1,0 +1,11 @@
+#profile-title: @jojo_config — UKRAINE (UA)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/jojo_config
+#profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
+# @jojo_config — UKRAINE (UA) — 2 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@143.244.46.241:19999#UA 🇺🇦 | @jojo_config | 60F3CD
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.94.237.7:52014?flow=xtls-rprx-vision&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&host=&fp=chrome&headerType=none&sni=cloudflare.com&type=tcp&security=reality#UA 🇺🇦 | @jojo_config | F47751

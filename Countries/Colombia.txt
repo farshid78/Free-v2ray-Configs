@@ -1,0 +1,10 @@
+#profile-title: @jojo_config — COLOMBIA (CO)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/jojo_config
+#profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
+# @jojo_config — COLOMBIA (CO) — 1 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vmess://eyJ2IjpudWxsLCJwcyI6IkNPIPCfh6jwn4e0IHwgQGpvam9fY29uZmlnIHwgODgzMDYzIiwiYWRkIjoiNzguMTA1LjExNC4xNSIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsLCJuYW1lIjoiQ08g8J+HqPCfh7QgfCBAam9qb19jb25maWcgfCA4ODMwNjMifQ==

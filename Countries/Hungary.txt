@@ -3,8 +3,9 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — HUNGARY (HU) — 1 configs
+# @jojo_config — HUNGARY (HU) — 2 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@13.143.191.29:443?mode=auto&path=/hu1&security=reality&encryption=none&pbk=msDTRAK9QO184QF4acSlPhN3Zve00pbblTiPpQh7eXg&host=hu1.source-open.cc&fp=chrome&type=xhttp&sni=hu1.source-open.cc#HU 🇭🇺 | @jojo_config | FFBD65
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.35.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#HU 🇭🇺 | @jojo_config | DD7EF1
+vmess://eyJ2IjpudWxsLCJwcyI6IkhVIPCfh63wn4e6IHwgQGpvam9fY29uZmlnIHwgOEI2MkM4IiwiYWRkIjoiMjEyLjExLjI5LjM1IiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOiIiLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGwsIm5hbWUiOiJIVSDwn4et8J+HuiB8IEBqb2pvX2NvbmZpZyB8IDhCNjJDOCJ9

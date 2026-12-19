@@ -1,0 +1,15 @@
+#profile-title: @jojo_config — MOLDOVA (MD)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/jojo_config
+#profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
+# @jojo_config — MOLDOVA (MD) — 6 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.196.73:19999#MD 🇲🇩 | @jojo_config | 34979C
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.196.82:19999#MD 🇲🇩 | @jojo_config | 1DD9D7
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.196.71:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#MD 🇲🇩 | @jojo_config | 81B1AB
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.196.80:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#MD 🇲🇩 | @jojo_config | D790E1
+vmess://eyJ2IjpudWxsLCJwcyI6Ik1EIPCfh7Lwn4epIHwgQGpvam9fY29uZmlnIHwgMzMwMjREIiwiYWRkIjoiMTU4LjE3My4xOTYuNzIiLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6IiIsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbCwibmFtZSI6Ik1EIPCfh7Lwn4epIHwgQGpvam9fY29uZmlnIHwgMzMwMjREIn0=
+vmess://eyJ2IjpudWxsLCJwcyI6Ik1EIPCfh7Lwn4epIHwgQGpvam9fY29uZmlnIHwgOUM3QzVDIiwiYWRkIjoiMTU4LjE3My4xOTYuNzIiLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsLCJuYW1lIjoiTUQg8J+HsvCfh6kgfCBAam9qb19jb25maWcgfCA5QzdDNUMifQ==

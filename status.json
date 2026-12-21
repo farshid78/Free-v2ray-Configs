@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-21T07:51:24Z",
+ "updated_at": "2026-12-21T07:51:48Z",
  "bot": {
   "online": false,
   "last_heartbeat": "2026-12-21T07:50:25Z",
-  "heartbeat_age_s": 64,
+  "heartbeat_age_s": 83,
   "pid": 2276,
   "host": "runnervmee2he",
   "note": "stopped"
@@ -93,10 +93,10 @@
   "status": null
  },
  "leader": {
-  "owner": null,
-  "expires_at": 0,
+  "owner": "runnervmee2he:2184",
+  "expires_at": 1797839688.490706,
   "fencing": 1,
-  "since": "2026-12-21T07:39:24Z",
+  "since": "2026-12-21T07:51:48Z",
   "host": "runnervmee2he"
  },
  "chain": {

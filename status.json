@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2026-12-22T17:19:05Z",
+ "updated_at": "2026-12-22T17:19:06Z",
  "bot": {
-  "online": false,
-  "last_heartbeat": "2026-12-22T17:17:37Z",
-  "heartbeat_age_s": 88,
-  "pid": 2368,
-  "host": "ip-10-0-129-41",
-  "note": "stopped"
+  "online": true,
+  "last_heartbeat": "2026-12-22T17:19:06Z",
+  "heartbeat_age_s": 0,
+  "pid": 2671,
+  "host": "runnervmee2he",
+  "note": "run_minutes=12.0"
  },
  "cycle": {
   "id": "runnervmee2he:2234",

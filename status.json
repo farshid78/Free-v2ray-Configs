@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2026-12-22T19:11:04Z",
+ "updated_at": "2026-12-22T19:11:06Z",
  "bot": {
-  "online": true,
+  "online": false,
   "last_heartbeat": "2026-12-22T19:11:04Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 2,
   "pid": 2372,
   "host": "ip-10-0-141-20",
-  "note": "run_minutes=12.0"
+  "note": "stopped"
  },
  "cycle": {
   "id": "runnervmee2he:2285",
@@ -62,8 +62,8 @@
   "status": null
  },
  "leader": {
-  "owner": "ip-10-0-141-20:2372",
-  "expires_at": 1797966785.7612162,
+  "owner": null,
+  "expires_at": 0,
   "fencing": 1,
   "since": "2026-12-22T18:59:03Z",
   "host": "ip-10-0-141-20"

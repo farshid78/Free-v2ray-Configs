@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-23T23:40:50Z",
+ "updated_at": "2026-12-23T23:40:52Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-23T23:40:50Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 29,
   "pid": 2394,
   "host": "ip-10-0-137-193",
   "note": "run_minutes=12.0"
@@ -63,7 +63,7 @@
  },
  "leader": {
   "owner": "ip-10-0-137-193:2394",
-  "expires_at": 1798069372.357697,
+  "expires_at": 1798069432.5273597,
   "fencing": 1,
   "since": "2026-12-23T23:30:49Z",
   "host": "ip-10-0-137-193"

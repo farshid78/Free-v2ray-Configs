@@ -4,7 +4,7 @@
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-23T17:57:58Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 29,
   "pid": 2380,
   "host": "ip-10-0-136-52",
   "note": "run_minutes=12.0"
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "ip-10-0-136-52:2380",
-  "expires_at": 1798048798.8368003,
+  "expires_at": 1798048858.8530738,
   "fencing": 1,
   "since": "2026-12-23T17:53:57Z",
   "host": "ip-10-0-136-52"

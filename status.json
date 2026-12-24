@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-24T06:11:21Z",
+ "updated_at": "2026-12-24T06:12:19Z",
  "bot": {
   "online": true,
-  "last_heartbeat": "2026-12-24T06:11:21Z",
-  "heartbeat_age_s": 27,
+  "last_heartbeat": "2026-12-24T06:12:19Z",
+  "heartbeat_age_s": 0,
   "pid": 2335,
   "host": "runnervmee2he",
   "note": "run_minutes=12.0"
@@ -56,9 +56,9 @@
   "invalid": 1,
   "new": 3984,
   "duplicate": 11833,
-  "sent": 206,
+  "sent": 20,
   "send_failed": 1,
-  "queued": 3778
+  "queued": 3964
  },
  "workflows": {
   "test": {

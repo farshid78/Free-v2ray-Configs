@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2026-12-24T04:43:25Z",
+ "updated_at": "2026-12-24T04:43:28Z",
  "bot": {
-  "online": true,
+  "online": false,
   "last_heartbeat": "2026-12-24T04:43:25Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 3,
   "pid": 2204,
   "host": "runnervmee2he",
-  "note": "run_minutes=12.0"
+  "note": "stopped"
  },
  "cycle": {
   "id": "runnervmee2he:2430",
@@ -62,8 +62,8 @@
   "status": null
  },
  "leader": {
-  "owner": "runnervmee2he:2204",
-  "expires_at": 1798087528.2794795,
+  "owner": null,
+  "expires_at": 0,
   "fencing": 1,
   "since": "2026-12-24T04:31:24Z",
   "host": "runnervmee2he"

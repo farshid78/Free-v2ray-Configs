@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-24T19:04:09Z",
+ "updated_at": "2026-12-24T19:04:27Z",
  "bot": {
   "online": true,
-  "last_heartbeat": "2026-12-24T19:03:27Z",
-  "heartbeat_age_s": 42,
+  "last_heartbeat": "2026-12-24T19:04:27Z",
+  "heartbeat_age_s": 0,
   "pid": 2202,
   "host": "runnervmee2he",
   "note": "run_minutes=12.0"
@@ -74,9 +74,9 @@
    "error": ""
   },
   "aggregate": {
-   "last_run_at": "2026-12-24T19:04:09Z",
+   "last_run_at": "2026-12-23T22:15:24Z",
    "last_ok": true,
-   "duration_s": 951.5,
+   "duration_s": 956.7,
    "error": ""
   }
  },
@@ -105,6 +105,23 @@
   "age_s": null
  },
  "history": [
+  {
+   "at": "2026-12-06T02:59:03Z",
+   "workflow": "aggregate",
+   "ok": true,
+   "duration_s": 537.2,
+   "error": "",
+   "counts": {
+    "collected": 17794,
+    "duplicate": 7836,
+    "invalid": 1,
+    "verified": 1424,
+    "queued": 0,
+    "sent": 0,
+    "send_failed": 0,
+    "new": 1424
+   }
+  },
   {
    "at": "2026-12-06T04:14:21Z",
    "workflow": "aggregate",
@@ -426,23 +443,6 @@
     "sent": 0,
     "send_failed": 0,
     "new": 3876
-   }
-  },
-  {
-   "at": "2026-12-24T19:04:09Z",
-   "workflow": "aggregate",
-   "ok": true,
-   "duration_s": 951.5,
-   "error": "",
-   "counts": {
-    "collected": 22676,
-    "duplicate": 10090,
-    "invalid": 1,
-    "verified": 3728,
-    "queued": 0,
-    "sent": 0,
-    "send_failed": 0,
-    "new": 3728
    }
   }
  ]

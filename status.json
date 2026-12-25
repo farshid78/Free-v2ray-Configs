@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-25T15:03:47Z",
+ "updated_at": "2026-12-25T15:03:45Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-25T15:03:43Z",
-  "heartbeat_age_s": 5,
+  "heartbeat_age_s": 29,
   "pid": 2368,
   "host": "ip-10-0-143-6",
   "note": "run_minutes=12.0"
@@ -74,9 +74,9 @@
    "error": ""
   },
   "aggregate": {
-   "last_run_at": "2026-12-25T15:03:47Z",
+   "last_run_at": "2026-12-23T22:15:24Z",
    "last_ok": true,
-   "duration_s": 930.0,
+   "duration_s": 956.7,
    "error": ""
   }
  },
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "ip-10-0-143-6:2368",
-  "expires_at": 1798211145.5709999,
+  "expires_at": 1798211205.5995383,
   "fencing": 1,
   "since": "2026-12-25T14:55:42Z",
   "host": "ip-10-0-143-6"
@@ -105,6 +105,23 @@
   "age_s": null
  },
  "history": [
+  {
+   "at": "2026-12-06T02:59:03Z",
+   "workflow": "aggregate",
+   "ok": true,
+   "duration_s": 537.2,
+   "error": "",
+   "counts": {
+    "collected": 17794,
+    "duplicate": 7836,
+    "invalid": 1,
+    "verified": 1424,
+    "queued": 0,
+    "sent": 0,
+    "send_failed": 0,
+    "new": 1424
+   }
+  },
   {
    "at": "2026-12-06T04:14:21Z",
    "workflow": "aggregate",
@@ -426,23 +443,6 @@
     "sent": 0,
     "send_failed": 0,
     "new": 3876
-   }
-  },
-  {
-   "at": "2026-12-25T15:03:47Z",
-   "workflow": "aggregate",
-   "ok": true,
-   "duration_s": 930.0,
-   "error": "",
-   "counts": {
-    "collected": 22483,
-    "duplicate": 9706,
-    "invalid": 1,
-    "verified": 3965,
-    "queued": 0,
-    "sent": 0,
-    "send_failed": 0,
-    "new": 3965
    }
   }
  ]

@@ -1,0 +1,12 @@
+#profile-title: @jojo_config — CZECHIA (CZ)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/jojo_config
+#profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
+# @jojo_config — CZECHIA (CZ) — 3 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.16.130:19999#CZ 🇨🇿 | @jojo_config | 4F829D
+vmess://eyJhZGQiOiI5MS4xNDYuMTI0LjgiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOm51bGwsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IkNaIPCfh6jwn4e/IHwgQGpvam9fY29uZmlnIHwgNDNFRUMwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IkNaIPCfh6jwn4e/IHwgQGpvam9fY29uZmlnIHwgNDNFRUMwIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0=
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@91.146.124.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#CZ 🇨🇿 | @jojo_config | 9178E7

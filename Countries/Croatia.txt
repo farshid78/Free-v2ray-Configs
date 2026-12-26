@@ -3,13 +3,14 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — CROATIA (HR) — 6 configs
+# @jojo_config — CROATIA (HR) — 7 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=cloud-3ijg.sagereef.org&type=grpc#HR 🇭🇷 | @jojo_config | E87FFC
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=pages-q2dd.sagereef.org&type=grpc#HR 🇭🇷 | @jojo_config | B37B61
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#HR 🇭🇷 | @jojo_config | 8117EB
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?sni=pages-q2dd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#HR 🇭🇷 | @jojo_config | BAA37B
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc#HR 🇭🇷 | @jojo_config | 0BFD96
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?sni=shop-2pbd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#HR 🇭🇷 | @jojo_config | C320D6
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.47.142.9:19999#HR 🇭🇷 | @jojo_config | 863D1E
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.47.142.18:19999#HR 🇭🇷 | @jojo_config | FEE7AD
+vmess://eyJ2IjoiMiIsInBzIjoiSFIg8J+HrfCfh7cgfCBAam9qb19jb25maWcgfCA5RTc0NTIiLCJhZGQiOiI4Mi40Ny4xNDIuOCIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
+vmess://eyJ2IjoiMiIsInBzIjoiSFIg8J+HrfCfh7cgfCBAam9qb19jb25maWcgfCA3MzlEMjUiLCJhZGQiOiI4Mi40Ny4xNDIuMTciLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#HR 🇭🇷 | @jojo_config | 093235
+vmess://eyJ2IjoiMiIsInBzIjoiSFIg8J+HrfCfh7cgfCBAam9qb19jb25maWcgfCAyMjlBMUEiLCJhZGQiOiI4Mi40Ny4xNDIuNiIsInBvcnQiOiIxMTM3MSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#HR 🇭🇷 | @jojo_config | E41D44

@@ -1,0 +1,11 @@
+#profile-title: @jojo_config — BELARUS (BY)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/jojo_config
+#profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
+# @jojo_config — BELARUS (BY) — 2 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?mode=auto&security=&encryption=none&type=xhttp#BY 🇧🇾 | @jojo_config | 762E04
+vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?security=reality&encryption=none&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi1.s812331.shop&sid=e5853a24e1dcb789#BY 🇧🇾 | @jojo_config | AE7D79

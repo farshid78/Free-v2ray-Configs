@@ -1,0 +1,20 @@
+#profile-title: @jojo_config — ISRAEL (IL)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/jojo_config
+#profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
+# @jojo_config — ISRAEL (IL) — 11 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.176.255.18:19999#IL 🇮🇱 | @jojo_config | 27335F
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.176.255.9:19999#IL 🇮🇱 | @jojo_config | 89BD52
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@leviko-il7549.shopingggg.ir:19999#IL 🇮🇱 | @jojo_config | B4AFFF
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.150.248.97:19999#IL 🇮🇱 | @jojo_config | E4E584
+vmess://eyJ2IjoiMiIsInBzIjoiSUwg8J+HrvCfh7EgfCBAam9qb19jb25maWcgfCAyMTk0MTQiLCJhZGQiOiI3OS4xNzYuMjU1LjE1IiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.176.255.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#IL 🇮🇱 | @jojo_config | 0C2009
+vmess://eyJ2IjoiMiIsInBzIjoiSUwg8J+HrvCfh7EgfCBAam9qb19jb25maWcgfCA4MkE0NzAiLCJhZGQiOiI3OS4xNzYuMjU1LjYiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@109.66.98.46:443?mode=gun&security=reality&encryption=none&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&type=grpc&serviceName=5b79e8a94241&sni=15b171g.nl7.h1clayd.click&sid=50a749f0eccb628c#IL 🇮🇱 | @jojo_config | 94C144
+vmess://eyJhZGQiOiIxNjkuMTUwLjI0OC45NyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6MTI3MCwicHMiOiJJTCDwn4eu8J+HsSB8IEBqb2pvX2NvbmZpZyB8IDIwODVCNyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIiLCJuYW1lIjoiSUwg8J+HrvCfh7EgfCBAam9qb19jb25maWcgfCAyMDg1QjcifQ==
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@109.66.98.241:443?encryption=none&security=reality&sni=b555a3t.de17.dunmore.icu&fp=chrome&pbk=IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA&sid=d27691e9594ce748&type=tcp&headerType=none#IL 🇮🇱 | @jojo_config | D85699
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@15b171g.nl7.h1clayd.click:443?mode=gun&security=reality&encryption=none&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&type=grpc&serviceName=5b79e8a94241&sni=15b171g.nl7.h1clayd.click&sid=50a749f0eccb628c#IL 🇮🇱 | @jojo_config | D3FD69

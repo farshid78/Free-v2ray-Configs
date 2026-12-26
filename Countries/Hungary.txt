@@ -3,8 +3,12 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — HUNGARY (HU) — 1 configs
+# @jojo_config — HUNGARY (HU) — 5 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@13.143.191.29:443?mode=auto&path=/hu1&security=reality&encryption=none&pbk=msDTRAK9QO184QF4acSlPhN3Zve00pbblTiPpQh7eXg&host=hu1.source-open.cc&fp=chrome&type=xhttp&sni=hu1.source-open.cc#HU 🇭🇺 | @jojo_config | FFBD65
+vmess://eyJ2IjoiMiIsInBzIjoiSFUg8J+HrfCfh7ogfCBAam9qb19jb25maWcgfCAwMjBEQUIiLCJhZGQiOiI4Ny4yMjkuMzUuOCIsInBvcnQiOjEyNzAsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJhbHBuIjoiIiwiZnAiOiIiLCJuYW1lIjoiSFUg8J+HrfCfh7ogfCBAam9qb19jb25maWcgfCAwMjBEQUIifQ==
+vmess://eyJ2IjoiMiIsInBzIjoiSFUg8J+HrfCfh7ogfCBAam9qb19jb25maWcgfCA5RjE1QzgiLCJhZGQiOiI4Ny4yMjkuMzUuMTciLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.35.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#HU 🇭🇺 | @jojo_config | DD7EF1
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.35.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#HU 🇭🇺 | @jojo_config | 0F3AD2
+vmess://eyJhZGQiOiIyMTIuMTEuMjkuMzUiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJIVSDwn4et8J+HuiB8IEBqb2pvX2NvbmZpZyB8IDhCNjJDOCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTI3MCwicHMiOiJIVSDwn4et8J+HuiB8IEBqb2pvX2NvbmZpZyB8IDhCNjJDOCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9

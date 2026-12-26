@@ -1,0 +1,10 @@
+#profile-title: @jojo_config — KUWAIT (KW)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/jojo_config
+#profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
+# @jojo_config — KUWAIT (KW) — 1 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vless://4510982e-27aa-42ec-b7b8-22e6b7d345ca@kwkwkwkw.captain-na.com:29083?security=reality&encryption=none&pbk=TrnSMg47FIMQKQ7AVaOVePKY6ATRIpcwilqO91Z9kmU&host=www.google.com&headerType=http&fp=chrome&spx=/&type=tcp&sni=www.google.com&sid=e38d74e1#KW 🇰🇼 | @jojo_config | EAF110

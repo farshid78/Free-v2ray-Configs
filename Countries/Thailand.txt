@@ -1,0 +1,11 @@
+#profile-title: @jojo_config — THAILAND (TH)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/jojo_config
+#profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
+# @jojo_config — THAILAND (TH) — 2 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vmess://eyJ2IjoiMiIsInBzIjoiVEgg8J+HufCfh60gfCBAam9qb19jb25maWcgfCA5OTFDMDciLCJhZGQiOiI4LjIxMy4xOTUuMzgiLCJwb3J0IjoiMzE2NzQiLCJpZCI6IjU5Y2I0NTQ3LTkwZGYtNGE0Mi04MGE5LWY2MTBkMTViMDMyMyIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoiIiwidGxzIjoiIiwicGF0aCI6Ii8xMTEifQ==
+vless://64f1b1f0-6544-41c0-9ebf-c57997383b63@119.59.98.52:443?fp=firefox&pbk=bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A&security=reality&sid=a6d88500078b6e0e&sni=www.cloudflare.com&type=tcp#TH 🇹🇭 | @jojo_config | 827305

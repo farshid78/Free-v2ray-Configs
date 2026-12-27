@@ -4,7 +4,7 @@
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-27T14:34:46Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 29,
   "pid": 2717,
   "host": "runnervmee2he",
   "note": "run_minutes=12.0"
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "runnervmee2he:2717",
-  "expires_at": 1798382206.9187343,
+  "expires_at": 1798382266.9321322,
   "fencing": 1,
   "since": "2026-12-27T14:30:45Z",
   "host": "runnervmee2he"

@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-27T13:21:14Z",
+ "updated_at": "2026-12-27T13:21:53Z",
  "bot": {
   "online": true,
-  "last_heartbeat": "2026-12-27T13:20:53Z",
-  "heartbeat_age_s": 21,
+  "last_heartbeat": "2026-12-27T13:21:53Z",
+  "heartbeat_age_s": 0,
   "pid": 2375,
   "host": "ip-10-0-141-130",
   "note": "run_minutes=12.0"
@@ -63,7 +63,7 @@
  },
  "leader": {
   "owner": "ip-10-0-141-130:2375",
-  "expires_at": 1798377774.772062,
+  "expires_at": 1798377834.9092615,
   "fencing": 1,
   "since": "2026-12-27T13:15:52Z",
   "host": "ip-10-0-141-130"

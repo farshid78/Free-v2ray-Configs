@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2026-12-28T09:25:07Z",
+ "updated_at": "2026-12-28T09:26:07Z",
  "bot": {
   "online": true,
-  "last_heartbeat": "2026-12-28T09:25:07Z",
+  "last_heartbeat": "2026-12-28T09:26:07Z",
   "heartbeat_age_s": 0,
   "pid": 2189,
   "host": "runnervmee2he",
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "runnervmee2he:2189",
-  "expires_at": 1798450026.7948184,
+  "expires_at": 1798450089.0918512,
   "fencing": 1,
   "since": "2026-12-28T09:24:06Z",
   "host": "runnervmee2he"

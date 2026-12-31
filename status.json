@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-31T10:05:25Z",
+ "updated_at": "2026-12-31T10:05:41Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-31T10:05:25Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 29,
   "pid": 2391,
   "host": "ip-10-0-140-53",
   "note": "run_minutes=12.0"
@@ -56,9 +56,9 @@
   "invalid": 1,
   "new": 1978,
   "duplicate": 11330,
-  "sent": 20,
+  "sent": 40,
   "send_failed": 1,
-  "queued": 1958
+  "queued": 1938
  },
  "workflows": {
   "test": {
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "ip-10-0-140-53:2391",
-  "expires_at": 1798711646.5978227,
+  "expires_at": 1798711706.629761,
   "fencing": 1,
   "since": "2026-12-31T10:03:24Z",
   "host": "ip-10-0-140-53"

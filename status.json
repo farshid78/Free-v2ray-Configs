@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "updated_at": "2026-12-31T13:52:28Z",
+ "updated_at": "2026-12-31T13:52:44Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2026-12-31T13:52:28Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 16,
   "pid": 2408,
   "host": "runnervmee2he",
   "note": "run_minutes=12.0"
  },
  "cycle": {
-  "id": "runnervmtxfie:2471",
+  "id": "runnervmee2he:2232",
   "workflow": "aggregate",
-  "started_at": "2026-12-31T13:02:29Z",
+  "started_at": "2026-12-31T13:52:44Z",
   "finished_at": null,
   "ok": null,
   "duration_s": null,
@@ -50,9 +50,9 @@
   }
  },
  "lock": {
-  "owner": "runnervmtxfie:2471",
+  "owner": "runnervmee2he:2232",
   "workflow": "aggregate",
-  "expires_at": 1798724549.856939,
+  "expires_at": 1798727564.2330742,
   "chain_id": null,
   "generation": 0,
   "fencing_token": 0,

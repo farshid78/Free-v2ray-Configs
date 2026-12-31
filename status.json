@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2026-12-31T16:53:30Z",
+ "updated_at": "2026-12-31T16:53:32Z",
  "bot": {
-  "online": true,
+  "online": false,
   "last_heartbeat": "2026-12-31T16:53:30Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 2,
   "pid": 2374,
   "host": "ip-10-0-142-228",
-  "note": "run_minutes=12.0"
+  "note": "stopped"
  },
  "cycle": {
   "id": "runnervmtxfie:2739",
@@ -93,8 +93,8 @@
   "status": null
  },
  "leader": {
-  "owner": "ip-10-0-142-228:2374",
-  "expires_at": 1798736131.998852,
+  "owner": null,
+  "expires_at": 0,
   "fencing": 1,
   "since": "2026-12-31T16:41:29Z",
   "host": "ip-10-0-142-228"

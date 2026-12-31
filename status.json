@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-31T19:22:42Z",
+ "updated_at": "2026-12-31T19:23:09Z",
  "bot": {
   "online": false,
   "last_heartbeat": "2026-12-31T19:21:42Z",
-  "heartbeat_age_s": 65,
+  "heartbeat_age_s": 88,
   "pid": 2372,
   "host": "ip-10-0-135-112",
   "note": "stopped"
@@ -93,11 +93,11 @@
   "status": null
  },
  "leader": {
-  "owner": null,
-  "expires_at": 0,
+  "owner": "ip-10-0-139-64:2386",
+  "expires_at": 1798745169.9997675,
   "fencing": 1,
-  "since": "2026-12-31T19:10:41Z",
-  "host": "ip-10-0-135-112"
+  "since": "2026-12-31T19:23:09Z",
+  "host": "ip-10-0-139-64"
  },
  "chain": {
   "generation": 0,

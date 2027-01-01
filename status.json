@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "updated_at": "2027-01-01T13:52:50Z",
+ "updated_at": "2027-01-01T13:53:00Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2027-01-01T13:52:50Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 10,
   "pid": 2892,
   "host": "runnervmtxfie",
   "note": "run_minutes=12.0"
  },
  "cycle": {
-  "id": "runnervmtxfie:2229",
+  "id": "runnervmtxfie:2429",
   "workflow": "aggregate",
-  "started_at": "2027-01-01T13:03:16Z",
+  "started_at": "2027-01-01T13:53:00Z",
   "finished_at": null,
   "ok": null,
   "duration_s": null,
@@ -50,9 +50,9 @@
   }
  },
  "lock": {
-  "owner": "runnervmtxfie:2229",
+  "owner": "runnervmtxfie:2429",
   "workflow": "aggregate",
-  "expires_at": 1798810996.8551524,
+  "expires_at": 1798813980.7157247,
   "chain_id": null,
   "generation": 0,
   "fencing_token": 0,

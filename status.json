@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2027-01-01T12:35:13Z",
+ "updated_at": "2027-01-01T12:35:30Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2027-01-01T12:35:13Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 29,
   "pid": 2432,
   "host": "runnervmtxfie",
   "note": "run_minutes=12.0"
@@ -56,9 +56,9 @@
   "invalid": 2,
   "new": 2083,
   "duplicate": 10430,
-  "sent": 20,
+  "sent": 40,
   "send_failed": 1,
-  "queued": 2063
+  "queued": 2043
  },
  "workflows": {
   "test": {
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "runnervmtxfie:2432",
-  "expires_at": 1798807034.702704,
+  "expires_at": 1798807095.0321748,
   "fencing": 1,
   "since": "2027-01-01T12:33:12Z",
   "host": "runnervmtxfie"

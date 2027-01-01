@@ -4,7 +4,7 @@
  "bot": {
   "online": true,
   "last_heartbeat": "2027-01-01T23:09:20Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 29,
   "pid": 2425,
   "host": "runnervmtxfie",
   "note": "run_minutes=12.0"
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "runnervmtxfie:2425",
-  "expires_at": 1798845080.770669,
+  "expires_at": 1798845140.783306,
   "fencing": 1,
   "since": "2027-01-01T23:05:19Z",
   "host": "runnervmtxfie"

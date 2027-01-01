@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2027-01-01T21:51:02Z",
+ "updated_at": "2027-01-01T21:51:03Z",
  "bot": {
-  "online": false,
-  "last_heartbeat": "2027-01-01T21:49:44Z",
-  "heartbeat_age_s": 78,
-  "pid": 2418,
+  "online": true,
+  "last_heartbeat": "2027-01-01T21:51:03Z",
+  "heartbeat_age_s": 0,
+  "pid": 2407,
   "host": "runnervmtxfie",
-  "note": "stopped"
+  "note": "run_minutes=12.0"
  },
  "cycle": {
   "id": "runnervmtxfie:2443",

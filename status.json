@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2027-01-01T23:52:19Z",
+ "updated_at": "2027-01-01T23:52:20Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2027-01-01T23:52:19Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 29,
   "pid": 2440,
   "host": "runnervmtxfie",
   "note": "run_minutes=12.0"
@@ -63,7 +63,7 @@
  },
  "leader": {
   "owner": "runnervmtxfie:2440",
-  "expires_at": 1798847660.3356342,
+  "expires_at": 1798847720.4562829,
   "fencing": 1,
   "since": "2027-01-01T23:42:18Z",
   "host": "runnervmtxfie"

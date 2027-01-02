@@ -3,11 +3,13 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — LITHUANIA (LT) — 4 configs
+# @jojo_config — LITHUANIA (LT) — 6 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://aeb891b8-defc-4148-5355-b078eefc9a58@84.32.215.132:443?fp=firefox&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&security=reality&serviceName=UserService&sid=595704f74eb6&sni=ufw.org&type=grpc#LT 🇱🇹 | @jojo_config | FC18B5
-vless://aeb891b8-defc-4148-5355-b078eefc9a58@84.32.215.132:443?security=reality&type=grpc&mode=gun&serviceName=UserService&sni=ufw.org&fp=firefox&sid=595704f74eb6&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs#LT 🇱🇹 | @jojo_config | 7963ED
-vless://aeb891b8-defc-4148-5355-b078eefc9a58@lt.happy-cozy.com:443?fp=firefox&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&security=reality&serviceName=UserService&sid=595704f74eb6&sni=ufw.org&type=grpc#LT 🇱🇹 | @jojo_config | 4241E5
-vless://aeb891b8-defc-4148-5355-b078eefc9a58@lt.happy-cozy.com:443?security=reality&type=grpc&mode=gun&serviceName=UserService&sni=ufw.org&fp=firefox&sid=595704f74eb6&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs#LT 🇱🇹 | @jojo_config | 3680ED
+vmess://eyJ2IjpudWxsLCJwcyI6IkxUIPCfh7Hwn4e5IHwgQGpvam9fY29uZmlnIHwgMjcxNEZDIiwiYWRkIjoiODcuODYuMjA4LjYiLCJwb3J0IjoxMTM3MSwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOiIiLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGwsIm5hbWUiOiJMVCDwn4ex8J+HuSB8IEBqb2pvX2NvbmZpZyB8IDI3MTRGQyJ9
+vmess://eyJhZGQiOiI4Ny44Ni4yMDguOCIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IkxUIPCfh7Hwn4e5IHwgQGpvam9fY29uZmlnIHwgOTY0QjM2IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IkxUIPCfh7Hwn4e5IHwgQGpvam9fY29uZmlnIHwgOTY0QjM2Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0=
+vmess://eyJhZGQiOiI4Ny44Ni4yMDguMTciLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IkxUIPCfh7Hwn4e5IHwgQGpvam9fY29uZmlnIHwgMUQ0ODE5IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjEyNzAsInBzIjoiTFQg8J+HsfCfh7kgfCBAam9qb19jb25maWcgfCAxRDQ4MTkiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ==
+vmess://eyJ2IjpudWxsLCJwcyI6IkxUIPCfh7Hwn4e5IHwgQGpvam9fY29uZmlnIHwgNjdCNDM5IiwiYWRkIjoiODcuODYuMjA4LjE1IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGwsIm5hbWUiOiJMVCDwn4ex8J+HuSB8IEBqb2pvX2NvbmZpZyB8IDY3QjQzOSJ9
+vmess://eyJhZGQiOiI4Ny44Ni4yMDguMTUiLCJhaWQiOiIwIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IkxUIPCfh7Hwn4e5IHwgQGpvam9fY29uZmlnIHwgM0Y2REFEIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjExMzcxLCJwcyI6IkxUIPCfh7Hwn4e5IHwgQGpvam9fY29uZmlnIHwgM0Y2REFEIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGVzdF9uYW1lIjoiMTM2IiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#LT 🇱🇹 | @jojo_config | 2395B6

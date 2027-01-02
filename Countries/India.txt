@@ -1,0 +1,18 @@
+#profile-title: @jojo_config — INDIA (IN)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/jojo_config
+#profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
+# @jojo_config — INDIA (IN) — 9 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@155.117.141.9:19999#IN 🇮🇳 | @jojo_config | 3D62B9
+vmess://eyJ2IjoiMiIsInBzIjoiSU4g8J+HrvCfh7MgfCBAam9qb19jb25maWcgfCBDRTdBQTEiLCJhZGQiOiIxNTUuMTE3LjE0MS42IiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
+vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@in.smrtai.top:443?encryption=none&type=raw&security=reality&sni=www.cloudflare.com&fp=random&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&sid=6bdc8320&headertype=none#IN 🇮🇳 | @jojo_config | FD736C
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@155.117.141.7:52014?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#IN 🇮🇳 | @jojo_config | D4AC60
+vmess://eyJ2IjoiMiIsInBzIjoiSU4g8J+HrvCfh7MgfCBAam9qb19jb25maWcgfCBERTJGMjAiLCJhZGQiOiIxNTUuMTE3LjE0MS44IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
+vmess://eyJ2IjpudWxsLCJwcyI6IklOIPCfh67wn4ezIHwgQGpvam9fY29uZmlnIHwgMUNFQUU1IiwiYWRkIjoiMTU1LjExNy4xNDEuNiIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsLCJuYW1lIjoiSU4g8J+HrvCfh7MgfCBAam9qb19jb25maWcgfCAxQ0VBRTUifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@155.117.141.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#IN 🇮🇳 | @jojo_config | F320EA
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@155.117.141.7:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#IN 🇮🇳 | @jojo_config | C26B64
+vless://3ac5ff49-ec6c-4eef-8924-28894a92643f@139.59.22.221:2096?type=xhttp&security=reality&sni=dl.google.com&fp=chrome&headers=chrome&pbk=fthV9nfYimNYutkSP3mnjSSgPGDUbimTiCbETLYMc20&sid=134f86ac&encryption=none#IN 🇮🇳 | @jojo_config | F21FD7

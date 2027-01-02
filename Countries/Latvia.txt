@@ -3,9 +3,16 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — LATVIA (LV) — 2 configs
+# @jojo_config — LATVIA (LV) — 9 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@91.108.189.10:443?type=grpc&security=reality&fp=firefox&pbk=Der0ecA0XVxBF6ZDWRaH2piMh2cuCsDN1zqzr5HDB1M&sid=cf24c8ef2fb0a005&sni=91-108-189-10.sslip.io&mode=gun&serviceName=grpc#LV 🇱🇻 | @jojo_config | AE781D
-vless://2db97b2a-8ce7-484c-99b2-51d96e563937@95.182.80.144:8443?security=reality&encryption=none&pbk=yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI&headerType=none&fp=chrome&type=tcp&sni=www.speedtest.net&sid=52c46bf7fdd3b5be#LV 🇱🇻 | @jojo_config | 47B36E
+vmess://eyJ2IjpudWxsLCJwcyI6IkxWIPCfh7Hwn4e7IHwgQGpvam9fY29uZmlnIHwgOTZGMkQzIiwiYWRkIjoiODcuODIuMjA2LjE1IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGwsIm5hbWUiOiJMViDwn4ex8J+HuyB8IEBqb2pvX2NvbmZpZyB8IDk2RjJEMyJ9
+vmess://eyJ2IjpudWxsLCJwcyI6IkxWIPCfh7Hwn4e7IHwgQGpvam9fY29uZmlnIHwgRDlCNjNDIiwiYWRkIjoiODcuODIuMjA2LjgiLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6IiIsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbCwibmFtZSI6IkxWIPCfh7Hwn4e7IHwgQGpvam9fY29uZmlnIHwgRDlCNjNDIn0=
+vmess://eyJ2IjpudWxsLCJwcyI6IkxWIPCfh7Hwn4e7IHwgQGpvam9fY29uZmlnIHwgOTA5NjRGIiwiYWRkIjoiODcuODIuMjA2LjE3IiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOiJ4bWZobHB5LmNvbSIsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbCwibmFtZSI6IkxWIPCfh7Hwn4e7IHwgQGpvam9fY29uZmlnIHwgOTA5NjRGIn0=
+vmess://eyJ2IjoiMiIsInBzIjoiTFYg8J+HsfCfh7sgfCBAam9qb19jb25maWcgfCA1Njk4OEIiLCJhZGQiOiI4Ny44Mi4yMDYuMTciLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==
+vmess://eyJhZGQiOiI4Ny44Mi4yMDYuNiIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6bnVsbCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiTFYg8J+HsfCfh7sgfCBAam9qb19jb25maWcgfCBDNjYxOTkiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjExMzcxLCJwcyI6IkxWIPCfh7Hwn4e7IHwgQGpvam9fY29uZmlnIHwgQzY2MTk5Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0=
+vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@72.56.53.26:443?security=reality&encryption=none&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=status74.killershop.shop&sid=1b2a3f#LV 🇱🇻 | @jojo_config | 34DD4E
+vless://d59ebc9b-7dbb-4794-a033-c6688b986d70@195.123.213.218:443?security=reality&encryption=none&pbk=yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=3893b2c91ed5b2e3#LV 🇱🇻 | @jojo_config | 997788
+trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@lv.bloody-vpn.fun:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#LV 🇱🇻 | @jojo_config | E74882
+trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@31.58.46.233:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#LV 🇱🇻 | @jojo_config | 5C7F2B

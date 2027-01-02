@@ -3,9 +3,15 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/jojo_config
 #profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
-# @jojo_config — BULGARIA (BG) — 2 configs
+# @jojo_config — BULGARIA (BG) — 8 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.43.28:443?security=reality&pbk=vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA&flow=xtls-rprx-vision&sni=betmenvpn.store&sid=c8ac2d3510a3907b#BG 🇧🇬 | @jojo_config | 1DA6B3
-vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?flow=xtls-rprx-vision&fp=chrome&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&security=reality&sid=77bb0d07bddbc832&sni=gateway.icloud.com&type=tcp#BG 🇧🇬 | @jojo_config | 02BB68
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.22.99.9:19999#BG 🇧🇬 | @jojo_config | BB4C98
+vmess://eyJhZGQiOiI4Mi4yMi45OS4xNyIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJCRyDwn4en8J+HrCB8IEBqb2pvX2NvbmZpZyB8IEZENENGMiIsIm5ldCI6InRjcCIsInBvcnQiOjEyNzAsInBzIjoiQkcg8J+Hp/Cfh6wgfCBAam9qb19jb25maWcgfCBGRDRDRjIiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.22.99.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#BG 🇧🇬 | @jojo_config | D89B58
+vmess://eyJhZGQiOiI4Mi4yMi45OS42IiwiYWlkIjowLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJCRyDwn4en8J+HrCB8IEBqb2pvX2NvbmZpZyB8IEE0RTY5NiIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTEzNzEsInBzIjoiQkcg8J+Hp/Cfh6wgfCBAam9qb19jb25maWcgfCBBNEU2OTYiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+vmess://eyJ2IjoiMiIsInBzIjoiQkcg8J+Hp/Cfh6wgfCBAam9qb19jb25maWcgfCA1RDE0NjEiLCJhZGQiOiI4Mi4yMi45OS44IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
+vmess://eyJhZGQiOiI4Mi4yMi45OS4xNSIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IkJHIPCfh6fwn4esIHwgQGpvam9fY29uZmlnIHwgMjAwQ0VBIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMTM3MSwicHMiOiJCRyDwn4en8J+HrCB8IEBqb2pvX2NvbmZpZyB8IDIwMENFQSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9
+vmess://eyJ2IjoiMiIsInBzIjoiQkcg8J+Hp/Cfh6wgfCBAam9qb19jb25maWcgfCBFQURBREYiLCJhZGQiOiI4Mi4yMi45OS42IiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
+vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?security=reality&encryption=none&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=77bb0d07bddbc832#BG 🇧🇬 | @jojo_config | 02BB68

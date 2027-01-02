@@ -1,11 +1,11 @@
 {
   "brand": "@jojo_config",
   "generator": "jojo-aggregator aggregator",
-  "updated_at": "2026-12-09T15:03:39.990582+00:00",
-  "updated_at_unix": 1796828619,
-  "next_update_eta": "2026-12-09T15:18:39.990582+00:00",
+  "updated_at": "2027-01-02T14:42:21.059854+00:00",
+  "updated_at_unix": 1798900941,
+  "next_update_eta": "2027-01-02T14:57:21.059854+00:00",
   "update_interval_minutes": 15,
-  "elapsed_seconds": 20.2,
+  "elapsed_seconds": 19.1,
   "raw_base": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main",
   "cdn_base": "https://cdn.jsdelivr.net/gh/farshid78/Free-v2ray-Configs@main",
   "primary_base": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main",
@@ -23,21 +23,19 @@
   },
   "categories": {
     "all": {
-      "unique": 10158,
-      "broken": 1,
-      "duplicates": 8054,
-      "total_fetched": 18227,
-      "active_sources": 9,
+      "unique": 8180,
+      "broken": 3,
+      "duplicates": 7793,
+      "total_fetched": 16012,
+      "active_sources": 8,
       "protocols": {
-        "vmess": 5090,
-        "vless": 3820,
-        "shadowsocks": 797,
-        "hysteria2": 242,
-        "trojan": 204,
-        "socks": 2,
-        "hysteria": 1,
-        "shadowsocksr": 1,
-        "tuic": 1
+        "vless": 3509,
+        "vmess": 2778,
+        "shadowsocks": 1633,
+        "hysteria2": 152,
+        "trojan": 105,
+        "tuic": 2,
+        "socks": 1
       },
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/all/configs.txt",
@@ -51,20 +49,19 @@
       }
     },
     "heavy": {
-      "unique": 4542,
+      "unique": 3830,
       "broken": 1,
-      "duplicates": 4487,
-      "total_fetched": 9041,
+      "duplicates": 2216,
+      "total_fetched": 6080,
       "active_sources": 3,
       "protocols": {
-        "vless": 3274,
-        "shadowsocks": 681,
-        "vmess": 354,
-        "trojan": 197,
-        "hysteria2": 33,
-        "socks": 1,
-        "shadowsocksr": 1,
-        "tuic": 1
+        "vless": 2449,
+        "shadowsocks": 935,
+        "vmess": 336,
+        "trojan": 85,
+        "hysteria2": 22,
+        "tuic": 2,
+        "socks": 1
       },
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/heavy/configs.txt",
@@ -78,19 +75,17 @@
       }
     },
     "light": {
-      "unique": 6565,
-      "broken": 0,
-      "duplicates": 2618,
-      "total_fetched": 9186,
-      "active_sources": 6,
+      "unique": 5474,
+      "broken": 2,
+      "duplicates": 4453,
+      "total_fetched": 9932,
+      "active_sources": 5,
       "protocols": {
-        "vmess": 5039,
-        "vless": 894,
-        "shadowsocks": 403,
-        "hysteria2": 215,
-        "trojan": 12,
-        "hysteria": 1,
-        "socks": 1
+        "vmess": 2705,
+        "vless": 1360,
+        "shadowsocks": 1249,
+        "hysteria2": 136,
+        "trojan": 24
       },
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/light/configs.txt",
@@ -105,15 +100,15 @@
     }
   },
   "protocols": {
-    "vmess": 5090,
-    "vless": 3820,
-    "shadowsocks": 797,
-    "hysteria2": 242,
-    "trojan": 204,
-    "socks": 2,
-    "shadowsocksr": 1,
-    "hysteria": 1,
-    "tuic": 1,
+    "vless": 3509,
+    "vmess": 2778,
+    "shadowsocks": 1633,
+    "hysteria2": 152,
+    "trojan": 105,
+    "tuic": 2,
+    "socks": 1,
+    "shadowsocksr": 0,
+    "hysteria": 0,
     "wireguard": 0,
     "juicity": 0,
     "anytls": 0,
@@ -125,9 +120,7 @@
     "vmess": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/vmess.txt",
     "trojan": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/trojan.txt",
     "shadowsocks": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/shadowsocks.txt",
-    "shadowsocksr": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/shadowsocksr.txt",
     "hysteria2": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/hysteria2.txt",
-    "hysteria": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/hysteria.txt",
     "tuic": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/tuic.txt",
     "socks": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/socks.txt"
   },
@@ -136,9 +129,7 @@
     "vmess": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/vmess_base64.txt",
     "trojan": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/trojan_base64.txt",
     "shadowsocks": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/shadowsocks_base64.txt",
-    "shadowsocksr": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/shadowsocksr_base64.txt",
     "hysteria2": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/hysteria2_base64.txt",
-    "hysteria": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/hysteria_base64.txt",
     "tuic": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/tuic_base64.txt",
     "socks": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/protocols/socks_base64.txt"
   },
@@ -147,30 +138,30 @@
     "vmess": "https://cdn.jsdelivr.net/gh/farshid78/Free-v2ray-Configs@main/protocols/vmess.txt",
     "trojan": "https://cdn.jsdelivr.net/gh/farshid78/Free-v2ray-Configs@main/protocols/trojan.txt",
     "shadowsocks": "https://cdn.jsdelivr.net/gh/farshid78/Free-v2ray-Configs@main/protocols/shadowsocks.txt",
-    "shadowsocksr": "https://cdn.jsdelivr.net/gh/farshid78/Free-v2ray-Configs@main/protocols/shadowsocksr.txt",
     "hysteria2": "https://cdn.jsdelivr.net/gh/farshid78/Free-v2ray-Configs@main/protocols/hysteria2.txt",
-    "hysteria": "https://cdn.jsdelivr.net/gh/farshid78/Free-v2ray-Configs@main/protocols/hysteria.txt",
     "tuic": "https://cdn.jsdelivr.net/gh/farshid78/Free-v2ray-Configs@main/protocols/tuic.txt",
     "socks": "https://cdn.jsdelivr.net/gh/farshid78/Free-v2ray-Configs@main/protocols/socks.txt"
   },
   "archive": {
     "all_broken": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/archive/all_broken.txt",
     "heavy_broken": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/archive/heavy_broken.txt",
+    "light_broken": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/archive/light_broken.txt",
     "all_broken_base64": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/archive/all_broken_base64.txt",
-    "heavy_broken_base64": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/archive/heavy_broken_base64.txt"
+    "heavy_broken_base64": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/archive/heavy_broken_base64.txt",
+    "light_broken_base64": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/archive/light_broken_base64.txt"
   },
   "sources": {
     "light_count": 8,
     "heavy_count": 5,
     "total_count": 13,
-    "healthy": 9,
+    "healthy": 8,
     "unhealthy": 0,
     "health_url": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/health.json",
     "health_url_mirror": "https://cdn.jsdelivr.net/gh/farshid78/Free-v2ray-Configs@main/health.json"
   },
   "cascade_categories": {
     "verified": {
-      "unique": 1084,
+      "unique": 2489,
       "criterion": "a real proxied request succeeded in ALL rounds of this run",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/verified/configs.txt",
@@ -184,7 +175,7 @@
       }
     },
     "fast": {
-      "unique": 786,
+      "unique": 2231,
       "criterion": "verified AND median delay across all rounds is under the threshold",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/fast/configs.txt",
@@ -198,7 +189,7 @@
       }
     },
     "secure": {
-      "unique": 637,
+      "unique": 1659,
       "criterion": "verified AND forward secrecy ((EC)DHE via TLS/REALITY/QUIC) AND certificate validation not disabled",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/secure/configs.txt",
@@ -212,7 +203,7 @@
       }
     },
     "google": {
-      "unique": 487,
+      "unique": 1940,
       "criterion": "verified AND, in all rounds, a real proxied request succeeded to gstatic, YouTube and Play generate_204 (exactly 204), a Google Maven POM (2xx) and gemini.google.com (2xx: not blocked, not CAPTCHA-flagged) AND Google places the exit IP in a Gemini-supported country; measured from the CI runner",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/google/configs.txt",
@@ -233,8 +224,8 @@
     "url_mirror": "https://cdn.jsdelivr.net/gh/farshid78/Free-v2ray-Configs@main/top100.txt"
   },
   "countries": {
-    "count": 39,
-    "configs": 1084,
+    "count": 74,
+    "configs": 2489,
     "source": "verified",
     "criterion": "verified configs grouped by the server's country (GeoIP); one .txt per country",
     "index": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/Countries/index.json",
@@ -243,15 +234,15 @@
   "freshness": {
     "cascade": {
       "state": "fresh",
-      "tested_at": "2026-12-09 15:07 UTC",
+      "tested_at": "2027-01-02 14:44 UTC",
       "age_minutes": 0,
-      "detail": "1084 configs"
+      "detail": "2489 configs"
     },
     "google": {
       "state": "fresh",
-      "tested_at": "2026-12-09 15:12 UTC",
+      "tested_at": "2027-01-02 14:52 UTC",
       "age_minutes": 0,
-      "detail": "487 configs"
+      "detail": "1940 configs"
     }
   }
 }

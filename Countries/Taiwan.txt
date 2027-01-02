@@ -1,0 +1,15 @@
+#profile-title: @jojo_config — TAIWAN (TW)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/jojo_config
+#profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
+# @jojo_config — TAIWAN (TW) — 6 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.200.18:19999#TW 🇹🇼 | @jojo_config | D0DF0B
+vmess://eyJ2IjoiMiIsInBzIjoiVFcg8J+HufCfh7wgfCBAam9qb19jb25maWcgfCAwNjA2NTEiLCJhZGQiOiIxMzYuMTc2LjIwMC4xNSIsInBvcnQiOiIxMTM3MSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==
+vmess://eyJhZGQiOiIxMzYuMTc2LjIwMC4xNSIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOiIxMTM3MSIsInBzIjoiVFcg8J+HufCfh7wgfCBAam9qb19jb25maWcgfCBGODAyQjQiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vmess://eyJ2IjoiMiIsInBzIjoiVFcg8J+HufCfh7wgfCBAam9qb19jb25maWcgfCA1OTU0MTQiLCJhZGQiOiIxMzYuMTc2LjIwMC4xNyIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InJhdyIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
+vmess://eyJhZGQiOiIxMzYuMTc2LjIwMC4xNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJUVyDwn4e58J+HvCB8IEBqb2pvX2NvbmZpZyB8IDY0M0M3MCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IlRXIPCfh7nwn4e8IHwgQGpvam9fY29uZmlnIHwgNjQzQzcwIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vless://6fd67056-b936-4e7c-bf43-fc4b69c965d8@ercefigyhlynzpzaax.ffssslsonline.buzz:443?security=reality&type=tcp&sni=fastcdn.hoyoverse.com&fp=ios&flow=xtls-rprx-vision&sid=586d97f1697041&pbk=zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg&encryption=none#TW 🇹🇼 | @jojo_config | 59745D

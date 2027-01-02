@@ -1,0 +1,11 @@
+#profile-title: @jojo_config — IRAN (IR)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/jojo_config
+#profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
+# @jojo_config — IRAN (IR) — 2 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vless://85443204-3ffb-4b46-8bee-c1c1125c5941@nl1.shemrongold.com:443?type=raw&security=reality&sni=www.microsoft.com&fp=chrome&flow=xtls-rprx-vision&pbk=hmlIR-wKRjKr4fkO1DVyZqkAdARn3AWnl-CUxcOYGDo&sid=f0c4279ba5770be1&encryption=none#IR 🇮🇷 | @jojo_config | B41584
+vmess://eyJhZGQiOiI0NS4xMzEuNC4yNTUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJuYW1lIjoiSVIg8J+HrvCfh7cgfCBAam9qb19jb25maWcgfCA5NDk0RTMiLCJuZXQiOiJ3cyIsInBhdGgiOiIvbE1uc1pVTjQvIiwicG9ydCI6ODQ0MywicHMiOiJJUiDwn4eu8J+HtyB8IEBqb2pvX2NvbmZpZyB8IDk0OTRFMyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==

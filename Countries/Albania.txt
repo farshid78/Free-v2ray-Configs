@@ -1,0 +1,13 @@
+#profile-title: @jojo_config — ALBANIA (AL)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/jojo_config
+#profile-web-page-url: https://github.com/farshid78/Free-v2ray-Configs
+# @jojo_config — ALBANIA (AL) — 4 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vless://313d5e18-7c14-4c53-a87a-a20b64899b74@147.45.221.69:443?security=reality&encryption=none&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=nl01.oasisv.su&sid=e632bdae512b4ccc#AL 🇦🇱 | @jojo_config | C00567
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMTmM5aC80TkE5UTZaSE5lWUhvVDVYL2ZSOWFvRTlLUVIxU1doVkRIQm9nPQ==@130.49.189.158:43558#AL 🇦🇱 | @jojo_config | 6A1329
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5WmlQcnI0ODRPZFNZY2l2RFV2K1VJeWd3dnlXK0hRWXl0S3NJZ1R3OXRVPQ@130.49.189.158:43558#AL 🇦🇱 | @jojo_config | EF9071
+vless://313d5e18-7c14-4c53-a87a-a20b64899b74@nl01.oasisv.su:443?security=reality&encryption=none&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl01.oasisv.su&sid=e632bdae512b4ccc#AL 🇦🇱 | @jojo_config | 9A4527

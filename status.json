@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2027-01-02T02:35:36Z",
+ "updated_at": "2027-01-02T02:35:38Z",
  "bot": {
-  "online": true,
+  "online": false,
   "last_heartbeat": "2027-01-02T02:35:36Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 2,
   "pid": 2364,
   "host": "ip-10-0-143-81",
-  "note": "run_minutes=12.0"
+  "note": "stopped"
  },
  "cycle": {
   "id": "runnervmtxfie:2516",
@@ -93,8 +93,8 @@
   "status": null
  },
  "leader": {
-  "owner": "ip-10-0-143-81:2364",
-  "expires_at": 1798857457.393084,
+  "owner": null,
+  "expires_at": 0,
   "fencing": 1,
   "since": "2027-01-02T02:23:35Z",
   "host": "ip-10-0-143-81"

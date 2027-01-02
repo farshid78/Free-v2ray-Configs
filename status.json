@@ -4,7 +4,7 @@
  "bot": {
   "online": false,
   "last_heartbeat": "2027-01-02T09:48:59Z",
-  "heartbeat_age_s": 61,
+  "heartbeat_age_s": 63,
   "pid": 2193,
   "host": "runnervmtxfie",
   "note": "stopped"

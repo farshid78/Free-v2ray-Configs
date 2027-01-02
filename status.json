@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2027-01-02T02:42:21Z",
+ "updated_at": "2027-01-02T02:42:23Z",
  "bot": {
   "online": true,
   "last_heartbeat": "2027-01-02T02:42:21Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 29,
   "pid": 2362,
   "host": "ip-10-0-142-238",
   "note": "run_minutes=12.0"
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "ip-10-0-142-238:2362",
-  "expires_at": 1798857863.1721995,
+  "expires_at": 1798857923.2053223,
   "fencing": 1,
   "since": "2027-01-02T02:36:20Z",
   "host": "ip-10-0-142-238"

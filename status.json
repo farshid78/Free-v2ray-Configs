@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2027-01-02T06:35:11Z",
+ "updated_at": "2027-01-02T06:35:37Z",
  "bot": {
   "online": true,
-  "last_heartbeat": "2027-01-02T06:34:37Z",
-  "heartbeat_age_s": 34,
+  "last_heartbeat": "2027-01-02T06:35:37Z",
+  "heartbeat_age_s": 0,
   "pid": 2402,
   "host": "runnervmtxfie",
   "note": "run_minutes=12.0"
@@ -74,9 +74,9 @@
    "error": ""
   },
   "aggregate": {
-   "last_run_at": "2027-01-02T06:35:11Z",
+   "last_run_at": "2026-12-31T23:06:25Z",
    "last_ok": true,
-   "duration_s": 642.6,
+   "duration_s": 407.5,
    "error": ""
   }
  },
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "runnervmtxfie:2402",
-  "expires_at": 1798871798.8178074,
+  "expires_at": 1798871858.8604321,
   "fencing": 1,
   "since": "2027-01-02T06:31:36Z",
   "host": "runnervmtxfie"
@@ -105,6 +105,23 @@
   "age_s": null
  },
  "history": [
+  {
+   "at": "2026-12-06T04:14:21Z",
+   "workflow": "aggregate",
+   "ok": true,
+   "duration_s": 563.4,
+   "error": "",
+   "counts": {
+    "collected": 17889,
+    "duplicate": 7847,
+    "invalid": 1,
+    "verified": 1411,
+    "queued": 0,
+    "sent": 0,
+    "send_failed": 0,
+    "new": 1411
+   }
+  },
   {
    "at": "2026-12-06T11:12:53Z",
    "workflow": "aggregate",
@@ -426,23 +443,6 @@
     "sent": 0,
     "send_failed": 0,
     "new": 639
-   }
-  },
-  {
-   "at": "2027-01-02T06:35:11Z",
-   "workflow": "aggregate",
-   "ok": true,
-   "duration_s": 642.6,
-   "error": "",
-   "counts": {
-    "collected": 17084,
-    "duplicate": 8454,
-    "invalid": 2,
-    "verified": 2107,
-    "queued": 0,
-    "sent": 0,
-    "send_failed": 0,
-    "new": 2107
    }
   }
  ]

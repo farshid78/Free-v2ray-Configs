@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2027-01-02T06:57:48Z",
+ "updated_at": "2027-01-02T06:58:48Z",
  "bot": {
   "online": true,
-  "last_heartbeat": "2027-01-02T06:57:48Z",
+  "last_heartbeat": "2027-01-02T06:58:48Z",
   "heartbeat_age_s": 0,
   "pid": 2374,
   "host": "ip-10-0-132-14",
@@ -94,7 +94,7 @@
  },
  "leader": {
   "owner": "ip-10-0-132-14:2374",
-  "expires_at": 1798873187.2998738,
+  "expires_at": 1798873249.128823,
   "fencing": 1,
   "since": "2027-01-02T06:56:47Z",
   "host": "ip-10-0-132-14"

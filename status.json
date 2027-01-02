@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated_at": "2027-01-02T10:26:59Z",
+ "updated_at": "2027-01-02T10:27:59Z",
  "bot": {
-  "online": true,
+  "online": false,
   "last_heartbeat": "2027-01-02T10:26:59Z",
-  "heartbeat_age_s": 0,
+  "heartbeat_age_s": 60,
   "pid": 2467,
   "host": "ip-10-0-136-7",
-  "note": "run_minutes=12.0"
+  "note": "stopped"
  },
  "cycle": {
   "id": "runnervmtxfie:2346",
@@ -56,9 +56,9 @@
   "invalid": 2,
   "new": 2313,
   "duplicate": 7625,
-  "sent": 160,
+  "sent": 190,
   "send_failed": 1,
-  "queued": 2153
+  "queued": 2123
  },
  "workflows": {
   "test": {
@@ -93,8 +93,8 @@
   "status": null
  },
  "leader": {
-  "owner": "ip-10-0-136-7:2467",
-  "expires_at": 1798885741.480267,
+  "owner": null,
+  "expires_at": 0,
   "fencing": 1,
   "since": "2027-01-02T10:15:58Z",
   "host": "ip-10-0-136-7"
